@@ -200,6 +200,21 @@ def wtest():
     return m.group(1), n, num
 
 
+def guide():
+    """**この紙を 画面から 開く ボタンの 名前**を index.html から読む。
+
+    2026-12-01a で 入口の いちばん上に 出した。
+    それまで この紙は **職員から もらわないと 読めなかった**。
+    ここも 手で書かない。画面の名前が 変われば この紙も 変わる。
+    """
+    t = io.open(R + 'index.html', encoding='utf-8').read()
+    m = re.search(r'<a class="guide"[^>]*>.*?<span class="n">(.*?)</span>', t, re.S)
+    if not m:
+        raise SystemExit('× index.html から 説明書のボタンが 読めません。\n'
+                         '  入口の いちばん上の <a class="guide"> を 確かめてください。')
+    return re.sub(r'\s+', ' ', m.group(1)).strip()
+
+
 def vcount():
     """**語の数は データから 数える。**手で書いた数は いつか 必ず ずれる。"""
     ws = json.load(io.open(R + 'vocab-data.json', encoding='utf-8'))['words']
@@ -329,6 +344,7 @@ MINI_WORD = {'日本語': 'にほんご', '意味': 'いみ'}
 MINI_RUBY = {
  '問': 'もん', '約': 'やく', '分': 'ふん', '点': 'てん', '残': 'のこ',
  '週': 'しゅう', '第': 'だい', '回': 'かい', '字': 'じ', '語': 'ご',
+ '人': 'ひと', '上': 'うえ', '紙': 'かみ',
 }
 
 
@@ -447,6 +463,11 @@ def build():
          'Masukkan kata sandi. <b>Hanya sekali saja.</b> Tanyakan kepada staf'),
         ('③ メニューが 出《で》ます。ここから ぜんぶへ 行《い》けます',
          'Menu akan muncul. Dari sini Anda bisa pergi ke semuanya'),
+        # **この紙を なくしても、画面から 開ける。**（2026-12-01a）
+        ('④ <b>この 紙《かみ》は、画面《がめん》の いちばん 上《うえ》の'
+         '「📖 %s」から いつでも 開《ひら》けます</b>' % mini(guide()),
+         '<b>Kertas ini bisa dibuka kapan saja</b> dari "📖 %s" '
+         'di bagian paling atas layar' % ruby(mini(guide()))),
     ):
         A('<tr><td>%s</td><td class="id">%s</td></tr>' % (ruby(a), b))
     A('</table>')

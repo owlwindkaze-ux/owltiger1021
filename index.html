@@ -13,7 +13,7 @@
    ここが 長いあいだ 入っていなかった。入口メニューは いちばん よく開く画面なのに、
    古いまま 表示され続けていた（文言を直しても 変わらない、という形で出た）。 */
 (function () {
-  var PAGE_VER = '2026-11-19a';
+  var PAGE_VER = '2026-12-01a';
   try {
     if (sessionStorage.getItem('vchk-top')) return;
     fetch('version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -52,6 +52,18 @@ header h1{font-size:1.35rem;font-weight:800;letter-spacing:.01em}
 header .sub{font-size:.82rem;opacity:.92;margin-top:.35rem;line-height:1.5}
 main{flex:1;max-width:760px;width:100%;margin:0 auto;padding:1.4rem 1rem 2rem}
 .lead{text-align:center;color:var(--muted);font-size:.9rem;margin-bottom:1.1rem;line-height:1.7}
+/* はじめての人が 自分で 読める説明書（2026-12-01a）。
+   **まとまりの外に置く。**カードの中に入れると 入口の数が 10→11、
+   ボタンが 25→26 になり、総覧・使用説明書・実習生用の紙の数が
+   いっせいに ずれる（tools/check-numbers.py が 全部 指す）。
+   ここは 数に 関係しない所で、しかも いちばん 先に 目に入る。 */
+.guide{display:flex;align-items:center;gap:.6rem;justify-content:center;
+  margin:0 auto 1.4rem;max-width:30rem;padding:.75rem 1rem;
+  background:var(--card);border:2px solid var(--line);border-radius:14px;
+  text-decoration:none;color:inherit;line-height:1.5}
+.guide .em{font-size:1.4rem;flex:0 0 auto}
+.guide .n{font-weight:700;font-size:.95rem;display:block}
+.guide .r{font-size:.78rem;color:var(--muted);display:block}
 .menu{display:grid;gap:1rem}
 @media(min-width:640px){.menu{grid-template-columns:1fr 1fr}}
 @media(min-width:1000px){.menu{grid-template-columns:repeat(2,1fr)}}
@@ -161,6 +173,15 @@ footer button{border:1.5px solid var(--line);background:#fff;border-radius:999px
 
 <main>
   <p class="lead">勉強したいものを選んでください。<br>Pilih yang ingin Anda pelajari.</p>
+
+  <!-- **はじめての人は ここから。**紙を 職員から もらわないと 読めない状態だったので、
+       画面に 出した（2026-12-01a）。空白を含む名前なので %20 で 書く。 -->
+  <a class="guide" href="%E3%81%A4%E3%81%8B%E3%81%84%E3%81%8B%E3%81%9F%20Cara%20pakai.pdf"
+     target="_blank" rel="noopener noreferrer">
+    <span class="em">📖</span>
+    <span><span class="n">はじめての人へ ／ つかいかた</span>
+      <span class="r">Baru pertama kali? Cara pakai（PDF・ふりがなとインドネシア語つき）</span></span>
+  </a>
 
   <div class="menu">
 
