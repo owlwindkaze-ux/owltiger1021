@@ -285,6 +285,14 @@ footer a{color:var(--blue)}
         <button class="chip" data-lv="施設">施設独自 / Fasilitas</button>
         <button class="chip" data-lv="現場">現場 / Kerja</button>
       </div>
+      <!-- 並べ替え（2026-12-02a）。漢字には 前から 4通り あったのに、
+           **語彙には 1通りも 無かった**（レベル順に 固定）。
+           持ち主から「漢字と語彙で 並び順の 考え方が ちがう」と 指摘されて 足した。 -->
+      <select class="sel" id="vSort">
+        <option value="level">Urut: level (mudah dulu) ／ レベル順（やさしい順）</option>
+        <option value="kana">Urut: a-i-u-e-o ／ あいうえお順（レベルは混ざる）</option>
+        <option value="study">Urut: yang harus dihafal dulu ／ 覚える語が先</option>
+      </select>
       <select class="sel" id="vMark">
         <option value="all">記録すべて ／ Semua</option>
         <option value="unseen">未学習 ／ Belum dipelajari</option>
@@ -717,7 +725,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-01a';   // 更新日（版）
+const VERSION = '2026-12-02a';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1249,8 +1257,20 @@ function filterVocab() {
     const s = scoreVocab(w, q);
     if (s) { w._s = s; return true; }
     return false;
-  }).sort((a, b) => (b._s || 0) - (a._s || 0) ||
-    LVORD[a.level] - LVORD[b.level] || a.reading.localeCompare(b.reading, 'ja'));
+  }).sort(vCmp($('#vSort') ? $('#vSort').value : 'level'));
+}
+/* 語彙の並べ替え（2026-12-02a）。
+   **検索で当たった語を 先に出すのは どの並びでも 変えない。**
+   探している語が 下の方に 行ってしまうと、並べ替えが 邪魔になる。 */
+function vCmp(mode) {
+  const kana = (a, b) => a.reading.localeCompare(b.reading, 'ja');
+  /* 学習区分の無い語（N5〜N2）は「覚える」として あつかう。filterVocab と同じ。 */
+  const SORD = { '覚える': 0, '意味が分かる': 1, '参考': 2 };
+  const st = x => SORD[x.study || '覚える'] ?? 0;
+  return (a, b) => (b._s || 0) - (a._s || 0) || (
+    mode === 'kana' ? kana(a, b) :
+    mode === 'study' ? (st(a) - st(b) || LVORD[a.level] - LVORD[b.level] || kana(a, b)) :
+    (LVORD[a.level] - LVORD[b.level] || kana(a, b)));
 }
 function refreshSubOptions() {
   const cat = $('#vCat').value, cur = $('#vSub').value;
@@ -2217,6 +2237,7 @@ $('#vq').oninput = () => { vLimit = 120; renderVocab(); };
 $('#jitaQ').oninput = renderJita;
 $('#jitaLv').onchange = renderJita;
 $('#vMark').onchange = () => { vLimit = 120; renderVocab(); };
+$('#vSort').onchange = () => { vLimit = 120; renderVocab(); };
 $('#vCat').onchange = () => { $('#vSub').value = 'all'; vLimit = 120; renderVocab(); };
 $('#vSub').onchange = () => { vLimit = 120; renderVocab(); };
 $('#vStudy').onchange = () => { vLimit = 120; renderVocab(); };
