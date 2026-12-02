@@ -725,7 +725,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-02a';   // 更新日（版）
+const VERSION = '2026-12-02b';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -989,7 +989,7 @@ function filterKanji(q, lv, mk) {
   }
   return hit;
 }
-function sortKanji(arr, mode) {
+function sortKanji(arr, mode, pinNum) {
   /* レベル順の並び。**N2 が抜けていて**、N2どうしの比較が NaN になっていた
      （並びが決まらない）。記録を足すときに気づいたので、全レベルを入れた。 */
   const a = [...arr], o = { N5: 0, N4: 1, N3: 2, N2: 3, '介護': 4, '記録': 5 },
@@ -998,9 +998,24 @@ function sortKanji(arr, mode) {
   else if (mode === 'stroke-desc') a.sort((x, y) => y.strokes - x.strokes || f(x) - f(y));
   else if (mode === 'freq') a.sort((x, y) => f(x) - f(y));
   else a.sort((x, y) => ov(x) - ov(y) || f(x) - f(y));
+  /* **漢数字は どの並びでも いちばん先に、数の順で 出す**（2026-12-02b）。
+     頻度順だと 一(2位)・十(8位)・二(9位)…三(14)…七(115) と ばらけて、
+     「一二三四五…」という **数の並びとして 覚えられない**。
+     持ち主の求めによる。`零` は 入れていない（N2で、いまは「0」と書くため）。
+
+     **漢字一覧だけ。書き順の画面では 固定しない**（`pinNum`）。
+     15字も 先頭に 置くと、**画面の 1つ目から 6つ目までが どの並びでも 同じ**になり、
+     並べ替えが 効いていないように 見える。
+     実際 書き順の画面で そうなり、ブラウザの検査が 捕まえた
+     （「#sSort：どれを選んでも 表示が 同じ」・2026-12-02b）。
+     書き順は **書き方を 調べる画面**で、数を 順に 覚える画面ではない。 */
+  if (pinNum) a.sort((x, y) => (NUMORD[x.character] ?? 99) - (NUMORD[y.character] ?? 99));
   a.sort((x, y) => (y._s || 0) - (x._s || 0));             // よく当たった順を優先
   return a;
 }
+/* 数の順。十→百→千→万→億→兆 は 位が 上がる順に 並べる。 */
+const NUMORD = {};
+'一二三四五六七八九十百千万億兆'.split('').forEach((c, i) => { NUMORD[c] = i; });
 
 /* ---------- list ---------- */
 /* 波ダッシュは 〜(U+301C) と ～(U+FF5E) の2種類があり、端末やIMEでどちらが
@@ -1151,7 +1166,7 @@ function autoWeek() {
 }
 
 function renderList() {
-  const arr = sortKanji(filterKanji($('#q').value, curLv, $('#mark').value), $('#sort').value);
+  const arr = sortKanji(filterKanji($('#q').value, curLv, $('#mark').value), $('#sort').value, true);
   $('#cnt').textContent = `${arr.length} kanji`;
   const show = arr.slice(0, listLimit);
   $('#grid').innerHTML = show.map(cardHTML).join('') + (arr.length > show.length ?
@@ -1262,12 +1277,22 @@ function filterVocab() {
 /* 語彙の並べ替え（2026-12-02a）。
    **検索で当たった語を 先に出すのは どの並びでも 変えない。**
    探している語が 下の方に 行ってしまうと、並べ替えが 邪魔になる。 */
+/* **読みが とくべつな 日にち**は どの並びでも いちばん先に、日の順で 出す
+   （2026-12-02b・持ち主の求め）。
+   「二日 ふつか」「二十日 はつか」は **字から 読みが 推せない**。
+   あいうえお順だと ここのか→とおか→なのか…と ばらけ、
+   **1日から順に 並べて 覚える**ことが できなかった。
+   `一日` は いちにち（期間）が 見出しで、ついたち は もう一つの読み（alt）。 */
+const DAYORD = {};
+['一日', '二日', '三日', '四日', '五日', '六日', '七日', '八日', '九日', '十日', '二十日']
+  .forEach((w, i) => { DAYORD[w] = i; });
 function vCmp(mode) {
+  const day = x => DAYORD[x.word] ?? 99;
   const kana = (a, b) => a.reading.localeCompare(b.reading, 'ja');
   /* 学習区分の無い語（N5〜N2）は「覚える」として あつかう。filterVocab と同じ。 */
   const SORD = { '覚える': 0, '意味が分かる': 1, '参考': 2 };
   const st = x => SORD[x.study || '覚える'] ?? 0;
-  return (a, b) => (b._s || 0) - (a._s || 0) || (
+  return (a, b) => (b._s || 0) - (a._s || 0) || day(a) - day(b) || (
     mode === 'kana' ? kana(a, b) :
     mode === 'study' ? (st(a) - st(b) || LVORD[a.level] - LVORD[b.level] || kana(a, b)) :
     (LVORD[a.level] - LVORD[b.level] || kana(a, b)));
@@ -1303,7 +1328,7 @@ const vCardHTML = w => `<button class="kcard ${vprogress[w.word] ? 'is-' + vprog
   ${vprogress[w.word] ? `<span class="mark ${vprogress[w.word]}">${MARKLABEL[vprogress[w.word]]}</span>` : ''}
   <div class="tags"><span class="t lv">${w.level}</span>${w.study ? `<span class="t st">${w.study}</span>` : ''}${w.category ? `<span class="t kun">${w.category}</span>` : ''}${w.sub ? `<span class="t on-">${w.sub}</span>` : ''}</div>
   <div class="vw" style="font-size:1.25rem;font-weight:700;line-height:1.3">${w.word}</div>
-  <div class="yomi" style="font-size:.95rem">${w.reading}</div>
+  <div class="yomi" style="font-size:.95rem">${[w.reading].concat((w.alt || []).map(a => a.reading)).join(' ／ ')}</div>
   <div class="mean">${vMean(w)}</div></button>`;
 
 const STATE_TXT = { known: '✓ Sudah hafal ／ 覚えた', review: '↻ Perlu diulang ／ 要復習', none: 'Belum ditandai ／ まだ記録なし' };
