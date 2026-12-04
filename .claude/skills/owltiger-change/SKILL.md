@@ -41,10 +41,10 @@ python3 tools/split-data.py
 for f in tools/check-*.py; do echo "--- $f"; python3 "$f" || true; done
 ```
 
-**18本ある**（Python 17本・ブラウザ1本）。Python の分は **3秒**で終わる。
+**19本ある**（Python 18本・ブラウザ1本）。Python の分は **3秒**で終わる。
 毎回 全部 走らせる。「関係ないから」で 飛ばさない。
 
-> **push すると、GitHub でも Python 17本が 自動で 走る**
+> **push すると、GitHub でも Python 18本が 自動で 走る**
 > （`.github/workflows/check.yml`）。GitHub の画面に 緑か赤の印が 出る。
 > **だからといって 手元で 走らせないのは だめ。**赤を 持ち主に 見せることになる。
 > 自動の分は 「忘れたときの 網」であって、手元の検査の 代わりではない。
@@ -104,14 +104,14 @@ node tools/check-ui.mjs
 git fetch origin main
 git checkout -B tmpmain origin/main
 git merge --no-ff <枝>
-# ← ここで もう一度 18本 全部
+# ← ここで もう一度 19本 全部
 git push origin tmpmain:main
 ```
 
 **「0件でした」と言うときは、どこで走らせたかを 必ず添える。**
 
 > **2026-11-24a から、ここは 機械も 見ている。**
-> main へ push したあと、GitHub で 17本が 走る。落ちていれば 赤が出る。
+> main へ push したあと、GitHub で 18本が 走る。落ちていれば 赤が出る。
 > ただし 走るのは **push した あと**である。**壊れた main を 止めてはくれない。**
 > 止めるのは、ここで 自分で 走らせる 一回だけ。
 
