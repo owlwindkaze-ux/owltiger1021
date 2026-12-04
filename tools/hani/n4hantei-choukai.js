@@ -61,7 +61,9 @@ const groups = GROUPS.map(([key, title]) => ({
   })
 }));
 
-const SET = { when: 'N4到達度判定テスト（第12週・2月末）', groups: groups };
+/* **実施は 第1週（12月・入職のすぐあと）。**「第12週・2月末」と 書いてあったのは
+   まちがい。職員用の冊子にも 新人コースの画面にも 第1週と 書いてある（2026-12-04b）。 */
+const SET = { when: 'N4到達度判定テスト（第1週・12月）', groups: groups };
 
 /* ---- ページに 入れる ---- */
 let src = fs.readFileSync(PAGE, 'utf8');
