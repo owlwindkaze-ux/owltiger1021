@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2026-12-02b';
+  var PAGE_VER = '2026-12-04a';
   var KEY = 'reloaded-for-shinjin';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -585,7 +585,14 @@ function renderWeek(today){
      いちばん先に見せたい「第1週のN4到達度判定テスト」が、
      12月7日まで 画面に出ない状態だった（2026-10-12d）。 */
   var tw = w || 1;
-  if (TEST_WEEK[tw]) tasks.push({ k:'', t:TEST_WEEK[tw].t, n:TEST_WEEK[tw].n, test:true });
+  /* **テストは 全部 紙である。**この行には 押せるものが 無い。
+     問題は ドライブに あり、実習生には 共有していない（開いても 入れない）。
+     持ち主から「**第1週のN4到達度テストが 見れない**」と 報告が あった（2026-12-04a）。
+     10本ある テストの どれにも リンクが 無く、第1週だけの 話ではなかったので、
+     **1か所ずつ 書かず、出すところで 1回だけ** 付ける。
+     1つずつ 書くと、テストを 足した人が また 書き忘れる。 */
+  var PAPER = '<b>紙で 職員から 受け取ります</b>（この画面では 開けません）。';
+  if (TEST_WEEK[tw]) tasks.push({ k:'', t:TEST_WEEK[tw].t, n:PAPER + TEST_WEEK[tw].n, test:true });
 
   /* 今日が月曜から何日目か。週の外（まだ始まっていない等）なら -1 */
   var DN = ['月','火','水','木','金','土','日'];
