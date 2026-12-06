@@ -9,7 +9,7 @@
 <script>
 /* 版を合わせる。ちがっていたら1度だけ読み込み直す。 */
 (function () {
-  var PAGE_VER = '2026-12-06a';
+  var PAGE_VER = '2026-12-06b';
   try {
     if (sessionStorage.getItem('vchk-staff')) return;
     fetch('../version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -118,6 +118,12 @@ a{color:var(--blue)}
     <span class="no">📅</span><span class="tx">
       <span class="n">月次確認テスト（4回分）<span class="badge ans">正解入り</span><span class="badge" style="background:#fff7ed;color:#9a3412;border:1px solid #fdba74;border-radius:5px;padding:.05rem .35rem;font-size:.7rem;font-weight:800;margin-left:.3rem">🔒 ドライブ</span></span>
       <span class="r">第4・8・12・20週 ／ 各20問15分。正解・聴解スクリプト・記録表つき</span></span><span class="ar">PDF →</span></a>
+  <!-- 第5回（2026-12-06b）。①〜④は第20週で終わっていて、第21〜28週に
+       累積のテストが 無かった。作る道具は tools/getsuji5.py。 -->
+  <a class="item" href="https://drive.google.com/file/d/1BVOOb0BFPHFWJmc0mHD_mvIA2fYmuNcD/view" target="_blank" rel="noopener">
+    <span class="no">⑤</span><span class="tx">
+      <span class="n">月次確認テスト 第5回<span class="badge ans">正解入り</span><span class="badge" style="background:#fff7ed;color:#9a3412;border:1px solid #fdba74;border-radius:5px;padding:.05rem .35rem;font-size:.7rem;font-weight:800;margin-left:.3rem">🔒 ドライブ</span></span>
+      <span class="r"><b>第28週（6/14の週）</b> ／ 20問15分。範囲は第21〜28週（N3の漢字184字・語彙608語・文型120項目）</span></span><span class="ar">PDF →</span></a>
   <a class="item" href="https://drive.google.com/file/d/11kbNJ1V4ijTHYFQOI00RcWOaocrEbEGs/view" target="_blank" rel="noopener">
     <span class="no">①</span><span class="tx">
       <span class="n">診断テスト 第1回（問題）</span><span class="badge" style="background:#fff7ed;color:#9a3412;border:1px solid #fdba74;border-radius:5px;padding:.05rem .35rem;font-size:.7rem;font-weight:800;margin-left:.3rem">🔒 ドライブ</span>
@@ -172,7 +178,7 @@ a{color:var(--blue)}
 
 </div>
 <footer>
-  職員用 ／ 版 <span id="ver">2026-12-06a</span>
+  職員用 ／ 版 <span id="ver">2026-12-06b</span>
 </footer>
 </div>
 
