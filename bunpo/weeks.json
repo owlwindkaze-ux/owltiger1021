@@ -154,21 +154,19 @@
      "n3-kanenai",
      "n3-e-nai",
      "n3-zaru-wo-enai",
-     "n3-you-ga-nai"
-    ],
-    "14": [
+     "n3-you-ga-nai",
      "n3-gatai",
      "n3-kaneru",
      "n3-kkonai",
      "n3-wake-ga-nai",
      "n3-wake-da",
-     "n3-wake-dewa-nai",
+     "n3-wake-dewa-nai"
+    ],
+    "14": [
      "n3-wake-niwa-ikanai",
      "n3-nai-koto-wa-nai",
      "n3-nai-koto-niwa",
-     "n3-zu-niwa-irarenai"
-    ],
-    "15": [
+     "n3-zu-niwa-irarenai",
      "n3-nai-dewa-irarenai",
      "n3-tewa-irarenai",
      "n3-beki-da",
@@ -178,11 +176,11 @@
      "n3-monoda-toozen",
      "n3-monoda-kaiko",
      "n3-mono-ga-aru",
-     "n3-mono-nara"
-    ],
-    "16": [
+     "n3-mono-nara",
      "n3-nimo-kakawarazu",
-     "n3-mono-no",
+     "n3-mono-no"
+    ],
+    "15": [
      "n3-kuseni",
      "n3-towa-ie",
      "n3-nagara-mo",
@@ -190,9 +188,7 @@
      "n3-to-shitemo",
      "n3-ni-shitemo",
      "n3-ni-shitewa",
-     "n3-ni-shiro-ni-shiro"
-    ],
-    "17": [
+     "n3-ni-shiro-ni-shiro",
      "n3-de-are",
      "n3-tatoe-temo",
      "n3-you-to-mo",
@@ -200,11 +196,11 @@
      "n3-kara-to-itte",
      "n3-yue-ni",
      "n3-sei-de",
-     "n3-okage-de",
-     "n3-mono-dakara",
-     "n3-dakara-koso"
+     "n3-okage-de"
     ],
-    "18": [
+    "16": [
+     "n3-mono-dakara",
+     "n3-dakara-koso",
      "n3-koto-kara",
      "n3-amari-ni",
      "n3-ageku-ni",
@@ -214,21 +210,19 @@
      "n3-dake-no-koto-wa-aru",
      "n3-hodo-wa-nai",
      "n3-ba-hodo",
-     "n3-nari-ni"
-    ],
-    "19": [
+     "n3-nari-ni",
      "n3-gimi",
      "n3-gachi",
      "n3-ppoi",
-     "n3-ge",
+     "n3-ge"
+    ],
+    "17": [
      "n3-mamire",
      "n3-darake",
      "n3-doori",
      "n3-mama-ni",
      "n3-ka-no-you-da",
-     "n3-furi-wo-suru"
-    ],
-    "20": [
+     "n3-furi-wo-suru",
      "n3-tsutsu-aru",
      "n3-ippou-da",
      "n3-tate",
@@ -237,10 +231,10 @@
      "n3-ni-taishite",
      "n3-ni-kanshite",
      "n3-ni-totte",
-     "n3-ni-okeru",
-     "n3-to-shite"
+     "n3-ni-okeru"
     ],
-    "21": [
+    "18": [
+     "n3-to-shite",
      "n3-no-moto-de",
      "n3-ni-motozuite",
      "n3-wo-moto-ni",
@@ -250,20 +244,18 @@
      "n3-ni-tsurete",
      "n3-ni-tomonatte",
      "n3-wo-tsuujite",
-     "n3-wo-megutte"
-    ],
-    "22": [
+     "n3-wo-megutte",
      "n3-wo-kikkake-ni",
      "n3-wo-chuushin-ni",
      "n3-wo-towazu",
-     "n3-mo-kamawazu",
+     "n3-mo-kamawazu"
+    ],
+    "19": [
      "n3-wa-tomokaku",
      "n3-nominarazu",
      "n3-bakari-de-naku",
      "n3-wa-mochiron",
-     "n3-ni-kuwaete"
-    ],
-    "23": [
+     "n3-ni-kuwaete",
      "n3-ue-ni",
      "n3-bakari-ni",
      "n3-dokoroka",
@@ -272,10 +264,10 @@
      "n3-sae-ba",
      "n3-sonkeigo-verbs",
      "n3-kenjougo-verbs",
-     "n3-o-ni-naru"
+     "n3-o-ni-naru",
+     "n3-o-suru"
     ],
-    "24": [
-     "n3-o-suru",
+    "20": [
      "n3-o-kudasaru",
      "n3-de-gozaimasu",
      "n3-you-nimo-nai",
@@ -283,20 +275,18 @@
      "n3-itadaku-request",
      "n3-kekkou-desu",
      "n3-you-ni-itashimasu",
-     "n3-osoreirimasu"
-    ],
-    "25": [
+     "n3-osoreirimasu",
      "n3-sashitsukaenakereba",
      "n3-itadaku-vs-kudasaru",
      "n3-mairu",
      "n3-totan-ni",
      "n3-ka-naika-no-uchi-ni",
      "n3-te-hajimete",
-     "n3-tekara-denaito",
-     "n3-nuki-de",
-     "n3-tabi-ni"
+     "n3-tekara-denaito"
     ],
-    "26": [
+    "21": [
+     "n3-nuki-de",
+     "n3-tabi-ni",
      "n3-ni-tsuke",
      "n3-shidai-da",
      "n3-shidai-desu",
@@ -305,20 +295,18 @@
      "n3-to-shitara",
      "n3-kara-suru-to",
      "n3-nara-dewa",
-     "n3-atte-no"
-    ],
-    "27": [
+     "n3-atte-no",
      "n3-to-itta",
      "n3-to-ittemo",
      "n3-to-iu-mono-da",
-     "n3-to-iu-mono-dewa-nai",
+     "n3-to-iu-mono-dewa-nai"
+    ],
+    "22": [
      "n3-to-iu-yori",
      "n3-to-ieba",
      "n3-nante",
      "n3-kurai-nara",
-     "n3-gurai-da"
-    ],
-    "28": [
+     "n3-gurai-da",
      "n3-koto-ka",
      "n3-koto-ni-wa",
      "n3-koto-naku",
@@ -327,7 +315,110 @@
      "n3-temade",
      "n3-naosu",
      "n3-ome-ni-kakaru",
-     "n3-o-go-moushiageru"
+     "n3-o-go-moushiageru",
+     "n3-001"
+    ],
+    "23": [
+     "n3-002",
+     "n3-004",
+     "n3-005",
+     "n3-006",
+     "n3-007",
+     "n3-008",
+     "n3-009",
+     "n3-014",
+     "n3-015",
+     "n3-016",
+     "n3-019",
+     "n3-020",
+     "n3-021",
+     "n3-023",
+     "n3-025"
+    ],
+    "24": [
+     "n3-026",
+     "n3-029",
+     "n3-032",
+     "n3-033",
+     "n3-034",
+     "n3-038",
+     "n3-039",
+     "n3-040",
+     "n3-041",
+     "n3-043",
+     "n3-044",
+     "n3-045",
+     "n3-046",
+     "n3-047",
+     "n3-048"
+    ],
+    "25": [
+     "n3-049",
+     "n3-055",
+     "n3-056",
+     "n3-057",
+     "n3-058",
+     "n3-059",
+     "n3-060",
+     "n3-061",
+     "n3-062",
+     "n3-064",
+     "n3-065",
+     "n3-066",
+     "n3-067",
+     "n3-068",
+     "n3-069"
+    ],
+    "26": [
+     "n3-070",
+     "n3-071",
+     "n3-073",
+     "n3-074",
+     "n3-075",
+     "n3-076",
+     "n3-077",
+     "n3-078",
+     "n3-079",
+     "n3-080",
+     "n3-084",
+     "n3-085",
+     "n3-086",
+     "n3-087",
+     "n3-088"
+    ],
+    "27": [
+     "n3-089",
+     "n3-090",
+     "n3-091",
+     "n3-092",
+     "n3-094",
+     "n3-095",
+     "n3-096",
+     "n3-097",
+     "n3-098",
+     "n3-099",
+     "n3-100",
+     "n3-101",
+     "n3-102",
+     "n3-103",
+     "n3-104"
+    ],
+    "28": [
+     "n3-105",
+     "n3-106",
+     "n3-108",
+     "n3-109",
+     "n3-110",
+     "n3-112",
+     "n3-113",
+     "n3-114",
+     "n3-115",
+     "n3-119",
+     "n3-122",
+     "n3-125",
+     "n3-126",
+     "n3-127",
+     "n3-128"
     ]
    }
   },
@@ -349,9 +440,7 @@
      "n3-wake-dewa-nai",
      "n3-wake-niwa-ikanai",
      "n3-nai-koto-wa-nai",
-     "n3-beki-da"
-    ],
-    "2": [
+     "n3-beki-da",
      "n3-beki-dewa-nai",
      "n3-koto-da",
      "n3-monoda-toozen",
@@ -364,14 +453,14 @@
      "n3-gimi",
      "n3-gachi",
      "n3-ppoi",
-     "n3-ge"
-    ],
-    "3": [
+     "n3-ge",
      "n3-doori",
      "n3-mama-ni",
      "n3-furi-wo-suru",
      "n3-kiru-kireru",
-     "n3-ni-kanshite",
+     "n3-ni-kanshite"
+    ],
+    "2": [
      "n3-ni-totte",
      "n3-to-shite",
      "n3-ni-shitagatte",
@@ -379,9 +468,7 @@
      "n3-wo-chuushin-ni",
      "n3-bakari-de-naku",
      "n3-wa-mochiron",
-     "n3-ni-kuwaete"
-    ],
-    "4": [
+     "n3-ni-kuwaete",
      "n3-ue-ni",
      "n3-sonkeigo-verbs",
      "n3-kenjougo-verbs",
@@ -394,9 +481,7 @@
      "n3-kekkou-desu",
      "n3-you-ni-itashimasu",
      "n3-osoreirimasu",
-     "n3-sashitsukaenakereba"
-    ],
-    "5": [
+     "n3-sashitsukaenakereba",
      "n3-itadaku-vs-kudasaru",
      "n3-mairu",
      "n3-tabi-ni",
@@ -406,9 +491,106 @@
      "n3-to-ieba",
      "n3-nante",
      "n3-gurai-da",
-     "n3-naosu",
+     "n3-naosu"
+    ],
+    "3": [
      "n3-ome-ni-kakaru",
-     "n3-o-go-moushiageru"
+     "n3-o-go-moushiageru",
+     "n3-001",
+     "n3-002",
+     "n3-004",
+     "n3-005",
+     "n3-006",
+     "n3-007",
+     "n3-008",
+     "n3-009",
+     "n3-014",
+     "n3-015",
+     "n3-016",
+     "n3-019",
+     "n3-020",
+     "n3-021",
+     "n3-023",
+     "n3-025",
+     "n3-026",
+     "n3-029",
+     "n3-032",
+     "n3-033",
+     "n3-034",
+     "n3-038",
+     "n3-039",
+     "n3-040",
+     "n3-041",
+     "n3-043",
+     "n3-044",
+     "n3-045",
+     "n3-046"
+    ],
+    "4": [
+     "n3-047",
+     "n3-048",
+     "n3-049",
+     "n3-055",
+     "n3-056",
+     "n3-057",
+     "n3-058",
+     "n3-059",
+     "n3-060",
+     "n3-061",
+     "n3-062",
+     "n3-064",
+     "n3-065",
+     "n3-066",
+     "n3-067",
+     "n3-068",
+     "n3-069",
+     "n3-070",
+     "n3-071",
+     "n3-073",
+     "n3-074",
+     "n3-075",
+     "n3-076",
+     "n3-077",
+     "n3-078",
+     "n3-079",
+     "n3-080",
+     "n3-084",
+     "n3-085",
+     "n3-086",
+     "n3-087"
+    ],
+    "5": [
+     "n3-088",
+     "n3-089",
+     "n3-090",
+     "n3-091",
+     "n3-092",
+     "n3-094",
+     "n3-095",
+     "n3-096",
+     "n3-097",
+     "n3-098",
+     "n3-099",
+     "n3-100",
+     "n3-101",
+     "n3-102",
+     "n3-103",
+     "n3-104",
+     "n3-105",
+     "n3-106",
+     "n3-108",
+     "n3-109",
+     "n3-110",
+     "n3-112",
+     "n3-113",
+     "n3-114",
+     "n3-115",
+     "n3-119",
+     "n3-122",
+     "n3-125",
+     "n3-126",
+     "n3-127",
+     "n3-128"
     ],
     "6": [
      "n3-ni-hokanaranai",

@@ -55,7 +55,15 @@ const vocabPlan = {};
       const bm = bv.length ? bv.reduce((s,c)=>s+rank[c],0)/bv.length : 0;
       return am - bm || a.word.localeCompare(b.word);
     });
-    const out = must.concat(restN3).slice(0, 1000);
+    /* **読める語は 全部 入れる**（2026-12-06a・z92）。
+       もとは `.slice(0, 1000)` で 1,000語で 切っていた。そのため
+       **620字だけで 読めるのに 入らない語が 219語**あった
+       ── 様々・更に・幸せ・賛成・時刻・種類・信頼・精神・息・命・
+       恐ろしい・お互い・観光 など、N3に ふつうに 出る語である。
+       切った理由は「1日24語では 続かない」だったが、
+       **1,219語でも 平日1日15語**（週76語）で、24語の 半分ほど。
+       読めない語（909語）は これまでどおり 入れない。 */
+    const out = must.concat(restN3);
     console.log('N3語彙：読める語', readable.length, '→ 必ず残す', must.length,
                 '＋ よく使う字の語', out.length - must.length, '＝', out.length, '語');
     return out;

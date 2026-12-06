@@ -70,6 +70,33 @@ for f in sorted(glob.glob(R + 'bunpo/grammar-*.json')):
                     bad('%s 答え「%s」が問題文の中にそのまま書いてあります\n'
                         '        %s' % (where, c[a], qt[:56]))
 
+# ── 同じ言い方が 二重に 入っていないか ─────────────────────────
+# `form` の 空白を 無視して くらべる。
+# 2026-10-30に N3を 128→244項目に 増やしたとき、**すでに N4・N2に あった
+# 言い方を 14組 二重に 入れた**（「名詞 ＋ によると」と「名詞＋によると」）。
+# 気づかないまま「文型558項目」と 総覧・説明書に 書いていた（2026-12-06a・z92）。
+# いまある14組は 持ち主の判断を 待つので 止めない。**これ以上 増やさない**ための 見張り。
+import io as _io
+import json as _json
+import re as _re
+_DUPOK = 14          # いま ある分。減らしたら この数も 下げる
+_rows = []
+for _L, _f in (('N5','bunpo/grammar-n5.json'), ('N4','bunpo/grammar-n4.json'),
+               ('N3','bunpo/grammar-n3.json'), ('N2','bunpo/grammar-n2.json'),
+               ('記録','bunpo/grammar-kiroku.json')):
+    for _it in _json.load(_io.open(R + _f, encoding='utf-8'))['grammar']:
+        _rows.append((_L, _it['id'], _re.sub(r'\s', '', _it.get('form', ''))))
+_by = collections.defaultdict(list)
+for _L, _i, _form in _rows:
+    _by[_form].append('%s/%s' % (_L, _i))
+_dup = {k: v for k, v in _by.items() if len(v) > 1}
+print('■ 文型 %d項目／同じ言い方の 組 %d（いま %d組まで よい）'
+      % (len(_rows), len(_dup), _DUPOK))
+if len(_dup) > _DUPOK:
+    _new = list(_dup)[_DUPOK:]
+    ng.append('同じ言い方の 文型が %d組に 増えました（%d組まで）。足した分: %s'
+              % (len(_dup), _DUPOK, '／'.join(_new[:4])))
+print()
 print('■ 文型の選択問題 %d問' % n)
 for L in ('N5', 'N4', 'N3', 'N2', '記録'):
     print('   %-3s %4d問' % (L, lv[L]))
