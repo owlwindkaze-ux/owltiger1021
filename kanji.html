@@ -725,7 +725,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-06c';   // 更新日（版）
+const VERSION = '2026-12-06d';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1394,11 +1394,19 @@ function showSentence(w) {
     const txt = Array.isArray(v) ? v[0] : v;
     const sur = Array.isArray(v) ? v[1] : w.word;
     sec.style.display = '';
+    /* 例文の インドネシア語訳（2026-12-06d）。
+       **もとの sentences.json は さわらない。**読む所が 11か所 あり、
+       値が 文字列だったり [例文, 文中の形, 読み] の 3つ組だったりする。
+       別の ファイル（`sentences-id.json`）に 分けて、
+       **あれば 出す／無ければ 日本語だけ**にする。 */
+    const idv = SENT_ID[w.word];
     box.innerHTML = h(txt).split(h(sur)).join(
-      '<b style="color:var(--blue)">' + h(sur) + '</b>');
+      '<b style="color:var(--blue)">' + h(sur) + '</b>')
+      + (idv ? '<div style="font-size:.84rem;font-style:italic;color:var(--muted);'
+             + 'margin-top:.35rem;line-height:1.6">' + h(idv) + '</div>' : '');
   };
-  if (Object.keys(SENT).length) put();
-  else loadSentences().then(put);          /* まだ読んでいなければ読んでから */
+  if (Object.keys(SENT).length) { loadSentencesId().then(put); }
+  else loadSentences().then(loadSentencesId).then(put);
 }
 /** 同じ表記で **読みが2つ**ある語の、もう一つの読み（意味も例文もちがう）。
     「開く」は あく（terbuka）と ひらく（催す）で 別の言葉に近い。
@@ -1674,6 +1682,13 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.f
 const pick = (arr, n) => shuffle([...arr]).slice(0, n);
 
 /* ---------- 例文データ（JLPT形式の問題で使う） ---------- */
+/* 例文の インドネシア語訳。**無くても 画面は 動く**（日本語だけ 出る）。 */
+let SENT_ID = {}, sentIdPromise = null;
+function loadSentencesId() {
+  return sentIdPromise || (sentIdPromise = fetch('sentences-id.json', { cache: 'no-cache' })
+    .then(r => r.json()).then(j => (SENT_ID = j.sentences_id || {}))
+    .catch(() => (SENT_ID = {})));
+}
 let SENT = {}, sentPromise = null;
 function loadSentences() {
   return sentPromise || (sentPromise = fetch('sentences.json', { cache: 'no-cache' })
