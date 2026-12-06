@@ -8,6 +8,11 @@ const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
 const { withRuby } = require(__dirname + '/../hani/ruby.js');
 /* 学習者が読むところは、N4を超える漢字にふりがなを付ける */
 const R = s => withRuby(esc(s));
+/* **1日あたりの数は 手で 書かない。**ここは 手書きで、文型を 275→366項目に
+   増やしたとき「1日2項目」のまま 古くなっていた（2026-12-06a・z92）。
+   この道具の 冒頭に「手で書くと直し忘れて古くなる」と 自分で 書いてあるのに、
+   その すぐ下で 手で 書いていた。 */
+const per = (n, tan) => R('（平日1日' + Math.round(n / 5) + tan + '）');
 const PHASE = w => w<=4 ? 'ならし（N5）' : w<=12 ? 'N4を仕上げる' : w<=16 ? 'N3へ切りかえる' : '100日コース 第'+(w-16)+'週';
 
 /* ここから下の数は、必ず数えて出す。手で書くと直し忘れて古くなる（実際に
@@ -127,9 +132,9 @@ ${overview}
 for (let w=1; w<=4; w++){
   pages.push(`<div class="pg">
   <h2>${R('第'+w+'週　'+PHASE(w))}<span>${md(mon(w))}（月）〜${md(sun(w))}（日）　1日15分</span></h2>
-  <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${R('（平日1日5字）')}</h3>
+  <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${per((P.kanjiPlan[w]||[]).length,'字')}</h3>
   ${kanjiHtml(P.kanjiPlan[w]||[])}
-  <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${R('（平日1日10語）')}</h3>
+  <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
   </div>`);
 }
@@ -137,11 +142,11 @@ for (let w=1; w<=4; w++){
 for (let w=5; w<=12; w++){
   pages.push(`<div class="pg">
   <h2>${R('第'+w+'週　'+PHASE(w))}<span>${md(mon(w))}（月）〜${md(sun(w))}（日）　1日30分</span></h2>
-  <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${R('（平日1日4字）')}</h3>
+  <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${per((P.kanjiPlan[w]||[]).length,'字')}</h3>
   ${kanjiHtml(P.kanjiPlan[w]||[])}
-  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${R('（平日1日3項目）')}</h3>
+  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,R('項目'))}</h3>
   ${gramHtml(P.gramPlan[w]||[])}
-  <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${R('（平日1日17語）')}</h3>
+  <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
   </div>`);
 }
@@ -170,11 +175,11 @@ for (let w=13; w<=28; w++){
   pages.push(`<div class="pg">
   <h2>${R('第'+w+'週　'+PHASE(w))}<span>${md(mon(w))}（月）〜${md(sun(w))}（日）　${R(w<=16 ? '1日55分' : '1日65分')}</span></h2>
   ${WNOTE[w] || ''}
-  <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${R('（平日1日5字）')}</h3>
+  <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${per((P.kanjiPlan[w]||[]).length,'字')}</h3>
   ${kanjiHtml(P.kanjiPlan[w]||[])}
-  <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${R('（平日1日13語）')}</h3>
+  <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
-  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${R('（平日1日2項目）')}</h3>
+  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,R('項目'))}</h3>
   ${gramHtml(P.gramPlan[w]||[])}
   </div>`);
 }
