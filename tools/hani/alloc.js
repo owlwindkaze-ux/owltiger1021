@@ -69,10 +69,41 @@ const vocabPlan = {};
     return out;
   })();
 
+  /* ---- 現場で 使う順に 並べる（2026-12-06c・持ち主の求め）----
+     もとは データの 並び（あいうえお順）の まま 配って いた。そのため
+     第1週に 覚える50語が「ああ・あそこ・あちら・あっち・あなた」だった。
+     漢字は 頻度順なのに（日・一・国・会・人…）、語彙だけ 辞書の順だった。
+
+     「現場で 使う」を どう 測るか。
+     介護・記録・現場の **1,448語**が この施設の 言葉そのものである。
+     そこで **その語の 漢字が、1,448語の中で どれだけ 使われているか**を 見る。
+     食・部・体・薬・入・手・護・血・口 … のような字で できた語が 先に来る。
+     漢字の数で 測るので、**語の切れ目を 当てる必要が ない**（確かめられる）。
+
+     かな・カタカナ語（401語）は 漢字が 無いので この物差しに 乗らない。
+     取り分で 先に取る 仕組みは そのままにして、**順番は 変えない**。 */
+  const genba = {};
+  vw.forEach(w => {
+    if (['介護', '記録', '現場'].includes(w.level)) {
+      charsOf(w).forEach(c => { genba[c] = (genba[c] || 0) + 1; });
+    }
+  });
+  const gscore = w => {
+    const cs = charsOf(w);
+    if (!cs.length) return -1;                       /* かな語は 並べ替えない */
+    return cs.reduce((s, c) => s + (genba[c] || 0), 0) / cs.length;
+  };
+  const byGenba = list => {
+    const kana = list.filter(w => charsOf(w).length === 0);      /* 元の順のまま */
+    const kan = list.filter(w => charsOf(w).length > 0)
+      .sort((a, b) => gscore(b) - gscore(a) || a.word.localeCompare(b.word, 'ja'));
+    return kan.concat(kana);
+  };
+
   const pools = [
-    { weeks:[1,2,3,4],           per:50, list: vw.filter(w => w.level==='N5') },
-    { weeks:[5,6,7,8,9,10,11,12], per:null, list: vw.filter(w => w.level==='N4') },
-    { weeks:[13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28], per:null, list: N3W }
+    { weeks:[1,2,3,4],           per:50, list: byGenba(vw.filter(w => w.level==='N5')) },
+    { weeks:[5,6,7,8,9,10,11,12], per:null, list: byGenba(vw.filter(w => w.level==='N4')) },
+    { weeks:[13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28], per:null, list: byGenba(N3W) }
   ];
   pools.forEach(pool => {
     const used = new Set();
@@ -111,6 +142,12 @@ const vocabPlan = {};
       take(it => charsOf(it).some(c => thisWeek.has(c)));
       take(it => { const c = charsOf(it); return c.length && c.every(x => learned.has(x)); });
       take(() => true);
+      /* **週の中も 現場で使う順に 並べる**（2026-12-06c）。
+         ⓪で かな語の 取り分を 先に 取るので、並べ直さないと
+         その週の 先頭が「ああ・あそこ・あちら」のまま になる。
+         持ち主が 気にされたのは まさに そこだった。
+         かな語（得点 −1）は 後ろに まとまる。 */
+      pick.sort((a, b) => gscore(b) - gscore(a) || a.word.localeCompare(b.word, 'ja'));
       vocabPlan[w] = pick;
     });
   });

@@ -1,6 +1,6 @@
 {
  "name": "JLPT N5–N3 熟語＋現場用語",
- "count": 6665,
+ "count": 6667,
  "levels": [
   "N5",
   "N4",
@@ -85,7 +85,7 @@
   {
    "file": "vocab-n5.json",
    "level": "N5",
-   "count": 704
+   "count": 706
   },
   {
    "file": "vocab-n4.json",
@@ -118,9 +118,9 @@
    "count": 757
   }
  ],
- "total": 6665,
+ "total": 6667,
  "level_totals": {
-  "N5": 704,
+  "N5": 706,
   "N4": 650,
   "N3": 2128,
   "N2": 1735,

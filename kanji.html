@@ -725,7 +725,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-06b';   // 更新日（版）
+const VERSION = '2026-12-06c';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1014,8 +1014,11 @@ function sortKanji(arr, mode, pinNum) {
   return a;
 }
 /* 数の順。十→百→千→万→億→兆 は 位が 上がる順に 並べる。 */
+/* **零（0）も 入れる**（2026-12-06c・持ち主の求め）。
+   はじめ 外して いた（N2で、いまは「0」と 書くため）が、
+   数の 並びとしては 0から 始まるのが 自然である。 */
 const NUMORD = {};
-'一二三四五六七八九十百千万億兆'.split('').forEach((c, i) => { NUMORD[c] = i; });
+'零一二三四五六七八九十百千万億兆'.split('').forEach((c, i) => { NUMORD[c] = i; });
 
 /* ---------- list ---------- */
 /* 波ダッシュは 〜(U+301C) と ～(U+FF5E) の2種類があり、端末やIMEでどちらが
@@ -1282,10 +1285,12 @@ function filterVocab() {
    「二日 ふつか」「二十日 はつか」は **字から 読みが 推せない**。
    あいうえお順だと ここのか→とおか→なのか…と ばらけ、
    **1日から順に 並べて 覚える**ことが できなかった。
-   `一日` は いちにち（期間）が 見出しで、ついたち は もう一つの読み（alt）。 */
+   `一日` は いちにち（期間）が 見出しで、ついたち は もう一つの読み（alt）。
+   **十四日・二十四日も 入れた**（2026-12-06c）。「四日」と 同じ よっか と 読む。
+   データに 無かったので 足した。 */
 const DAYORD = {};
-['一日', '二日', '三日', '四日', '五日', '六日', '七日', '八日', '九日', '十日', '二十日']
-  .forEach((w, i) => { DAYORD[w] = i; });
+['一日', '二日', '三日', '四日', '五日', '六日', '七日', '八日', '九日', '十日',
+ '十四日', '二十日', '二十四日'].forEach((w, i) => { DAYORD[w] = i; });
 function vCmp(mode) {
   const day = x => DAYORD[x.word] ?? 99;
   const kana = (a, b) => a.reading.localeCompare(b.reading, 'ja');
