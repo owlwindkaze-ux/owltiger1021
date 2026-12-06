@@ -43,6 +43,9 @@ pre{background:#f7f9fb;border:1px solid #dde5ec;border-radius:3px;
  padding:2mm 3mm;overflow-wrap:break-word;white-space:pre-wrap;
  font-size:8.5pt;margin:0 0 3mm;page-break-inside:avoid}
 pre code{background:none;padding:0}
+/* ふりがな（--ruby のとき）。rt は 小さく、行間を 広げすぎない */
+ruby rt{font-size:5.6pt;color:#55606c;font-weight:400}
+ruby{ruby-position:over}
 blockquote{margin:0 0 3mm;padding:1mm 0 1mm 3mm;border-left:4px solid #d5dee7;
  color:#4a5866}
 hr{border:0;border-top:1px solid #d5dee7;margin:5mm 0}
@@ -67,6 +70,17 @@ def main():
 
     # 見出しの直後で 改ページされると 読みにくいので、章の頭だけ 改ページを許す
     html = re.sub(r'<h1>', '<h1 class="top">', html, count=1)
+
+    # ふりがな。**`--ruby` を 付けたときだけ** 効かせる（2026-12-06b）。
+    # いつも 効かせると、SPEC.md の 中で 例として 書いてある
+    # `手書《てが》き` のような 8か所が 仕様書のPDFで 変わってしまう。
+    # 実習生が 読むもの（月次確認テストなど）でだけ 使う。
+    if '--ruby' in sys.argv:
+        html = re.sub(r'([一-鿿々]+)《([ぁ-んー]+)》',
+                      r'<ruby>\1<rt>\2</rt></ruby>', html)
+        if '《' in html:
+            print('× 読みの 書き方が おかしい所が あります（《》が 残りました）')
+            return 1
 
     out = ('<!doctype html><html lang="ja"><head><meta charset="utf-8">'
            '<title>%s</title><style>%s</style></head><body>%s</body></html>'
