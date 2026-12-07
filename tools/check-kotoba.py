@@ -242,6 +242,42 @@ for f in sorted(_g.glob(R + 'vocab-*.json')):
                 bad('%s：altの読み（文中）がひらがなだけではありません' % nm)
 print('   %d件' % ALTOK)
 
+# ── 和語の数え方の 読み（2026-12-07）────────────────────────
+# 持ち主が 見つけた：「三つ数えて立ちましょう」の 読みが
+# **さんつ**かぞえて… になっていた（正しくは **みっつ**）。
+# 「三つ」は 和語の数え方なので、漢数字の 音読み（さん・に・し…）に
+# 「つ」を つないだ 読みには ならない。
+#
+# 「四つ角（よつかど）」のように **よっつ とは ならない**語も あるので、
+# 「正しい読みか」ではなく **「出てはいけない形か」**だけを 見る。
+# 音読み＋つ（さんつ・につ・しつ…）が 語頭に 来たら 止める。
+print()
+print('■ 和語の数え方の 読み')
+ONTSU = {'一つ': ('いちつ',), '二つ': ('につ',), '三つ': ('さんつ',),
+         '四つ': ('しつ', 'よんつ'), '五つ': ('ごつ',), '六つ': ('ろくつ',),
+         '七つ': ('しちつ', 'ななつつ'), '八つ': ('はちつ',),
+         '九つ': ('くつ', 'きゅうつ')}
+KAZOE = 0
+for f in sorted(_g.glob(R + 'vocab-*.json')):
+    if f.endswith('/vocab.json'):
+        continue
+    try:
+        d = json.load(io.open(f, encoding='utf-8'))
+    except Exception:
+        continue
+    for w in d.get('words', []):
+        for k, ngs in ONTSU.items():
+            if not str(w.get('word') or '').startswith(k):
+                continue
+            KAZOE += 1
+            r = str(w.get('reading') or '')
+            for x in ngs:
+                if r.startswith(x):
+                    bad('%s %s：読みが「%s…」です。'
+                        '「%s」は 和語の数え方なので 音読み＋つ には なりません'
+                        % (os.path.basename(f), w['word'], x, k))
+print('   %d件' % KAZOE)
+
 print()
 print('=' * 54)
 print('おかしいところ: %d件' % len(ng))
