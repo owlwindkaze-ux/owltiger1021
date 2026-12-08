@@ -77,16 +77,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿男＿ の読み方は？",
+     "q": "＿飲む＿ の読み方は？",
      "choices": [
-      "おとこ",
-      "おとうこ",
-      "おとこう",
-      "おっとこ"
+      "のむ",
+      "もつ",
+      "のうむ",
+      "ふくすい"
      ],
      "answer": 0,
-     "explain": "男（おとこ）",
-     "explain_id": "laki-laki"
+     "explain": "飲む（のむ）",
+     "explain_id": "minum"
     }
    ]
   },
@@ -97,16 +97,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "せんせい ／　guru, dosen",
+     "q": "あびる ／　mandi, menyiram tubuh",
      "choices": [
-      "先声",
-      "先生",
-      "党生",
-      "兆生"
+      "決びる",
+      "浴びる",
+      "河びる",
+      "海びる"
      ],
      "answer": 1,
-     "explain": "先生（せんせい）",
-     "explain_id": "guru, dosen"
+     "explain": "浴びる（あびる）",
+     "explain_id": "mandi, menyiram tubuh"
     }
    ]
   },
@@ -117,56 +117,56 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「sedikit」の意味の言葉は、どれですか。",
+     "q": "「menulis」の意味の言葉は、どれですか。",
      "choices": [
-      "少ない",
-      "カップ",
-      "川; 河",
-      "カレー"
+      "所",
+      "有名",
+      "書く",
+      "そう"
      ],
-     "answer": 0,
-     "explain": "少ない（すくない）",
-     "explain_id": "sedikit"
+     "answer": 2,
+     "explain": "書く（かく）",
+     "explain_id": "menulis"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿道＿ とだいたい同じ意味の言葉は？",
+     "q": "独《どく》＿語＿",
      "choices": [
-      "通り",
-      "千",
-      "売る",
-      "～語"
+      "ごう",
+      "ご",
+      "き",
+      "な"
      ],
-     "answer": 0,
-     "explain": "道",
-     "explain_id": "通り（jalan）"
+     "answer": 1,
+     "explain": "独語（どくご）",
+     "explain_id": "berbicara sendiri　／　語：bahasa, kata, bercerita"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "西",
+     "q": "「kota kecil」の意味の言葉は、どれですか。",
      "choices": [
-      "せん",
-      "にっし",
-      "にし",
-      "にじ"
+      "葉書",
+      "西",
+      "町",
+      "便利"
      ],
      "answer": 2,
-     "explain": "西（にし）",
-     "explain_id": "barat, Spanyol"
+     "explain": "町（まち）",
+     "explain_id": "kota kecil"
     }
    ]
   },
@@ -177,121 +177,81 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿道＿ の読み方は？",
+     "q": "＿片仮名＿ の読み方は？",
      "choices": [
-      "みち",
-      "きく",
-      "みぢ",
-      "みっち"
+      "がたかな",
+      "かたかな",
+      "かったかな",
+      "かたがな"
      ],
-     "answer": 0,
-     "explain": "道（みち）",
-     "explain_id": "jalan"
+     "answer": 1,
+     "explain": "片仮名（かたかな）",
+     "explain_id": "katakana"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「sedikit」の意味の言葉は、どれですか。",
-     "choices": [
-      "水",
-      "かかる",
-      "かける",
-      "少し"
-     ],
-     "answer": 3,
-     "explain": "少し（すこし）",
-     "explain_id": "sedikit"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "独《どく》＿語＿",
-     "choices": [
-      "き",
-      "す",
-      "ごう",
-      "ご"
-     ],
-     "answer": 3,
-     "explain": "独語（どくご）",
-     "explain_id": "berbicara sendiri　／　語：bahasa, kata, bercerita"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿口＿ の読み方は？",
-     "choices": [
-      "ぐち",
-      "くっち",
-      "くち",
-      "くぢ"
-     ],
-     "answer": 2,
-     "explain": "口（くち）",
-     "explain_id": "mulut; lowongan kerja"
-    }
-   ]
-  },
-  "問題10": {
-   "label": "問題10",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "なまえ ／　nama",
+     "q": "いんすいりょう ／　jumlah cairan yang diminum",
      "choices": [
-      "商前",
-      "名前",
-      "名刷",
-      "周前"
+      "引水量",
+      "館水量",
+      "飽水量",
+      "飲水量"
      ],
-     "answer": 1,
-     "explain": "名前（なまえ）",
-     "explain_id": "nama"
+     "answer": 3,
+     "explain": "飲水量（いんすいりょう）",
+     "explain_id": "jumlah cairan yang diminum"
     }
    ]
   },
-  "問題11": {
-   "label": "問題11",
+  "問題8": {
+   "label": "問題8",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「telepon」の意味の言葉は、どれですか。",
+     "q": "「buah-buahan」の意味の言葉は、どれですか。",
      "choices": [
-      "電話",
-      "千",
-      "聞く",
-      "平仮名"
+      "電車",
+      "白い",
+      "経口薬",
+      "果物"
      ],
-     "answer": 0,
-     "explain": "電話（でんわ）",
-     "explain_id": "telepon"
+     "answer": 3,
+     "explain": "果物（くだもの）",
+     "explain_id": "buah-buahan"
     }
    ]
   },
-  "問題12": {
-   "label": "問題12",
+  "問題9": {
+   "label": "問題9",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿所＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "〜所",
+      "台所",
+      "する",
+      "寝る"
+     ],
+     "answer": 0,
+     "explain": "所",
+     "explain_id": "〜所（tempat）"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
    "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji ini",
@@ -299,14 +259,54 @@
     {
      "q": "口",
      "choices": [
-      "くち",
       "くっち",
-      "ぐち",
-      "くぢ"
+      "くち",
+      "くぢ",
+      "ぐち"
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": "口（くち）",
      "explain_id": "mulut"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿方＿ の読み方は？",
+     "choices": [
+      "がた",
+      "かた",
+      "かだ",
+      "かった"
+     ],
+     "answer": 1,
+     "explain": "方（かた）",
+     "explain_id": "orang (bentuk hormat); cara"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "のむ ／　minum",
+     "choices": [
+      "引む",
+      "飲む",
+      "飽む",
+      "院む"
+     ],
+     "answer": 1,
+     "explain": "飲む（のむ）",
+     "explain_id": "minum"
     }
    ]
   },

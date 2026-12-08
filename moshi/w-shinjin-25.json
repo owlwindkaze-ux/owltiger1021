@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 14,
+  "言語知識": 13,
   "読解": 4,
   "聴解": 4,
-  "合計": 22
+  "合計": 21
  },
  "parts": [
   {
@@ -30,8 +30,7 @@
     "問題11",
     "問題12",
     "問題13",
-    "問題14",
-    "問題15"
+    "問題14"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -63,7 +62,6 @@
   "問題12",
   "問題13",
   "問題14",
-  "問題15",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -72,284 +70,265 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "おもわず ／　tanpa sadar, spontan",
-     "choices": [
-      "刺わず",
-      "糸わず",
-      "士わず",
-      "思わず"
-     ],
-     "answer": 3,
-     "explain": "思わず（おもわず）",
-     "explain_id": "tanpa sadar, spontan"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「bertemu tiba-tiba, tidak sengaja」の意味の言葉は、どれですか。",
-     "choices": [
-      "ハンサム",
-      "ばったり",
-      "ビール",
-      "加わる"
-     ],
-     "answer": 1,
-     "explain": "ばったり（ばったり）",
-     "explain_id": "bertemu tiba-tiba, tidak sengaja"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿遅＿い",
-     "choices": [
-      "おそう",
-      "おうそ",
-      "おっそ",
-      "おそ"
-     ],
-     "answer": 3,
-     "explain": "遅い（おそい）",
-     "explain_id": "lambat, terlambat　／　遅：lambat, terlambat, kemudian"
-    }
-   ]
-  },
-  "問題4": {
-   "label": "問題4",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿進める＿ の読み方は？",
+     "q": "＿すぐに戻ります＿ の読み方は？",
      "choices": [
-      "すっすめる",
-      "すすめる",
-      "すずめる",
-      "ずすめる"
+      "すくにもどります",
+      "すぐにもどりまず",
+      "すぐにもどります",
+      "すぐにもどうります"
+     ],
+     "answer": 2,
+     "explain": "すぐに戻ります（すぐにもどります）",
+     "explain_id": "Saya segera kembali"
+    }
+   ]
+  },
+  "問題2": {
+   "label": "問題2",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "こうしゅくよぼう ／　pencegahan kontraktur",
+     "choices": [
+      "効縮予防",
+      "拘縮予除",
+      "拘縮予棒",
+      "拘縮予防"
+     ],
+     "answer": 3,
+     "explain": "拘縮予防（こうしゅくよぼう）",
+     "explain_id": "pencegahan kontraktur"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「pertimbangan」の意味の言葉は、どれですか。",
+     "choices": [
+      "姓名",
+      "清拭",
+      "印刷",
+      "考慮"
+     ],
+     "answer": 3,
+     "explain": "考慮（こうりょ）",
+     "explain_id": "pertimbangan"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "＿抱＿く",
+     "choices": [
+      "もど",
+      "いだ",
+      "いた",
+      "ひつ"
      ],
      "answer": 1,
-     "explain": "進める（すすめる）",
-     "explain_id": "memajukan, melanjutkan"
+     "explain": "抱く（いだく）",
+     "explain_id": "memeluk, menyimpan (perasaan)　／　抱：memeluk, mendekap"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "＿＿＿、ご病歴を教えていただけますか。",
+     "q": "さす ／　menyinari, memancar (cahaya)",
      "choices": [
-      "構いませんが",
-      "恐縮ですので",
-      "差し支えなければ",
-      "申し訳ありませんが"
+      "燃える",
+      "沈む",
+      "滴",
+      "射す"
      ],
-     "answer": 2,
-     "explain": "【差し支えなければ】",
-     "explain_id": "Kata bantalan yang diletakkan sebelum pertanyaan pribadi adalah 「差し支えなければ」."
+     "answer": 3,
+     "explain": "射す（さす）",
+     "explain_id": "menyinari, memancar (cahaya)"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "医師が病状を丁寧に説明＿＿＿。",
+     "q": "「menyeka badan」の意味の言葉は、どれですか。",
      "choices": [
-      "してくださいました",
-      "していただきました",
-      "してあげました",
-      "してもらいました"
+      "燃やす",
+      "はさみ",
+      "操縦",
+      "清拭"
      ],
-     "answer": 0,
-     "explain": "【〜てくださる／〜ていただく（使い分け）】",
-     "explain_id": "Ketika 「医師が」 (pelaku tindakan) menjadi subjek, pakai 「〜てくださいました」. 「〜ていただきました」 memerlukan pelaku ditandai dengan 「に」."
+     "answer": 3,
+     "explain": "清拭（せいしき）",
+     "explain_id": "menyeka badan"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "ナースコールに対して「＿＿＿。少々お待ちください」と言う。",
+     "q": "＿遠＿く",
      "choices": [
-      "行きます",
-      "来ます",
-      "参ります",
-      "伺います"
+      "どお",
+      "とお",
+      "とうお",
+      "とおう"
      ],
-     "answer": 2,
-     "explain": "【参ります／伺います（謙譲の移動動詞）】",
-     "explain_id": "Saat menjawab telepon atau panggilan perawat dengan sopan mengatakan \"saya akan pergi/datang\", pakai 「参ります」."
+     "answer": 1,
+     "explain": "遠く（とおく）",
+     "explain_id": "jauh　／　遠：jauh"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "立ち上がった＿＿＿、めまいがしたそうです。",
+     "q": "＿尊重＿ の読み方は？",
      "choices": [
-      "とたんに",
-      "うちに",
-      "たびに",
-      "ところ"
+      "そちょう",
+      "そんちょう",
+      "そうんちょう",
+      "そんちょうう"
      ],
-     "answer": 0,
-     "explain": "【〜たとたん（に）】",
-     "explain_id": "た形＋とたんにで「〜した瞬間に」という意味になります。たびに（毎回）、ところ（〜している最中）、うちに（〜の間に）は、この文脈には合いません。"
+     "answer": 1,
+     "explain": "尊重（そんちょう）",
+     "explain_id": "menghargai, menghormati"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ナースコールを＿＿＿かのうちに、担当の職員が来てくれた。",
+     "q": "たま ／　bola, bulatan, koin",
      "choices": [
-      "押したか押さなかった",
-      "押そうか押すまいか",
-      "押すか押さない",
-      "押していたか押していないか"
+      "印刷",
+      "同居",
+      "針",
+      "玉"
      ],
-     "answer": 2,
-     "explain": "【〜か〜ないかのうちに】",
-     "explain_id": "〜か〜ないかのうちにでは、同じ動詞の辞書形とない形を使います。「押すか押さない」が正解です。"
+     "answer": 3,
+     "explain": "玉（たま）",
+     "explain_id": "bola, bulatan, koin"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "夜勤を＿＿＿初めて、体力の必要さに気づいた。",
+     "q": "「rinci, mendalam, lengkap」の意味の言葉は、どれですか。",
      "choices": [
-      "経験して",
-      "経験したら",
-      "経験する",
-      "経験するなら"
+      "訴える",
+      "経管栄養",
+      "詳しい",
+      "国境"
      ],
-     "answer": 0,
-     "explain": "【〜てはじめて】",
-     "explain_id": "「〜て初めて」は動詞のて形に接続します。「経験して」が正解です。"
+     "answer": 2,
+     "explain": "詳しい（くわしい）",
+     "explain_id": "rinci, mendalam, lengkap"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "手を＿＿＿からでないと、食事介助を始めてはいけません。",
+     "q": "上＿等＿",
      "choices": [
-      "洗った",
-      "洗う",
-      "洗って",
-      "洗おう"
+      "とう",
+      "とうう",
+      "おく",
+      "どう"
      ],
-     "answer": 2,
-     "explain": "【〜てからでないと／でなければ】",
-     "explain_id": "「〜てからでないと」はて形に接続します。「洗って」が正解です。"
+     "answer": 0,
+     "explain": "上等（じょうとう）",
+     "explain_id": "kelas satu, berkualitas tinggi　／　等：setara, kelas, dan lain-lain"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "今日は説明＿＿＿、実際にやってみましょう。",
+     "q": "＿仏像＿ の読み方は？",
      "choices": [
-      "抜きで",
-      "抜けて",
-      "抜きを",
-      "抜きが"
+      "ぶっつぞう",
+      "ぶつぞ",
+      "ふつぞう",
+      "ぶつぞう"
      ],
-     "answer": 0,
-     "explain": "【〜抜きで／抜きに】",
-     "explain_id": "「〜抜きで」は「〜なしで」という意味の決まった形です。「抜きが」「抜きを」という助詞の使い方は誤りです。"
+     "answer": 3,
+     "explain": "仏像（ぶつぞう）",
+     "explain_id": "patung Buddha"
     }
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
    "items": [
     {
-     "q": "立ち上がった　＿＿　＿＿　★　＿＿　ました。",
+     "q": "食事の前は　＿＿　＿＿　＿＿　★　います。",
      "choices": [
-      "とたん",
-      "ふらついて",
-      "に",
-      "しまわれ"
+      "洗うことに",
+      "なって",
+      "必ず",
+      "手を"
      ],
      "answer": 1,
-     "explain": "正しい順は「立ち上がったとたんにふらついてしまわれました。」。【〜たとたん（に）】　したすぐあとに起きた。"
+     "explain": "正しい順は「食事の前は必ず手を洗うことになっています。」。【〜ことになっている】　決まりは「〜ことになっている」。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
-   "name": "文の組み立て",
-   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
-   "items": [
-    {
-     "q": "ご本人の話を　＿＿　★　＿＿　＿＿。",
-     "choices": [
-      "理由が",
-      "聞いて",
-      "はじめて",
-      "分かりました"
-     ],
-     "answer": 2,
-     "explain": "正しい順は「ご本人の話を聞いてはじめて理由が分かりました。」。【〜てはじめて】　それがあって やっと。"
-    }
-   ],
-   "label": "問題14"
-  },
-  "問題15": {
-   "label": "問題15",
+   "label": "問題14",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",

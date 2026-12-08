@@ -74,81 +74,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「egois, mau menang sendiri, keras kepala」の意味の言葉は、どれですか。",
-     "choices": [
-      "ラケット",
-      "ワイン",
-      "わがまま",
-      "出会い"
-     ],
-     "answer": 2,
-     "explain": "わがまま（わがまま）",
-     "explain_id": "egois, mau menang sendiri, keras kepala"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿負＿け",
-     "choices": [
-      "ず",
-      "ま",
-      "み",
-      "の"
-     ],
-     "answer": 1,
-     "explain": "負け（まけ）",
-     "explain_id": "kekalahan　／　負：menanggung, kalah, mengalahkan"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿大人しい＿ の読み方は？",
+     "q": "＿教わる＿ の読み方は？",
      "choices": [
-      "おとうなしい",
-      "おとなしい",
-      "おうとなしい",
-      "おとなじい"
+      "おそうわる",
+      "おぞわる",
+      "おうそわる",
+      "おそわる"
      ],
-     "answer": 1,
-     "explain": "大人しい（おとなしい）",
-     "explain_id": "penurut, pendiam"
+     "answer": 3,
+     "explain": "教わる（おそわる）",
+     "explain_id": "diajari, belajar dari"
     }
    ]
   },
-  "問題4": {
-   "label": "問題4",
+  "問題2": {
+   "label": "問題2",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "かさなる ／　bertumpuk, tumpang tindih",
+     "choices": [
+      "柔なる",
+      "量なる",
+      "住なる",
+      "重なる"
+     ],
+     "answer": 3,
+     "explain": "重なる（かさなる）",
+     "explain_id": "bertumpuk, tumpang tindih"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「dengan sengaja」の意味の言葉は、どれですか。",
+     "q": "「piutang, pinjaman yang diberikan」の意味の言葉は、どれですか。",
      "choices": [
-      "守備",
-      "センター",
-      "生命",
-      "わざと"
+      "貸し",
+      "半ば",
+      "田",
+      "頭髪"
      ],
-     "answer": 3,
-     "explain": "わざと（わざと）",
-     "explain_id": "dengan sengaja"
+     "answer": 0,
+     "explain": "貸し（かし）",
+     "explain_id": "piutang, pinjaman yang diberikan"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "＿若＿い",
+     "choices": [
+      "わか",
+      "わっか",
+      "とう",
+      "わが"
+     ],
+     "answer": 0,
+     "explain": "若い（わかい）",
+     "explain_id": "muda　／　若：muda, jika, mungkin"
     }
    ]
   },
@@ -159,16 +159,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "リハビリのおかげで、歩行機能は回復し＿＿＿あります。",
+     "q": "何かご不明な点がございましたら、いつでもご＿＿＿ください。",
      "choices": [
-      "つつ",
-      "がち",
-      "まま",
-      "きり"
+      "連絡した",
+      "連絡し",
+      "連絡",
+      "連絡して"
      ],
-     "answer": 0,
-     "explain": "【〜つつある】",
-     "explain_id": "「回復しつつある」は「少しずつ回復している最中だ」という意味。"
+     "answer": 2,
+     "explain": "【お／ご＋名詞＋くださる】",
+     "explain_id": "Pada pola 「お/ご + kata benda + ください」, bagian kata bendanya tetap dalam bentuk kata benda, bukan dikonjugasikan. 「連絡」 dipakai apa adanya."
     }
    ]
   },
@@ -179,16 +179,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "対応が遅れると、容体は悪化する＿＿＿です。",
+     "q": "こちらが本日の献立＿＿＿。",
      "choices": [
-      "一方から",
-      "一方で",
-      "一方",
-      "一方に"
+      "でございます",
+      "だ",
+      "である",
+      "です"
      ],
-     "answer": 2,
-     "explain": "【〜一方だ】",
-     "explain_id": "「悪化する一方だ」で「悪くなり続ける」という意味になる。"
+     "answer": 0,
+     "explain": "【〜でございます】",
+     "explain_id": "Bentuk sopan dari 「です」 setelah kata benda adalah 「でございます」."
     }
    ]
   },
@@ -199,16 +199,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "入浴し＿＿＿で体が温かいうちに、水分を補給します。",
+     "q": "腰が痛くて、＿＿＿にも立てません。",
      "choices": [
-      "たて",
-      "きり",
-      "がち",
-      "つつ"
+      "立つ",
+      "立った",
+      "立とう",
+      "立って"
      ],
-     "answer": 0,
-     "explain": "【〜たて】",
-     "explain_id": "「入浴したて」で「入浴したばかり」という意味になる。"
+     "answer": 2,
+     "explain": "【〜（よ）うにも〜ない】",
+     "explain_id": "Sebelum 〜（よ）うにも〜ない dipakai bentuk意向形（volitional）. Bentuk意向 dari 「立つ」 adalah 「立とう」."
     }
    ]
   },
@@ -219,16 +219,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "量が多くて、利用者様は食事を食べ＿＿＿ないことがあります。",
+     "q": "山田様のご家族の連絡先を＿＿＿か。",
      "choices": [
-      "だらけ",
-      "つつ",
-      "きれ",
-      "がち"
+      "ご存じです",
+      "知っています",
+      "存じます",
+      "存じません"
      ],
-     "answer": 2,
-     "explain": "【〜きる／きれる】",
-     "explain_id": "可能形「食べきれる」の否定「食べきれない」で「最後まで食べることができない」という意味になる。"
+     "answer": 0,
+     "explain": "【ご存じですか／存じません】",
+     "explain_id": "Untuk bertanya sopan apakah lawan bicara (keluarga atau senior) tahu sesuatu, pakai 「ご存じですか」."
     }
    ]
   },
@@ -239,16 +239,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "骨折してから、利用者様は寝＿＿＿の状態です。",
+     "q": "体温を＿＿＿いただけますでしょうか。",
      "choices": [
-      "たきり",
-      "つつ",
-      "がち",
-      "っぽい"
+      "測って",
+      "測る",
+      "測らせて",
+      "測られて"
      ],
-     "answer": 0,
-     "explain": "【〜たきり】",
-     "explain_id": "「寝たきり」で「寝た状態がずっと続いている」という意味になる。"
+     "answer": 2,
+     "explain": "【〜ていただけますでしょうか】",
+     "explain_id": "〜せていただけますでしょうか adalah permintaan sopan memakai bentuk kausatif（させていただく）. Bentuk kausatif dari 「測る」 adalah 「測らせる」."
     }
    ]
   },
@@ -259,16 +259,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "利用者＿＿＿対して、いつも敬語で話す。",
+     "q": "お茶はお水＿＿＿結構です。",
      "choices": [
       "で",
-      "と",
+      "を",
       "に",
-      "を"
+      "が"
      ],
-     "answer": 2,
-     "explain": "【〜に対して】",
-     "explain_id": "「に対して」で動作・態度が向かう対象を示す。"
+     "answer": 0,
+     "explain": "【〜で結構です】",
+     "explain_id": "Sebelum 「〜で結構です」 dipakai kata benda + 「で」."
     }
    ]
   },
@@ -279,16 +279,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "服薬＿＿＿関して、ご家族に説明した。",
+     "q": "今後は必ず声をかけてから＿＿＿ようにいたします。",
      "choices": [
-      "に",
-      "へ",
-      "が",
-      "と"
+      "体を動かした",
+      "体を動かして",
+      "体を動かす",
+      "体を動かそう"
      ],
-     "answer": 0,
-     "explain": "【〜に関して】",
-     "explain_id": "「に関して」で話題の範囲を示す。"
+     "answer": 2,
+     "explain": "【〜（よう）にいたします】",
+     "explain_id": "Sebelum 「〜ようにいたします」 dipakai bentuk kamus dari kata kerja."
     }
    ]
   },
@@ -299,56 +299,56 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "高齢者＿＿＿とって、階段は危険です。",
+     "q": "＿＿＿、お名前を伺ってもよろしいでしょうか。",
      "choices": [
-      "と",
-      "を",
-      "に",
-      "で"
+      "恐れ入りますが",
+      "失礼しましたが",
+      "すみませんでも",
+      "お願いしますが"
      ],
-     "answer": 2,
-     "explain": "【〜にとって】",
-     "explain_id": "「にとって」で評価する人・立場の視点を示す。"
+     "answer": 0,
+     "explain": "【恐れ入りますが】",
+     "explain_id": "Kata bantalan yang diletakkan sebelum permintaan adalah 「恐れ入りますが」."
     }
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
    "items": [
     {
-     "q": "リハビリの　＿＿　＿＿　★　＿＿。",
+     "q": "ご家族の　★　＿＿　＿＿　＿＿。",
      "choices": [
-      "もどり",
-      "歩く力が",
-      "おかげで",
-      "つつあります"
+      "受付は",
+      "ございます",
+      "一階の",
+      "窓口で"
      ],
      "answer": 0,
-     "explain": "正しい順は「リハビリのおかげで歩く力がもどりつつあります。」。【〜つつある】　だんだん そうなっている。"
+     "explain": "正しい順は「ご家族の受付は一階の窓口でございます。」。【〜でございます】　「です」のいちばんていねいな形。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
    "items": [
     {
-     "q": "ご家族　＿＿　＿＿　＿＿　★　説明します。",
+     "q": "恐れ入りますが、こちらに　＿＿　★　＿＿　＿＿。",
      "choices": [
-      "に対して",
-      "言葉で",
-      "は",
-      "ていねいな"
+      "でしょうか",
+      "お書き",
+      "いただけます",
+      "お名前を"
      ],
      "answer": 1,
-     "explain": "正しい順は「ご家族に対してはていねいな言葉で説明します。」。【〜に対して】　向ける相手を示す。"
+     "explain": "正しい順は「恐れ入りますが、こちらにお名前をお書きいただけますでしょうか。」。【〜ていただけますでしょうか】　いちばんていねいな お願いの形。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

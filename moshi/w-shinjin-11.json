@@ -79,76 +79,76 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿堅; 硬; 固い＿ の読み方は？",
+     "q": "＿揺れる＿ の読み方は？",
      "choices": [
-      "かったい",
-      "かたい",
-      "がたい",
-      "かだい"
+      "かちょう",
+      "やくそく",
+      "ゆれる",
+      "まず"
      ],
-     "answer": 1,
-     "explain": "堅; 硬; 固い（かたい）",
-     "explain_id": "keras, kokoh"
+     "answer": 2,
+     "explain": "揺れる（ゆれる）",
+     "explain_id": "bergoyang, berguncang"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "おく ／　seratus juta",
-     "choices": [
-      "億",
-      "任",
-      "伝",
-      "代"
-     ],
-     "answer": 0,
-     "explain": "億（おく）",
-     "explain_id": "seratus juta"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「berlanjut, berlangsung terus」の意味の言葉は、どれですか。",
+     "q": "「dahak kental putih susu」の意味の言葉は、どれですか。",
      "choices": [
-      "続く",
-      "負ける",
-      "数学",
-      "島"
+      "おっしゃる",
+      "介護リフト",
+      "夕ごはんですよ",
+      "乳白色粘稠痰"
      ],
-     "answer": 0,
-     "explain": "続く（つづく）",
-     "explain_id": "berlanjut, berlangsung terus"
+     "answer": 3,
+     "explain": "乳白色粘稠痰（にゅうはくしょくねんちゅうたん）",
+     "explain_id": "dahak kental putih susu"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "旅＿館＿",
+     "choices": [
+      "あき",
+      "かん",
+      "がん",
+      "おく"
+     ],
+     "answer": 1,
+     "explain": "旅館（りょかん）",
+     "explain_id": "penginapan tradisional Jepang　／　館：gedung umum, gedung, wisma"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "駅",
+     "q": "＿いすに座って服を脱ぎましょう＿ の読み方は？",
      "choices": [
-      "えぎ",
-      "えっき",
-      "えき",
-      "よう"
+      "いすにずわってふくをぬぎましょう",
+      "いすにすわっでふくをぬぎましょう",
+      "いすにすわってふくをぬぎましょう",
+      "いすにすわってぶくをぬぎましょう"
      ],
      "answer": 2,
-     "explain": "駅（えき）",
-     "explain_id": "stasiun"
+     "explain": "いすに座って服を脱ぎましょう（いすにすわってふくをぬぎましょう）",
+     "explain_id": "Mari duduk dan melepas baju."
     }
    ]
   },
@@ -313,6 +313,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -328,10 +329,10 @@
      "answer": 3,
      "explain": "正しい順は「体の向きは二時間おきに変えるようにしています。」。【〜おきに／〜ごとに】　その間を おいて くりかえす。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -347,8 +348,7 @@
      "answer": 0,
      "explain": "正しい順は「お風呂の代わりに今日は足だけ洗いました。」。【〜代わりに】　それの 代わりとして。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

@@ -83,16 +83,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿不便＿ の読み方は？",
+     "q": "＿家＿ の読み方は？",
      "choices": [
-      "ぶべん",
-      "ふべん",
-      "ふへん",
-      "ふべ"
+      "よく",
+      "また",
+      "たいかん",
+      "いえ"
      ],
-     "answer": 1,
-     "explain": "不便（ふべん）",
-     "explain_id": "tidak praktis, merepotkan"
+     "answer": 3,
+     "explain": "家（いえ）",
+     "explain_id": "rumah"
     }
    ]
   },
@@ -103,16 +103,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "くらべる ／　membandingkan",
+     "q": "つくえ ／　meja belajar/kerja",
      "choices": [
-      "比べる",
-      "被べる",
-      "非べる",
-      "秘べる"
+      "机",
+      "希",
+      "起",
+      "構"
      ],
      "answer": 0,
-     "explain": "比べる（くらべる）",
-     "explain_id": "membandingkan"
+     "explain": "机（つくえ）",
+     "explain_id": "meja belajar/kerja"
     }
    ]
   },
@@ -123,16 +123,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「permukaan, bagian depan, luar」の意味の言葉は、どれですか。",
+     "q": "「telur」の意味の言葉は、どれですか。",
      "choices": [
-      "表",
-      "鳴る",
-      "盗む",
-      "利用"
+      "猫",
+      "不調",
+      "庭",
+      "卵"
      ],
-     "answer": 0,
-     "explain": "表（おもて）",
-     "explain_id": "permukaan, bagian depan, luar"
+     "answer": 3,
+     "explain": "卵（たまご）",
+     "explain_id": "telur"
     }
    ]
   },
@@ -143,16 +143,16 @@
    "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿支度＿ とだいたい同じ意味の言葉は？",
+     "q": "＿家＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "運転手",
-      "下げる",
-      "用意",
-      "この間"
+      "宅",
+      "甘い",
+      "不眠",
+      "吹く"
      ],
-     "answer": 2,
-     "explain": "支度",
-     "explain_id": "用意（persiapan）"
+     "answer": 0,
+     "explain": "家",
+     "explain_id": "宅（rumah）"
     }
    ]
   },
@@ -317,6 +317,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -332,10 +333,10 @@
      "answer": 2,
      "explain": "正しい順は「うっかり記録を書き忘れてしまいました。」。【〜てしまいます】　失敗は「〜てしまう」。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -351,8 +352,7 @@
      "answer": 3,
      "explain": "正しい順は「薬を飲んだのに熱が下がりません。」。【〜のに】　予想と違うときは「〜のに」。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

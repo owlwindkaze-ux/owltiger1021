@@ -81,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿彼＿ の読み方は？",
+     "q": "＿使用中＿ の読み方は？",
      "choices": [
-      "かれ",
-      "がれ",
-      "さいきん",
-      "きぬ"
+      "しようちゅ",
+      "しようちゆう",
+      "しようぢゅう",
+      "しようちゅう"
      ],
-     "answer": 0,
-     "explain": "彼（かれ）",
-     "explain_id": "dia (laki-laki), pacar"
+     "answer": 3,
+     "explain": "使用中（しようちゅう）",
+     "explain_id": "sedang dipakai"
     }
    ]
   },
@@ -101,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "いたす ／　melakukan (bentuk sangat merendah dari suru)",
+     "q": "ものわすれ ／　pelupa (mudah lupa)",
      "choices": [
-      "致す",
-      "～軒",
-      "小説",
-      "嘘"
+      "物忘れ",
+      "物膨れ",
+      "物防れ",
+      "物思れ"
      ],
      "answer": 0,
-     "explain": "致す（いたす）",
-     "explain_id": "melakukan (bentuk sangat merendah dari suru)"
+     "explain": "物忘れ（ものわすれ）",
+     "explain_id": "pelupa (mudah lupa)"
     }
    ]
   },
@@ -121,16 +121,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「menerima」の意味の言葉は、どれですか。",
+     "q": "「pendapat, pandangan」の意味の言葉は、どれですか。",
      "choices": [
-      "文化",
-      "別れる",
-      "見物",
-      "もらう"
+      "文法",
+      "意見",
+      "教会",
+      "部品"
      ],
-     "answer": 3,
-     "explain": "もらう（もらう）",
-     "explain_id": "menerima"
+     "answer": 1,
+     "explain": "意見（いけん）",
+     "explain_id": "pendapat, pandangan"
     }
    ]
   },
@@ -141,16 +141,16 @@
    "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿起こす＿ とだいたい同じ意味の言葉は？",
+     "q": "＿通り＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "複雑",
-      "落ちる",
-      "覚ます",
-      "文化"
+      "正座",
+      "別",
+      "見物",
+      "道"
      ],
-     "answer": 2,
-     "explain": "起こす",
-     "explain_id": "覚ます（membangunkan）"
+     "answer": 3,
+     "explain": "通り",
+     "explain_id": "道（jalan）"
     }
    ]
   },
@@ -315,6 +315,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -330,10 +331,10 @@
      "answer": 3,
      "explain": "正しい順は「毎日同じ時間に薬を飲むようにしています。」。【〜ようにします】　「〜ようにする」＝心がけて続ける。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -349,8 +350,7 @@
      "answer": 0,
      "explain": "正しい順は「リハビリのおかげで、一人で歩けるようになりました。」。【〜ようになります】　できる状態への変化。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿生産＿ の読み方は？",
+     "q": "＿味噌＿ の読み方は？",
      "choices": [
-      "せいさんずる",
-      "せいさんする",
-      "せいさする",
-      "せいっさんする"
+      "みっそ",
+      "みそう",
+      "みぞ",
+      "みそ"
      ],
-     "answer": 1,
-     "explain": "生産（せいさんする）",
-     "explain_id": "produksi, memproduksi"
+     "answer": 3,
+     "explain": "味噌（みそ）",
+     "explain_id": "miso, pasta kedelai"
     }
    ]
   },
@@ -99,56 +99,56 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "よやく ／　pemesanan, reservasi",
+     "q": "さわる ／　menyentuh, meraba",
      "choices": [
-      "予約",
-      "争約",
-      "予縮",
-      "予訳"
+      "職る",
+      "触る",
+      "植る",
+      "解る"
      ],
-     "answer": 0,
-     "explain": "予約（よやく）",
-     "explain_id": "pemesanan, reservasi"
+     "answer": 1,
+     "explain": "触る（さわる）",
+     "explain_id": "menyentuh, meraba"
     }
    ]
   },
   "問題3": {
    "label": "問題3",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "「kakek」の意味の言葉は、どれですか。",
+     "q": "＿パソコン＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "為",
-      "電灯",
-      "祖父",
-      "打つ"
+      "コンピュータ",
+      "うまい",
+      "しばらく",
+      "訪ねる"
      ],
-     "answer": 2,
-     "explain": "祖父（そふ）",
-     "explain_id": "kakek"
+     "answer": 0,
+     "explain": "パソコン",
+     "explain_id": "コンピュータ（komputer）"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿医＿院",
+     "q": "図",
      "choices": [
-      "え",
-      "し",
-      "い",
-      "こ"
+      "ぶ",
+      "ず",
+      "な",
+      "や"
      ],
-     "answer": 2,
-     "explain": "医院（いいん）",
-     "explain_id": "klinik, praktik dokter　／　医：kedokteran, dokter"
+     "answer": 1,
+     "explain": "図（ず）",
+     "explain_id": "peta, gambar, rencana"
     }
    ]
   },
@@ -313,6 +313,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -328,10 +329,10 @@
      "answer": 2,
      "explain": "正しい順は「今日は朝から部屋で寝てばかりいます。」。【〜てばかりいます】　それだけを している。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -347,8 +348,7 @@
      "answer": 3,
      "explain": "正しい順は「この方は入院したばかりなので、まだ無理はできません。」。【〜たばかりです】　「〜たばかり」＝してから時間がたっていない。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 14,
+  "言語知識": 13,
   "読解": 4,
   "聴解": 4,
-  "合計": 22
+  "合計": 21
  },
  "parts": [
   {
@@ -33,8 +33,7 @@
     "問題14",
     "問題15",
     "問題16",
-    "問題17",
-    "問題18"
+    "問題17"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -69,7 +68,6 @@
   "問題15",
   "問題16",
   "問題17",
-  "問題18",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -83,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿主婦＿ の読み方は？",
+     "q": "＿行為＿ の読み方は？",
      "choices": [
-      "しゅぶ",
-      "しゅふ",
-      "しゆふ",
-      "じゅふ"
+      "こううい",
+      "ごうい",
+      "こい",
+      "こうい"
      ],
-     "answer": 1,
-     "explain": "主婦（しゅふ）",
-     "explain_id": "ibu rumah tangga"
+     "answer": 3,
+     "explain": "行為（こうい）",
+     "explain_id": "tindakan; perbuatan"
     }
    ]
   },
@@ -103,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "かわる ／　menggantikan",
+     "q": "しり ／　pantat",
      "choices": [
-      "位る",
-      "第る",
-      "傷る",
-      "代る"
+      "肛",
+      "荒",
+      "尻",
+      "講"
      ],
-     "answer": 3,
-     "explain": "代る（かわる）",
-     "explain_id": "menggantikan"
+     "answer": 2,
+     "explain": "尻（しり）",
+     "explain_id": "pantat"
     }
    ]
   },
@@ -123,239 +121,220 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「bagaimanapun juga, apa pun yang terjadi」の意味の言葉は、どれですか。",
+     "q": "「pendapat, klaim, tuntutan」の意味の言葉は、どれですか。",
      "choices": [
-      "ところが",
-      "トランプ",
-      "ところで",
-      "どうしても"
+      "主張",
+      "雑用",
+      "顔つき",
+      "起源"
      ],
-     "answer": 3,
-     "explain": "どうしても（どうしても）",
-     "explain_id": "bagaimanapun juga, apa pun yang terjadi"
+     "answer": 0,
+     "explain": "主張（しゅちょう）",
+     "explain_id": "pendapat, klaim, tuntutan"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
+   "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "馬",
+     "q": "＿適＿宜《ぎ》",
      "choices": [
-      "がん",
-      "ちな",
-      "さい",
-      "うま"
+      "てっき",
+      "てき",
+      "てぎ",
+      "でき"
      ],
-     "answer": 3,
-     "explain": "馬（うま）",
-     "explain_id": "kuda"
+     "answer": 1,
+     "explain": "適宜（てきぎ）",
+     "explain_id": "sesuai kebutuhan　／　適：cocok, sesuai, tepat"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "この入居者さんは足腰が弱っている＿＿＿、視力も落ちています。",
+     "q": "＿休暇＿ の読み方は？",
      "choices": [
-      "をとわず",
-      "ばかりに",
-      "上に",
-      "はもちろん"
+      "きうか",
+      "きゆうか",
+      "きゅうっか",
+      "きゅうか"
      ],
-     "answer": 2,
-     "explain": "【〜上に】",
-     "explain_id": "同じ方向（悪い状態）のことを重ねて言うのは「上に」。"
+     "answer": 3,
+     "explain": "休暇（きゅうか）",
+     "explain_id": "cuti, liburan"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "焦ってブレーキをかけ忘れた＿＿＿、利用者様が転倒しそうになりました。",
+     "q": "かげ ／　bayangan",
      "choices": [
-      "ばかりに",
-      "上に",
-      "はもちろん",
-      "に加えて"
+      "影",
+      "栄",
+      "泳",
+      "永"
      ],
      "answer": 0,
-     "explain": "【〜ばかりに】",
-     "explain_id": "悪い結果に対する後悔の原因を表すのは「ばかりに」。"
+     "explain": "影（かげ）",
+     "explain_id": "bayangan"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "リハビリの効果が出る＿＿＿、以前より歩けなくなりました。",
+     "q": "「kehilangan (orang yang meninggal)」の意味の言葉は、どれですか。",
      "choices": [
-      "ばかりに",
-      "はもちろん",
-      "どころか",
-      "上に"
+      "亡くす",
+      "生涯",
+      "起源",
+      "栄養"
      ],
-     "answer": 2,
-     "explain": "【〜どころか】",
-     "explain_id": "期待と正反対の結果を強調するのは「どころか」。"
+     "answer": 0,
+     "explain": "亡くす（なくす）",
+     "explain_id": "kehilangan (orang yang meninggal)"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "利用者様が急変して、今は休憩＿＿＿。",
+     "q": "愛",
      "choices": [
-      "どころではありません",
-      "上にありません",
-      "ばかりにありません",
-      "はもちろんです"
+      "たぐ",
+      "おう",
+      "はい",
+      "あい"
      ],
-     "answer": 0,
-     "explain": "【〜どころではない】",
-     "explain_id": "「〜する余裕がない」という意味を表すのは「どころではない」。"
+     "answer": 3,
+     "explain": "愛（あい）",
+     "explain_id": "cinta, kasih sayang, favorit"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "その利用者様は、自分の名前＿＿＿思い出せなくなりました。",
+     "q": "＿設計＿ の読み方は？",
      "choices": [
-      "はともかく",
-      "ばかりに",
-      "さえ",
-      "どころか"
+      "せっけい",
+      "せけい",
+      "ぜっけい",
+      "せっげい"
      ],
-     "answer": 2,
-     "explain": "【〜さえ】",
-     "explain_id": "極端な例（名前を思い出せない）を挙げて程度を強調するのは「さえ」。"
+     "answer": 0,
+     "explain": "設計（せっけい）",
+     "explain_id": "rancangan, desain"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "水分をしっかり摂り＿＿＿すれば、脱水はある程度防げます。",
+     "q": "まきこまれ ／　terjerat/tergulung mesin",
      "choices": [
-      "さえ",
-      "ばかりに",
-      "はもちろん",
-      "どころか"
+      "感き込まれ",
+      "漢き込まれ",
+      "館き込まれ",
+      "巻き込まれ"
      ],
-     "answer": 0,
-     "explain": "【〜さえ〜ば】",
-     "explain_id": "「〜さえ〜ば」で「これだけ満たせば十分」という最低条件を表す。"
+     "answer": 3,
+     "explain": "巻き込まれ（まきこまれ）",
+     "explain_id": "terjerat/tergulung mesin"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "施設長は今、面談を＿＿＿。",
+     "q": "「ratu」の意味の言葉は、どれですか。",
      "choices": [
-      "して",
-      "します",
-      "なさっています",
-      "しています"
+      "女王",
+      "粘稠痰",
+      "適する",
+      "寝返り"
      ],
-     "answer": 2,
-     "explain": "【尊敬語（特別な動詞：いらっしゃる・おっしゃる・召し上がる・ご覧になる等）】",
-     "explain_id": "Bentuk hormat dari 「する」 adalah 「なさる」. 「しています」 hanya bentuk sopan biasa, kurang menghormati untuk tindakan orang yang dihormati."
+     "answer": 0,
+     "explain": "女王（じょおう）",
+     "explain_id": "ratu"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "ケアプランはもう＿＿＿。",
+     "q": "背",
      "choices": [
-      "拝見しました",
-      "見ました",
-      "ご覧になりました",
-      "見て"
+      "せい",
+      "あい",
+      "あま",
+      "ぜい"
      ],
      "answer": 0,
-     "explain": "【謙譲語（特別な動詞：伺う・申す・いたす・拝見する等）】",
-     "explain_id": "Bentuk rendah hati dari 「見る」 adalah 「拝見する」. 「ご覧になりました」 adalah bentuk hormat, jadi tidak bisa dipakai untuk tindakan diri sendiri."
+     "explain": "背（せい）",
+     "explain_id": "tinggi badan, tinggi, punggung"
     }
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
    "items": [
     {
-     "q": "痛みは　★　＿＿　＿＿　＿＿　なりました。",
+     "q": "この一年　＿＿　＿＿　★　＿＿　聞く力です。",
      "choices": [
-      "ひどく",
-      "どころか",
-      "前より",
-      "取れる"
+      "通じて",
+      "を",
+      "伸びたのは",
+      "いちばん"
      ],
      "answer": 3,
-     "explain": "正しい順は「痛みは取れるどころか前よりひどくなりました。」。【〜どころか】　予想と反対のことが起きた。"
+     "explain": "正しい順は「この一年を通じていちばん伸びたのは聞く力です。」。【〜を通じて】　期間全体を通して。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
-   "name": "文の組み立て",
-   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
-   "items": [
-    {
-     "q": "手順　＿＿　★　＿＿　＿＿　起きません。",
-     "choices": [
-      "守れば",
-      "事故は",
-      "さえ",
-      "ほとんど"
-     ],
-     "answer": 0,
-     "explain": "正しい順は「手順さえ守れば事故はほとんど起きません。」。【〜さえ〜ば】　それだけで十分だという条件。"
-    }
-   ],
-   "label": "問題14"
-  },
-  "問題15": {
-   "label": "問題15",
+   "label": "問題14",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -402,8 +381,8 @@
     }
    ]
   },
-  "問題16": {
-   "label": "問題16",
+  "問題15": {
+   "label": "問題15",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -455,8 +434,8 @@
     }
    ]
   },
-  "問題17": {
-   "label": "問題17",
+  "問題16": {
+   "label": "問題16",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -508,8 +487,8 @@
     }
    ]
   },
-  "問題18": {
-   "label": "問題18",
+  "問題17": {
+   "label": "問題17",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",

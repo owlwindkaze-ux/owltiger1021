@@ -77,16 +77,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿現す＿ の読み方は？",
+     "q": "＿金融＿ の読み方は？",
      "choices": [
-      "あらわっす",
-      "あらわず",
-      "あらわす",
-      "はずれる"
+      "きんゆ",
+      "きんゆう",
+      "ぎんゆう",
+      "きゆう"
      ],
-     "answer": 2,
-     "explain": "現す（あらわす）",
-     "explain_id": "menampakkan, memperlihatkan"
+     "answer": 1,
+     "explain": "金融（きんゆう）",
+     "explain_id": "keuangan, perbankan"
     }
    ]
   },
@@ -97,16 +97,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "きょうりょく ／　kuat, ampuh",
+     "q": "せんじょう ／　pembersihan; pencucian",
      "choices": [
-      "弱力",
-      "強力",
-      "強募",
-      "共力"
+      "洗浄",
+      "沸浄",
+      "深浄",
+      "汚浄"
      ],
-     "answer": 1,
-     "explain": "強力（きょうりょく）",
-     "explain_id": "kuat, ampuh"
+     "answer": 0,
+     "explain": "洗浄（せんじょう）",
+     "explain_id": "pembersihan; pencucian"
     }
    ]
   },
@@ -117,16 +117,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「tanda, indikasi, wujud」の意味の言葉は、どれですか。",
+     "q": "「pajak」の意味の言葉は、どれですか。",
      "choices": [
-      "現れ",
-      "現れる",
-      "集中",
-      "主に"
+      "双子",
+      "税金",
+      "寝つき",
+      "老化"
      ],
-     "answer": 0,
-     "explain": "現れ（あらわれ）",
-     "explain_id": "tanda, indikasi, wujud"
+     "answer": 1,
+     "explain": "税金（ぜいきん）",
+     "explain_id": "pajak"
     }
    ]
   },
@@ -137,216 +137,216 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿押＿す",
+     "q": "＿頼＿む",
      "choices": [
-      "お",
-      "き",
-      "おう",
-      "る"
+      "たのう",
+      "ばつ",
+      "たの",
+      "だの"
      ],
-     "answer": 0,
-     "explain": "押す（おす）",
-     "explain_id": "mendorong, menekan, membubuhkan (cap)　／　押：mendorong, menahan, memeriksa"
+     "answer": 2,
+     "explain": "頼む（たのむ）",
+     "explain_id": "meminta, memohon　／　頼：mengandalkan, meminta, percaya"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "お荷物、私がお＿＿＿します。",
+     "q": "＿包装＿ の読み方は？",
      "choices": [
-      "持ち",
-      "持って",
-      "持つ",
-      "持った"
+      "ぽうそう",
+      "ほううそう",
+      "ほうぞう",
+      "ほうそう"
      ],
-     "answer": 0,
-     "explain": "【お／ご＋ます形＋する】",
-     "explain_id": "Ini pola お+bentuk masu+する. Bentuk masu dari 「持つ」 adalah 「持ち」."
+     "answer": 3,
+     "explain": "包装（ほうそう）",
+     "explain_id": "pengemasan, pembungkusan"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "何かご不明な点がございましたら、いつでもご＿＿＿ください。",
+     "q": "いらい ／　permintaan, permohonan",
      "choices": [
-      "連絡した",
-      "連絡し",
-      "連絡",
-      "連絡して"
+      "委頼",
+      "移頼",
+      "依頼",
+      "位頼"
      ],
      "answer": 2,
-     "explain": "【お／ご＋名詞＋くださる】",
-     "explain_id": "Pada pola 「お/ご + kata benda + ください」, bagian kata bendanya tetap dalam bentuk kata benda, bukan dikonjugasikan. 「連絡」 dipakai apa adanya."
+     "explain": "依頼（いらい）",
+     "explain_id": "permintaan, permohonan"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "こちらが本日の献立＿＿＿。",
+     "q": "「obat sesuai kebutuhan」の意味の言葉は、どれですか。",
      "choices": [
-      "でございます",
-      "だ",
-      "である",
-      "です"
+      "菓子",
+      "金額",
+      "散らす",
+      "屯用"
      ],
-     "answer": 0,
-     "explain": "【〜でございます】",
-     "explain_id": "Bentuk sopan dari 「です」 setelah kata benda adalah 「でございます」."
+     "answer": 3,
+     "explain": "屯用（とんよう）",
+     "explain_id": "obat sesuai kebutuhan"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "腰が痛くて、＿＿＿にも立てません。",
+     "q": "風＿船＿",
      "choices": [
-      "立つ",
-      "立った",
-      "立とう",
-      "立って"
+      "せん",
+      "たよ",
+      "ぜん",
+      "ばつ"
      ],
-     "answer": 2,
-     "explain": "【〜（よ）うにも〜ない】",
-     "explain_id": "Sebelum 〜（よ）うにも〜ない dipakai bentuk意向形（volitional）. Bentuk意向 dari 「立つ」 adalah 「立とう」."
+     "answer": 0,
+     "explain": "風船（ふうせん）",
+     "explain_id": "balon　／　船：kapal, perahu"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "山田様のご家族の連絡先を＿＿＿か。",
+     "q": "ゆるす ／　mengizinkan, memaafkan",
      "choices": [
-      "ご存じです",
-      "知っています",
-      "存じます",
-      "存じません"
+      "拒す",
+      "許す",
+      "巨す",
+      "設す"
      ],
-     "answer": 0,
-     "explain": "【ご存じですか／存じません】",
-     "explain_id": "Untuk bertanya sopan apakah lawan bicara (keluarga atau senior) tahu sesuatu, pakai 「ご存じですか」."
+     "answer": 1,
+     "explain": "許す（ゆるす）",
+     "explain_id": "mengizinkan, memaafkan"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "体温を＿＿＿いただけますでしょうか。",
+     "q": "「waktu yang dijadwalkan」の意味の言葉は、どれですか。",
      "choices": [
-      "測って",
-      "測る",
-      "測らせて",
-      "測られて"
+      "金銭",
+      "汚れ",
+      "帯",
+      "定刻"
      ],
-     "answer": 2,
-     "explain": "【〜ていただけますでしょうか】",
-     "explain_id": "〜せていただけますでしょうか adalah permintaan sopan memakai bentuk kausatif（させていただく）. Bentuk kausatif dari 「測る」 adalah 「測らせる」."
+     "answer": 3,
+     "explain": "定刻（ていこく）",
+     "explain_id": "waktu yang dijadwalkan"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "お茶はお水＿＿＿結構です。",
+     "q": "＿抜＿く",
      "choices": [
-      "で",
-      "を",
-      "に",
-      "が"
+      "ぬ",
+      "る",
+      "た",
+      "ふ"
      ],
      "answer": 0,
-     "explain": "【〜で結構です】",
-     "explain_id": "Sebelum 「〜で結構です」 dipakai kata benda + 「で」."
+     "explain": "抜く（ぬく）",
+     "explain_id": "mencabut, mencopot, menghilangkan　／　抜：mencabut, menonjol, melampaui"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "文法形式の判断",
-   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "今後は必ず声をかけてから＿＿＿ようにいたします。",
+     "q": "＿抵抗＿ の読み方は？",
      "choices": [
-      "体を動かした",
-      "体を動かして",
-      "体を動かす",
-      "体を動かそう"
+      "ていこ",
+      "ていごう",
+      "ていこう",
+      "ていこうう"
      ],
      "answer": 2,
-     "explain": "【〜（よう）にいたします】",
-     "explain_id": "Sebelum 「〜ようにいたします」 dipakai bentuk kamus dari kata kerja."
+     "explain": "抵抗（ていこう）",
+     "explain_id": "perlawanan"
     }
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
    "items": [
     {
-     "q": "ご家族の　★　＿＿　＿＿　＿＿。",
+     "q": "先輩が　＿＿　＿＿　＿＿　★　終わりました。",
      "choices": [
-      "受付は",
-      "窓口で",
-      "一階の",
-      "ございます"
+      "早く",
+      "くださった",
+      "おかげで",
+      "手伝って"
      ],
      "answer": 0,
-     "explain": "正しい順は「ご家族の受付は一階の窓口でございます。」。【〜でございます】　「です」のいちばんていねいな形。"
+     "explain": "正しい順は「先輩が手伝ってくださったおかげで早く終わりました。」。【〜おかげで】　よい結果の理由。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
    "items": [
     {
-     "q": "恐れ入りますが、こちらに　＿＿　★　＿＿　＿＿。",
+     "q": "昨夜　★　＿＿　＿＿　＿＿　元気がありません。",
      "choices": [
-      "お名前を",
-      "お書き",
-      "いただけます",
-      "でしょうか"
+      "今日は",
+      "よく",
+      "せいで",
+      "眠れなかった"
      ],
      "answer": 1,
-     "explain": "正しい順は「恐れ入りますが、こちらにお名前をお書きいただけますでしょうか。」。【〜ていただけますでしょうか】　いちばんていねいな お願いの形。"
+     "explain": "正しい順は「昨夜よく眠れなかったせいで今日は元気がありません。」。【〜せいで】　よくない結果の理由。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",
