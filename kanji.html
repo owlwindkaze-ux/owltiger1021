@@ -725,7 +725,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-08a';   // 更新日（版）
+const VERSION = '2026-12-08b';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1774,6 +1774,19 @@ function buildSyn() {
     const u = [...new Set(list)];
     if (u.length < 2 || u.length > 6) return;
     u.forEach(a => (SYN[a] = [...new Set((SYN[a] || []).concat(u.filter(b => b !== a)))]));
+  });
+  /* **読みが 同じ組は 外す**（2026-12-08・SPEC 2.6-z98）。
+     意味の文字列が 同じ語を 類義語に していたので、
+     **同じ語を 2通りに 書いただけ**のものまで 拾っていた。
+     持ち主が 第9週の 週テストで 見つけた：
+       「＿楽む＿ とだいたい同じ意味の言葉は？」→ 答え「楽しむ」
+     楽む（N4）と 楽しむ（N3）は 読みも 意味も 同じ、同じ語である。
+     ほかにも おむつ／オムツ、ごみ／ゴミ、かかと／踵、通貨／つうか など
+     **66組**あった。読みが 同じなら 問いとして 意味が ないので 外す。 */
+  Object.keys(SYN).forEach(a => {
+    const ra = (VBYW[a] || {}).reading;
+    SYN[a] = SYN[a].filter(b => !ra || (VBYW[b] || {}).reading !== ra);
+    if (!SYN[a].length) delete SYN[a];
   });
 }
 

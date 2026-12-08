@@ -183,6 +183,54 @@ for course, key, name in CO:
     print('   週: 第%d〜%d週／教材のある週 %d／テスト %d' %
           (min(have), max(have), len(want), len(have)) if have else '   （無し）')
 
+# ── 答えが 問いと 同じ語に なっていないか（2026-12-08・SPEC 2.6-z98）──
+# 持ち主が 第9週で 見つけた：
+#   「＿楽む＿ とだいたい同じ意味の言葉は？」→ 答え「楽しむ」
+# 楽む（N4）と 楽しむ（N3）は **読みも 意味も 同じ、同じ語**である。
+# 画面の `buildSyn()` が 意味の文字列で 類義語を 作っていたので、
+# **同じ語を 2通りに 書いただけ**のものまで 拾っていた（66組）。
+# 画面は 直したが、**すでに できている テストは 作り直さない**決まりなので、
+# のこっていないかを ここで 見る。
+print()
+print('■ 答えが 問いと 同じ語に なっていないか')
+VB = {}
+for f in sorted(glob.glob(R + 'vocab-*.json')):
+    if f.endswith('/vocab.json'):
+        continue
+    for w in json.load(io.open(f, encoding='utf-8')).get('words', []):
+        VB.setdefault(w['word'], w)
+SAME = 0
+for course, key, name in CO:
+    for f in sorted(glob.glob(R + 'moshi/w-%s-*.json' % course)):
+        try:
+            d = json.load(io.open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        for sec in d.get('sections', {}).values():
+            # **読み方を 答える問いは のぞく。**
+            # 「＿五日＿ の読み方は？」→「いつか」は **正しい**。
+            # 見たいのは「言い換え（意味がいちばん近い言葉）」だけである。
+            nm = str(sec.get('name') or '')
+            if '読み方' in nm or '漢字の読み' in nm:
+                continue
+            for it in sec.get('items', []):
+                ch = it.get('choices') or []
+                a = it.get('answer')
+                if not isinstance(a, int) or not (0 <= a < len(ch)):
+                    continue
+                ans = str(ch[a])
+                # 問いの文に 出てくる 語（＿で はさんである）
+                for m in re.finditer(r'＿([^＿]{1,12})＿', str(it.get('q') or '')):
+                    q = m.group(1)
+                    if q == ans:
+                        bad('%s：問いの語と 答えが 同じです（%s）' % (os.path.basename(f), q))
+                    elif (q in VB and ans in VB
+                          and VB[q].get('reading') == VB[ans].get('reading')):
+                        SAME += 1
+                        bad('%s：問いの語「%s」と 答え「%s」は **読みが 同じ**です'
+                            '（同じ語の 別の書き方）' % (os.path.basename(f), q, ans))
+print('   読みが同じ組の 問い: %d件' % SAME)
+
 print()
 print('=' * 54)
 print('おかしいところ: %d件' % len(ng))

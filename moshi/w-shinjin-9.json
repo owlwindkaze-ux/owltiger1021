@@ -134,21 +134,21 @@
   },
   "問題4": {
    "label": "問題4",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿楽む＿ とだいたい同じ意味の言葉は？",
+     "q": "虐《ぎゃく》＿待＿",
      "choices": [
-      "下宿",
-      "送る",
-      "連れる",
-      "楽しむ"
+      "てん",
+      "せつ",
+      "たい",
+      "だい"
      ],
-     "answer": 3,
-     "explain": "楽む",
-     "explain_id": "楽しむ（menikmati）"
+     "answer": 2,
+     "explain": "虐待（ぎゃくたい）",
+     "explain_id": "penganiayaan (kekerasan terhadap lansia)　／　待：menunggu, bergantung pada"
     }
    ]
   },
