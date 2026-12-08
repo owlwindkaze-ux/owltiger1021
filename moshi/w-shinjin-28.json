@@ -219,16 +219,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿寒＿帯《たい》",
+     "q": "＿寒＿い",
      "choices": [
-      "がん",
-      "かん",
+      "ざむ",
+      "さむ",
       "しょ",
       "けむ"
      ],
      "answer": 1,
-     "explain": "寒帯（かんたい）",
-     "explain_id": "daerah beriklim dingin　／　寒：dingin"
+     "explain": "寒い（さむい）",
+     "explain_id": "dingin (cuaca)　／　寒：dingin"
     }
    ]
   },
@@ -241,10 +241,10 @@
     {
      "q": "ゆたか ／　berlimpah, kaya, makmur",
      "choices": [
-      "宝か",
+      "飽か",
       "豊か",
-      "報か",
-      "法か"
+      "訪か",
+      "放か"
      ],
      "answer": 1,
      "explain": "豊か（ゆたか）",

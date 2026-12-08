@@ -101,10 +101,10 @@
     {
      "q": "しょくりょう ／　bahan makanan",
      "choices": [
-      "職料",
+      "植料",
       "食料",
-      "食量",
-      "触料"
+      "食良",
+      "拭料"
      ],
      "answer": 1,
      "explain": "食料（しょくりょう）",
@@ -139,7 +139,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "漢＿和＿",
+     "q": "英＿和＿",
      "choices": [
       "つ",
       "わ",
@@ -147,8 +147,8 @@
       "せ"
      ],
      "answer": 1,
-     "explain": "漢和（かんわ）",
-     "explain_id": "kanji-Jepang (kamus)　／　和：harmoni, damai, Jepang"
+     "explain": "英和（えいわ）",
+     "explain_id": "Inggris-Jepang (kamus)　／　和：harmoni, damai, Jepang"
     }
    ]
   },

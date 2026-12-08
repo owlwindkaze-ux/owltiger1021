@@ -105,8 +105,8 @@
     {
      "q": "せいり ／　fisiologi, menstruasi",
      "choices": [
-      "姓理",
-      "成理",
+      "清理",
+      "声理",
       "生理",
       "青理"
      ],
@@ -143,7 +143,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿官＿僚《りょう》",
+     "q": "＿官＿庁《ちょう》",
      "choices": [
       "しき",
       "てる",
@@ -151,8 +151,8 @@
       "かん"
      ],
      "answer": 3,
-     "explain": "官僚（かんりょう）",
-     "explain_id": "birokrat, birokrasi　／　官：pemerintah, pejabat pemerintah, otoritas"
+     "explain": "官庁（かんちょう）",
+     "explain_id": "instansi pemerintah　／　官：pemerintah, pejabat pemerintah, otoritas"
     }
    ]
   },

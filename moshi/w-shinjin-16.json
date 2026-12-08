@@ -101,10 +101,10 @@
     {
      "q": "でんたつ ／　penyampaian informasi",
      "choices": [
-      "備達",
+      "便達",
       "伝達",
-      "付達",
-      "候達"
+      "値達",
+      "偶達"
      ],
      "answer": 1,
      "explain": "伝達（でんたつ）",
@@ -139,7 +139,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿商＿業",
+     "q": "＿商＿人",
      "choices": [
       "しよう",
       "しょう",
@@ -147,8 +147,8 @@
       "じょう"
      ],
      "answer": 1,
-     "explain": "商業（しょうぎょう）",
-     "explain_id": "perdagangan; niaga　／　商：perdagangan, membuat kesepakatan, penjualan"
+     "explain": "商人（しょうにん）",
+     "explain_id": "pedagang　／　商：perdagangan, membuat kesepakatan, penjualan"
     }
    ]
   },

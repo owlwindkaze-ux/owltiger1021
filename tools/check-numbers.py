@@ -399,6 +399,24 @@ if 'function minutesOf' not in gen:
     bad.append('tools/hani/gen.js に minutesOf() が ありません（時間を 数える所）')
 print('   %s' % ('minutesOf() で 数えている' if 'function minutesOf' in gen else '**手書き**'))
 
+# ── 読解・聴解が 週に 割り当ててあるか（2026-12-08・SPEC 2.6-z102）──
+# 持ち主から「読解と聴解もですね、N3になったら、週に割り当ててやりましょう」。
+# それまで **週ごとの割り当てが 無かった**。週テストには 読解4問・聴解4問が
+# 出るのに、**いつ 準備するかが 範囲表に 書かれていなかった**。
+print()
+print('■ 読解・聴解の 週割り')
+kwj = json.load(io.open(R + 'kanji-weeks.json', encoding='utf-8'))['courses']['shinjin']
+for key, nm in (('dokkai', '読解'), ('choukai', '聴解')):
+    if key not in kwj:
+        bad.append('kanji-weeks.json の 新人コースに %s の 週割りが ありません' % nm)
+        continue
+    kara = [w for w in range(1, 29) if not kwj[key].get(str(w))]
+    tot = sum(len(kwj[key].get(str(w), [])) for w in range(1, 31))
+    print('   %s 合計%3d  第1〜28週で 空の週 %d' % (nm, tot, len(kara)))
+    if kara:
+        bad.append('%s：第1〜28週のうち %d週が 空です（第%s週）'
+                   % (nm, len(kara), '・'.join(map(str, kara[:6]))))
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)

@@ -119,7 +119,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿得＿意",
+     "q": "納《なっ》＿得＿",
      "choices": [
       "どく",
       "とく",
@@ -127,8 +127,8 @@
       "とうく"
      ],
      "answer": 1,
-     "explain": "得意（とくい）",
-     "explain_id": "mahir, jago, bangga　／　得：memperoleh, mendapat, untung"
+     "explain": "納得（なっとく）",
+     "explain_id": "memahami, menerima dengan logika　／　得：memperoleh, mendapat, untung"
     }
    ]
   },

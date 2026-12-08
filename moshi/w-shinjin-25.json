@@ -273,16 +273,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿迷＿信",
+     "q": "＿迷＿う",
      "choices": [
-      "めい",
+      "まよ",
+      "まよう",
       "わら",
-      "たば",
-      "さぐ"
+      "たば"
      ],
      "answer": 0,
-     "explain": "迷信（めいしん）",
-     "explain_id": "takhayul　／　迷：bingung, tersesat, ragu-ragu"
+     "explain": "迷う（まよう）",
+     "explain_id": "bingung, tersesat　／　迷：bingung, tersesat, ragu-ragu"
     }
    ]
   },

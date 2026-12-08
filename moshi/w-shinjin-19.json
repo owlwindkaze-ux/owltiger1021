@@ -99,7 +99,7 @@
     {
      "q": "つみこみ ／　pemuatan",
      "choices": [
-      "秒み込み",
+      "移み込み",
       "積み込み",
       "積み週み",
       "積み道み"
@@ -137,7 +137,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "容＿積＿",
+     "q": "面＿積＿",
      "choices": [
       "せっき",
       "せぎ",
@@ -145,8 +145,8 @@
       "ぜき"
      ],
      "answer": 2,
-     "explain": "容積（ようせき）",
-     "explain_id": "volume; daya tampung　／　積：menumpuk, volume, hasil kali"
+     "explain": "面積（めんせき）",
+     "explain_id": "luas area　／　積：menumpuk, volume, hasil kali"
     }
    ]
   },

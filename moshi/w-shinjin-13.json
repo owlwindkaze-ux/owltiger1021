@@ -100,9 +100,9 @@
      "q": "ちいさくきりますね ／　Saya potong kecil-kecil, ya.",
      "choices": [
       "小さく切りますね",
-      "症さく切りますね",
-      "小さく摂りますね",
-      "昇さく切りますね"
+      "消さく切りますね",
+      "小さく雪りますね",
+      "照さく切りますね"
      ],
      "answer": 0,
      "explain": "小さく切りますね（ちいさくきりますね）",
@@ -137,7 +137,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿過＿剰《じょう》",
+     "q": "＿過＿程",
      "choices": [
       "か",
       "よ",
@@ -145,8 +145,8 @@
       "る"
      ],
      "answer": 0,
-     "explain": "過剰（かじょう）",
-     "explain_id": "berlebihan　／　過：berlalu, melampaui, menghabiskan (waktu)"
+     "explain": "過程（かてい）",
+     "explain_id": "proses　／　過：berlalu, melampaui, menghabiskan (waktu)"
     }
    ]
   },

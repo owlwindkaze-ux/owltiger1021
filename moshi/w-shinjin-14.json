@@ -101,10 +101,10 @@
     {
      "q": "かたづく ／　menjadi rapi, terselesaikan",
      "choices": [
-      "片似く",
+      "片伸く",
       "片付く",
-      "片府く",
-      "片住く"
+      "片符く",
+      "片使く"
      ],
      "answer": 1,
      "explain": "片付く（かたづく）",
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿断＿る",
+     "q": "＿断＿水",
      "choices": [
-      "ことわ",
-      "こっとわ",
-      "ことうわ",
-      "こうとわ"
+      "だん",
+      "たん",
+      "せつ",
+      "すぐ"
      ],
      "answer": 0,
-     "explain": "断る（ことわる）",
-     "explain_id": "menolak　／　断：memutuskan, menolak, pemutusan"
+     "explain": "断水（だんすい）",
+     "explain_id": "air dihentikan; pemutusan air　／　断：memutuskan, menolak, pemutusan"
     }
    ]
   },

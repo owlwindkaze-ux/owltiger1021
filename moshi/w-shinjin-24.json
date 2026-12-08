@@ -113,16 +113,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿遅＿い",
+     "q": "＿遅＿れ",
      "choices": [
-      "おぞ",
-      "おそ",
-      "おっそ",
-      "おうそ"
+      "おく",
+      "おぐ",
+      "おっく",
+      "おうく"
      ],
-     "answer": 1,
-     "explain": "遅い（おそい）",
-     "explain_id": "lambat, terlambat　／　遅：lambat, terlambat, kemudian"
+     "answer": 0,
+     "explain": "遅れ（おくれ）",
+     "explain_id": "keterlambatan　／　遅：lambat, terlambat, kemudian"
     }
    ]
   },
@@ -133,16 +133,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿膿＿ の読み方は？",
+     "q": "＿底＿ の読み方は？",
      "choices": [
-      "こくせき",
-      "うみ",
-      "のうひん",
-      "こうくう"
+      "そご",
+      "そこ",
+      "そこう",
+      "そうこ"
      ],
      "answer": 1,
-     "explain": "膿（うみ）",
-     "explain_id": "nanah"
+     "explain": "底（そこ）",
+     "explain_id": "dasar, bawah"
     }
    ]
   },
@@ -153,16 +153,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "おそれ ／　risiko; kemungkinan",
+     "q": "こっきょう ／　perbatasan negara",
      "choices": [
-      "恐れ",
-      "教れ",
-      "息れ",
-      "思れ"
+      "国坂",
+      "国境",
+      "国塩",
+      "国埋"
      ],
-     "answer": 0,
-     "explain": "恐れ（おそれ）",
-     "explain_id": "risiko; kemungkinan"
+     "answer": 1,
+     "explain": "国境（こっきょう）",
+     "explain_id": "perbatasan negara"
     }
    ]
   },
@@ -173,16 +173,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「menujukan, mengalamatkan」の意味の言葉は、どれですか。",
+     "q": "「kemacetan」の意味の言葉は、どれですか。",
      "choices": [
-      "燃やす",
-      "永遠",
-      "絵画",
-      "宛てる"
+      "膝",
+      "渋滞",
+      "鉄道",
+      "溶く"
      ],
-     "answer": 3,
-     "explain": "宛てる（あてる）",
-     "explain_id": "menujukan, mengalamatkan"
+     "answer": 1,
+     "explain": "渋滞（じゅうたい）",
+     "explain_id": "kemacetan"
     }
    ]
   },
@@ -193,16 +193,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿刻＿む",
+     "q": "＿賛＿成",
      "choices": [
+      "ざん",
+      "いそ",
       "きざ",
-      "はん",
-      "ぎざ",
-      "きさ"
+      "さん"
      ],
-     "answer": 0,
-     "explain": "刻む（きざむ）",
-     "explain_id": "mencincang; mengukir　／　刻：mengukir, memotong halus, saat/waktu"
+     "answer": 3,
+     "explain": "賛成（さんせい）",
+     "explain_id": "persetujuan, setuju　／　賛：memuji, persetujuan, menyetujui"
     }
    ]
   },
@@ -213,16 +213,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿半額＿ の読み方は？",
+     "q": "＿欠員＿ の読み方は？",
      "choices": [
-      "ぱんがく",
-      "はんがく",
-      "はがく",
-      "はんかく"
+      "けつい",
+      "けついん",
+      "けづいん",
+      "げついん"
      ],
      "answer": 1,
-     "explain": "半額（はんがく）",
-     "explain_id": "setengah harga"
+     "explain": "欠員（けついん）",
+     "explain_id": "kekurangan staf"
     }
    ]
   },
@@ -233,16 +233,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "もやす ／　membakar",
+     "q": "ひかく ／　perbandingan",
      "choices": [
-      "燃やす",
-      "焼やす",
-      "爆やす",
-      "燥やす"
+      "彼較",
+      "避較",
+      "比較",
+      "悲較"
      ],
-     "answer": 0,
-     "explain": "燃やす（もやす）",
-     "explain_id": "membakar"
+     "answer": 2,
+     "explain": "比較（ひかく）",
+     "explain_id": "perbandingan"
     }
    ]
   },
@@ -253,16 +253,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「suatu, tertentu」の意味の言葉は、どれですか。",
+     "q": "「setiap negara」の意味の言葉は、どれですか。",
      "choices": [
-      "或",
-      "被る",
-      "徹底",
-      "添う"
+      "脇腹",
+      "誘う",
+      "各国",
+      "お互い"
      ],
-     "answer": 0,
-     "explain": "或（ある）",
-     "explain_id": "suatu, tertentu"
+     "answer": 2,
+     "explain": "各国（かっこく）",
+     "explain_id": "setiap negara"
     }
    ]
   },
@@ -273,16 +273,16 @@
    "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿姓名＿ とだいたい同じ意味の言葉は？",
+     "q": "＿お互い＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "氏名",
-      "目標",
-      "建築",
-      "考慮"
+      "拡大する",
+      "更新する",
+      "比較",
+      "互い"
      ],
-     "answer": 0,
-     "explain": "姓名",
-     "explain_id": "氏名（nama lengkap）"
+     "answer": 3,
+     "explain": "お互い",
+     "explain_id": "互い（saling, satu sama lain）"
     }
    ]
   },
@@ -293,16 +293,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "変＿更＿",
+     "q": "＿願＿う",
      "choices": [
-      "ごう",
-      "おそ",
-      "こうう",
-      "こう"
+      "ごん",
+      "たた",
+      "ねが",
+      "ねか"
      ],
-     "answer": 3,
-     "explain": "変更（へんこう）",
-     "explain_id": "perubahan, revisi　／　更：memperbarui, lagi, lebih jauh"
+     "answer": 2,
+     "explain": "願う（ねがう）",
+     "explain_id": "menginginkan, memohon　／　願：berharap, meminta tolong, permintaan"
     }
    ]
   },

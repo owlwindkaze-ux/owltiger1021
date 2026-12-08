@@ -116,7 +116,10 @@ overview += `<tr><th>合計</th><th></th><th></th><th>${tk}字</th><th>${tv}語<
    新しく 覚える N3・介護と 同じ率で 数えていたのが おかしかった。 */
 const MIN = {
   rev: { w: 1.0, k: 1.5, g: 2.5 },   /* 復習：N5・N4 */
-  nw : { w: 2.5, k: 3.0, g: 5.0 }    /* 新規：N3・介護・記録・現場 */
+  nw : { w: 2.5, k: 3.0, g: 5.0 },   /* 新規：N3・介護・記録・現場 */
+  dkRev: 5,                          /* 読解 1本（N5・N4） */
+  dkNew: 8,                          /* 読解 1本（N3・時間を計る） */
+  ch: 3                              /* 聴解 1問 */
 };
 const isRev = lv => lv === 'N5' || lv === 'N4';
 /** その週の 1日あたりの 分（平日5日で 割る） */
@@ -125,7 +128,38 @@ function minutesOf(w){
   (P.vocabPlan[w]||[]).forEach(x => { m += (isRev(x.level) ? MIN.rev : MIN.nw).w; });
   (P.kanjiPlan[w]||[]).forEach(x => { m += (isRev(x.level) ? MIN.rev : MIN.nw).k; });
   (P.gramPlan[w] ||[]).forEach(x => { m += (isRev(x.level) ? MIN.rev : MIN.nw).g; });
+  /* **読解・聴解も 入れる**（2026-12-08・z102）。
+     読解は N5・N4が 1本5分、N3は 時間を計るので 1本8分。
+     聴解は 1問3分（聞く＋答え合わせ）。 */
+  (P.dokkaiPlan[w]||[]).forEach(x => { m += isRev(x.level) ? MIN.dkRev : MIN.dkNew; });
+  m += (P.chouPlan[w]||[]).length * MIN.ch;
   return Math.round(m / 5);
+}
+
+/* 読解・聴解の 欄（2026-12-08・z102）。**無い週は 何も 出さない。** */
+function dcHtml(w){
+  const d = P.dokkaiPlan[w] || [], c = P.chouPlan[w] || [];
+  if (!d.length && !c.length) return '';
+  let s = '';
+  if (d.length) {
+    const ag = d.some(x => x.again);
+    s += `<h3>${R('読解')}　<b>${d.length}本</b>` +
+         (ag ? R('　（二周目・時間を計る）') : '') + '</h3>' +
+         '<div class="ws">' + d.map(x =>
+           `<span class="w"><b>${R(x.title)}</b>　${R('設問')}${x.q}${R('問')}` +
+           (x.again ? R('（二周目）') : '') + '</span>').join('') + '</div>';
+  }
+  if (c.length) {
+    const ag = c.some(x => x.again);
+    const by = {};
+    c.forEach(x => { (by[x.part] = by[x.part] || []).push(x.no); });
+    s += `<h3>${R('聴解')}　<b>${c.length}問</b>` +
+         R(ag ? '　（二周目・「ふつう」の速さで 1回だけ聞く）'
+              : '　（1周目・「ゆっくり」。答えが 合わなくてよい）') + '</h3>' +
+         '<div class="ws">' + Object.keys(by).map(k =>
+           `<span class="w"><b>${R(k)}</b>　${R('問')}${by[k].join('・')}</span>`).join('') + '</div>';
+  }
+  return s;
 }
 /** 「1日1時間45分」のように 読める形に する */
 function hhmm(m){
@@ -184,10 +218,23 @@ N4語彙662語のうち、<b>その週の漢字と結びつけられたのは147
 <b>この見積もりが実際と合っているかは、やってみないと分かりません。</b>
 実習生の進み方を見て、速い・遅いがあれば言ってください。
 <code>tools/hani/gen.js</code> の <code>MIN</code> を変えれば、この表の時間は全部ついてきます。<br>
-<b>入っていないもの</b>── 前の週の復習、週テスト（22問・約29分）、読解・聴解の練習。
+　　<b>読解</b>　N5・N4は1本${MIN.dkRev}分／N3は時間を計るので1本${MIN.dkNew}分<br>
+　　<b>聴解</b>　1問${MIN.ch}分（聞く＋答え合わせ）<br>
+<b>入っていないもの</b>── 前の週の復習、週テスト（22問・約29分）。
 <b>実際はこれより長くなります。</b><br>
 <b>2026年12月7日までは「1日15分」と書いてありましたが、これは計算した数ではなく、
 ずっと同じ文字が入っていただけでした</b>（前の中身でも、本当は1日41分でした）。</div>
+
+<div class="tip"><b>読解・聴解も週に割り当てました（2026年12月8日）</b><br>
+持ち主から「<b>読解と聴解もですね、N3になったら、週に割り当ててやりましょう</b>」。
+それまで<b>週ごとの割り当てが無く</b>、週テストには読解4問・聴解4問が出るのに、
+<b>その準備をいつやるかが書かれていませんでした</b>。<br>
+　　<b>第1〜6週</b>　読解 N5・N4の28本を週4〜5本／聴解 N3を「ゆっくり」で週3問（1周目）<br>
+　　<b>第7〜28週</b>　読解 N3の17本を週1本／聴解 N3の48問を週2〜3問（2周目・「ふつう」）<br>
+<b>本数が足りないことは隠しません。</b>読解N3は17本しかないので、
+<b>第24〜28週は二周目</b>です。紙にも「（二周目）」と書いてあります。
+二度目は<b>時間を計って</b>読みます。<br>
+聴解は<b>N4・N5のデータがありません</b>。第1〜6週もN3の音を「ゆっくり」で聞きます。</div>
 
 <h2>全体の数<span>この表に載っている分</span></h2>
 ${overview}
@@ -201,6 +248,7 @@ for (let w=1; w<=4; w++){
   ${kanjiHtml(P.kanjiPlan[w]||[])}
   <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
+  ${dcHtml(w)}
   </div>`);
 }
 /* 第5〜12週：N4 */
@@ -213,6 +261,7 @@ for (let w=5; w<=12; w++){
   ${gramHtml(P.gramPlan[w]||[])}
   <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
+  ${dcHtml(w)}
   </div>`);
 }
 /* 第24・28週は模試、第29・30週は新しいことをしない週。画面（新人コース）と そろえる */
@@ -246,6 +295,7 @@ for (let w=13; w<=28; w++){
   ${vocabHtml(P.vocabPlan[w]||[])}
   <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,R('項目'))}</h3>
   ${gramHtml(P.gramPlan[w]||[])}
+  ${dcHtml(w)}
   </div>`);
 }
 /* 第29・30週：新しい分は無い。やることだけを1ページに書く */

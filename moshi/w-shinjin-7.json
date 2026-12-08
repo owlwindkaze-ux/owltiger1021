@@ -103,9 +103,9 @@
     {
      "q": "じょうちょふあんてい ／　emosi tidak stabil",
      "choices": [
-      "情緑不安定",
+      "情練不安定",
       "情緒不客定",
-      "情結不安定",
+      "情細不安定",
       "情緒不安定"
      ],
      "answer": 3,
@@ -141,7 +141,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "税《ぜい》＿関＿",
+     "q": "＿関＿西",
      "choices": [
       "つい",
       "てい",
@@ -149,8 +149,8 @@
       "がん"
      ],
      "answer": 2,
-     "explain": "税関（ぜいかん）",
-     "explain_id": "bea cukai　／　関：berhubungan, penghalang, hubungan"
+     "explain": "関西（かんさい）",
+     "explain_id": "wilayah Kansai (Osaka・Kyoto)　／　関：berhubungan, penghalang, hubungan"
     }
    ]
   },

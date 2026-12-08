@@ -101,10 +101,10 @@
     {
      "q": "そくはい ／　punggung kaki",
      "choices": [
-      "足配",
-      "足臓",
+      "足拝",
+      "足膨",
       "足背",
-      "足腕"
+      "足脈"
      ],
      "answer": 2,
      "explain": "足背（そくはい）",
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿降＿伏《ふく》",
+     "q": "＿降＿る",
      "choices": [
-      "こうう",
-      "ごう",
-      "こう",
-      "にが"
+      "よ",
+      "ふ",
+      "や",
+      "そ"
      ],
-     "answer": 2,
-     "explain": "降伏（こうふく）",
-     "explain_id": "menyerah, kapitulasi　／　降：turun, jatuh, turun (kendaraan)"
+     "answer": 1,
+     "explain": "降る（ふる）",
+     "explain_id": "turun (hujan, salju)　／　降：turun, jatuh, turun (kendaraan)"
     }
    ]
   },

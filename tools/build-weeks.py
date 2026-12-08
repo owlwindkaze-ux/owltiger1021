@@ -32,6 +32,11 @@ kw = {
    'name': '新人コース（12月入職→7月N3）', 'start': '2026-12-07', 'total': 30,
    'kanji': {str(w): [k['character'] for k in H['kanjiPlan'].get(str(w), [])] for w in range(1, 31)},
    'vocab': {str(w): [v['word'] for v in H['vocabPlan'].get(str(w), [])] for w in range(1, 31)},
+   # **読解・聴解も 週に 置く**（2026-12-08・SPEC 2.6-z102・持ち主の求め）。
+   # それまで 週ごとの 割り当てが 無く、週テストには 出るのに
+   # **いつ 準備するかが 書かれていなかった。**
+   'dokkai': {str(w): H.get('dokkaiPlan', {}).get(str(w), []) for w in range(1, 31)},
+   'choukai': {str(w): H.get('chouPlan', {}).get(str(w), []) for w in range(1, 31)},
   },
   'n2': {
    'name': 'N2ロードマップ（2026年9月→2027年12月）', 'start': '2026-08-31', 'total': 66,

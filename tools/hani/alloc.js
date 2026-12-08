@@ -220,6 +220,60 @@ const gramPlan = {};
   split(gN3.length, 22).forEach((n,w) => { gramPlan[w+7] = gN3.slice(i, i+n); i += n; });
 })();
 
+/* ---- 読解・聴解（2026-12-08・SPEC 2.6-z102・持ち主の求め）----
+   持ち主から「**読解と聴解もですね、N3になったら、週に割り当ててやりましょう**」。
+
+   それまで **週ごとの割り当てが 無かった。**週テストには 読解4問・聴解4問が
+   出るのに、**その準備を いつ やるかが 範囲表に 書かれていなかった。**
+
+   手もとの数
+     読解  N5 10本 ／ N4 18本 ／ N3 17本（N2 35本は N2コース用）
+     聴解  N3 48問 ／ N2 95問。**N4・N5の 聴解データは 無い。**
+
+   配り方
+     第1〜6週（復習）  読解 N5＋N4 28本 → 週4〜5本
+                       聴解 N3を「ゆっくり」で 週3問（1周目・18問）
+     第7〜28週（N3）   読解 N3 17本 → 週1本（第7〜23週）
+                       第24〜28週は **二周目**（本数が 足りないため。
+                       時間を計って 読み直す）
+                       聴解 N3 48問を 22週に → 週2〜3問（2周目・「ふつう」）
+
+   **本数が 足りないことを 隠さない。**二周目と 紙に 書く。 */
+const dokkaiPlan = {}, chouPlan = {};
+(function(){
+  const rd = lv => { try {
+    return (JSON.parse(fs.readFileSync(R+'dokkai/reading-'+lv+'.json','utf8')).passages||[])
+      .map(x => ({ id: x.id || x.title, title: x.title || x.id, level: lv.toUpperCase(),
+                   q: (x.questions||[]).length }));
+  } catch(e){ return []; } };
+  const rev = rd('n5').concat(rd('n4'));           /* 第1〜6週 */
+  const n3  = rd('n3');                            /* 第7〜28週 */
+  let i = 0;
+  split(rev.length, 6).forEach((n,w) => { dokkaiPlan[w+1] = rev.slice(i, i+n); i += n; });
+  /* 第7〜28週は 22週。N3は 17本しか 無いので、足りない分は 二周目。 */
+  for (let w = 7; w <= 28; w++) {
+    const k = w - 7;
+    const p = n3[k % n3.length];
+    dokkaiPlan[w] = p ? [Object.assign({}, p, { again: k >= n3.length })] : [];
+  }
+  /* 聴解：N3の 48問 */
+  const s = fs.readFileSync(R+'choukai/index.html','utf8');
+  const a = s.indexOf('const DATA = [');
+  const parts = JSON.parse(s.slice(a+'const DATA = '.length, s.indexOf('\n];', a)+2));
+  const pool = [];
+  parts.filter(x => x.level === 'N3').forEach(x =>
+    (x.items||[]).forEach((it,j) => pool.push({ part: x.title, no: j+1 })));
+  i = 0;
+  split(Math.min(18, pool.length), 6).forEach((n,w) => {   /* 第1〜6週：週3問 */
+    chouPlan[w+1] = pool.slice(i, i+n); i += n; });
+  i = 0;
+  split(pool.length, 22).forEach((n,w) => {                 /* 第7〜28週：2周目 */
+    chouPlan[w+7] = pool.slice(i, i+n).map(x => Object.assign({}, x, { again: true }));
+    i += n; });
+  console.log('読解', Object.values(dokkaiPlan).reduce((s,x)=>s+x.length,0), '本ぶん ／ 聴解',
+              Object.values(chouPlan).reduce((s,x)=>s+x.length,0), '問ぶん を 週に 置いた');
+})();
+
 /* ---- 点検 ---- */
 let kt=0, vt=0, gt=0, bad=[];
 const seenK=new Set(), seenV=new Set(), seenG=new Set();
@@ -248,4 +302,4 @@ for (let w=13; w<=28; w++){
   (vocabPlan[w]||[]).forEach(v => { t2++; if(charsOf(v).some(c=>thisWeek.has(c))) h2++; });
 }
 console.log('第13〜28週：その週の漢字を使う語が', h2, '/', t2, '語（'+Math.round(h2/t2*100)+'%）');
-fs.writeFileSync('/tmp/hani/plan.json', JSON.stringify({kanjiPlan, vocabPlan, gramPlan}));
+fs.writeFileSync('/tmp/hani/plan.json', JSON.stringify({kanjiPlan, vocabPlan, gramPlan, dokkaiPlan, chouPlan}));

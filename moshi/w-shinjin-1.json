@@ -106,8 +106,8 @@
      "q": "ここのか ／　sembilan hari, tanggal sembilan",
      "choices": [
       "究日",
-      "九昇",
-      "臼日",
+      "九曇",
+      "求日",
       "九日"
      ],
      "answer": 3,
@@ -143,7 +143,7 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "身《しん》＿長＿",
+     "q": "船《せん》＿長＿",
      "choices": [
       "ぢょう",
       "ちう",
@@ -151,8 +151,8 @@
       "ちょうう"
      ],
      "answer": 2,
-     "explain": "身長（しんちょう）",
-     "explain_id": "tinggi badan　／　長：panjang, kepala, pemimpin"
+     "explain": "船長（せんちょう）",
+     "explain_id": "kapten kapal　／　長：panjang, kepala, pemimpin"
     }
    ]
   },
