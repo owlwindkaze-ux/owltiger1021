@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 12,
+  "言語知識": 14,
   "読解": 4,
   "聴解": 4,
-  "合計": 20
+  "合計": 22
  },
  "parts": [
   {
@@ -31,7 +31,9 @@
     "問題12",
     "問題13",
     "問題14",
-    "問題15"
+    "問題15",
+    "問題16",
+    "問題17"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -64,6 +66,8 @@
   "問題13",
   "問題14",
   "問題15",
+  "問題16",
+  "問題17",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -77,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿飲む＿ の読み方は？",
+     "q": "＿勤める＿ の読み方は？",
      "choices": [
-      "のむ",
-      "もつ",
-      "のうむ",
-      "ふくすい"
+      "つとめる",
+      "つっとめる",
+      "づとめる",
+      "つとうめる"
      ],
      "answer": 0,
-     "explain": "飲む（のむ）",
-     "explain_id": "minum"
+     "explain": "勤める（つとめる）",
+     "explain_id": "bekerja di (perusahaan)"
     }
    ]
   },
@@ -97,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "あびる ／　mandi, menyiram tubuh",
+     "q": "けしゴム ／　penghapus",
      "choices": [
-      "決びる",
-      "浴びる",
-      "河びる",
-      "海びる"
+      "消しゴム",
+      "深しゴム",
+      "流しゴム",
+      "象しゴム"
      ],
-     "answer": 1,
-     "explain": "浴びる（あびる）",
-     "explain_id": "mandi, menyiram tubuh"
+     "answer": 0,
+     "explain": "消しゴム（けしゴム）",
+     "explain_id": "penghapus"
     }
    ]
   },
@@ -117,16 +121,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「menulis」の意味の言葉は、どれですか。",
+     "q": "「hadiah, kado」の意味の言葉は、どれですか。",
      "choices": [
-      "所",
-      "有名",
-      "書く",
-      "そう"
+      "贈り物",
+      "火事",
+      "覚える",
+      "休み"
      ],
-     "answer": 2,
-     "explain": "書く（かく）",
-     "explain_id": "menulis"
+     "answer": 0,
+     "explain": "贈り物（おくりもの）",
+     "explain_id": "hadiah, kado"
     }
    ]
   },
@@ -137,181 +141,219 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "独《どく》＿語＿",
+     "q": "＿自＿衛《えい》",
      "choices": [
-      "ごう",
-      "ご",
-      "き",
-      "な"
+      "あ",
+      "も",
+      "じ",
+      "び"
      ],
-     "answer": 1,
-     "explain": "独語（どくご）",
-     "explain_id": "berbicara sendiri　／　語：bahasa, kata, bercerita"
+     "answer": 2,
+     "explain": "自衛（じえい）",
+     "explain_id": "bela diri; membela diri sendiri　／　自：diri sendiri"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "「kota kecil」の意味の言葉は、どれですか。",
+     "q": "少し元気が＿＿＿みたいです。",
      "choices": [
-      "葉書",
-      "西",
-      "町",
-      "便利"
+      "ありません",
+      "ないです",
+      "なくて",
+      "ない"
      ],
-     "answer": 2,
-     "explain": "町（まち）",
-     "explain_id": "kota kecil"
+     "answer": 3,
+     "explain": "【〜みたいです】",
+     "explain_id": "Bentuk biasa + みたいです。"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿片仮名＿ の読み方は？",
+     "q": "記録の＿＿＿方を教えてください。",
      "choices": [
-      "がたかな",
-      "かたかな",
-      "かったかな",
-      "かたがな"
+      "書く",
+      "書き",
+      "書いて",
+      "書いた"
      ],
      "answer": 1,
-     "explain": "片仮名（かたかな）",
-     "explain_id": "katakana"
+     "explain": "【〜方（かた）】",
+     "explain_id": "書きます → hilangkan ます → 書き + 方。"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "いんすいりょう ／　jumlah cairan yang diminum",
+     "q": "さっき食事が＿＿＿ばかりです。",
      "choices": [
-      "引水量",
-      "館水量",
-      "飽水量",
-      "飲水量"
+      "終わり",
+      "終わる",
+      "終わって",
+      "終わった"
      ],
      "answer": 3,
-     "explain": "飲水量（いんすいりょう）",
-     "explain_id": "jumlah cairan yang diminum"
+     "explain": "【〜ばかり】",
+     "explain_id": "'Baru saja' = bentuk た + ばかり。"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "「buah-buahan」の意味の言葉は、どれですか。",
+     "q": "田中さん＿＿＿、食堂にいらっしゃいますよ。",
      "choices": [
-      "電車",
-      "白い",
-      "経口薬",
-      "果物"
+      "たら",
+      "なら",
+      "ば",
+      "と"
      ],
-     "answer": 3,
-     "explain": "果物（くだもの）",
-     "explain_id": "buah-buahan"
+     "answer": 1,
+     "explain": "【〜なら】",
+     "explain_id": "Kata benda + なら, menanggapi topik lawan bicara."
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿所＿ とだいたい同じ意味の言葉は？",
+     "q": "食欲が落ちて＿＿＿。",
      "choices": [
-      "〜所",
-      "台所",
-      "する",
-      "寝る"
+      "ありました",
+      "いきました",
+      "おきました",
+      "きました"
      ],
-     "answer": 0,
-     "explain": "所",
-     "explain_id": "〜所（tempat）"
+     "answer": 3,
+     "explain": "【〜ていきます／〜てきます】",
+     "explain_id": "Perubahan sampai sekarang = てきました。"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "口",
+     "q": "面会に来る＿＿＿連絡がありました。",
      "choices": [
-      "くっち",
-      "くち",
-      "くぢ",
-      "ぐち"
+      "とゆう",
+      "という",
+      "ということ",
+      "といって の"
      ],
      "answer": 1,
-     "explain": "口（くち）",
-     "explain_id": "mulut"
+     "explain": "【〜という】",
+     "explain_id": "Isi kabar + という + kata benda."
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿方＿ の読み方は？",
+     "q": "一人で立つ＿＿＿難しいです。",
      "choices": [
-      "がた",
-      "かた",
-      "かだ",
-      "かった"
+      "ことを が",
+      "のを",
+      "のに は",
+      "のが"
      ],
-     "answer": 1,
-     "explain": "方（かた）",
-     "explain_id": "orang (bentuk hormat); cara"
+     "answer": 3,
+     "explain": "【〜のが／〜のは（名詞化）】",
+     "explain_id": "Kata kerja + の + が, menjadi subjek."
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "のむ ／　minum",
+     "q": "十分＿＿＿歩かれました。",
      "choices": [
-      "引む",
-      "飲む",
-      "飽む",
-      "院む"
+      "ずつ",
+      "くらい",
+      "だけに",
+      "までに は"
      ],
      "answer": 1,
-     "explain": "飲む（のむ）",
-     "explain_id": "minum"
+     "explain": "【〜くらい／〜ぐらい】",
+     "explain_id": "Perkiraan jumlah memakai くらい。"
     }
    ]
   },
   "問題13": {
    "label": "問題13",
+   "name": "文の組み立て",
+   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "ここは　＿＿　★　＿＿　＿＿。",
+     "choices": [
+      "施設です",
+      "名前の",
+      "みどり荘",
+      "という"
+     ],
+     "answer": 3,
+     "explain": "正しい順は「ここはみどり荘という名前の施設です。」。【〜という】　名前を 言うときの形。"
+    }
+   ]
+  },
+  "問題14": {
+   "label": "問題14",
+   "name": "文の組み立て",
+   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "お部屋の　＿＿　＿＿　＿＿　★。",
+     "choices": [
+      "かまいません",
+      "自由に",
+      "テレビは",
+      "使っても"
+     ],
+     "answer": 0,
+     "explain": "正しい順は「お部屋のテレビは自由に使ってもかまいません。」。【〜てもかまいません】　してもよい、という許し。"
+    }
+   ]
+  },
+  "問題15": {
+   "label": "問題15",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -397,8 +439,8 @@
     }
    ]
   },
-  "問題14": {
-   "label": "問題14",
+  "問題16": {
+   "label": "問題16",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -450,8 +492,8 @@
     }
    ]
   },
-  "問題15": {
-   "label": "問題15",
+  "問題17": {
+   "label": "問題17",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",

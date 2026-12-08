@@ -68,241 +68,241 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "＿州＿ の読み方は？",
+     "q": "あさめ ／　agak dangkal",
      "choices": [
-      "しゆう",
-      "じゅう",
-      "しゅ",
-      "しゅう"
+      "線め",
+      "涙め",
+      "濁め",
+      "浅め"
      ],
      "answer": 3,
-     "explain": "州（しゅう）",
-     "explain_id": "negara bagian, provinsi"
+     "explain": "浅め（あさめ）",
+     "explain_id": "agak dangkal"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "かながた ／　cetakan logam",
+     "q": "「menjadi hangat」の意味の言葉は、どれですか。",
      "choices": [
-      "金軽",
-      "菌型",
-      "金継",
-      "金型"
+      "凍る",
+      "ますます",
+      "暖まる",
+      "怒り"
      ],
-     "answer": 3,
-     "explain": "金型（かながた）",
-     "explain_id": "cetakan logam"
+     "answer": 2,
+     "explain": "暖まる（あたたまる）",
+     "explain_id": "menjadi hangat"
     }
    ]
   },
   "問題3": {
    "label": "問題3",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "「menyerahkan, mengalah」の意味の言葉は、どれですか。",
+     "q": "杯",
      "choices": [
-      "揃える",
-      "譲る",
-      "右傾き",
-      "耳栓"
+      "つか",
+      "はい",
+      "ばい",
+      "ぱい"
      ],
      "answer": 1,
-     "explain": "譲る（ゆずる）",
-     "explain_id": "menyerahkan, mengalah"
+     "explain": "杯",
+     "explain_id": "cangkir, cawan sake, penghitung untuk gelas isi"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿到＿着",
+     "q": "＿棟＿ の読み方は？",
      "choices": [
-      "とうう",
-      "いか",
+      "とう",
+      "きそう",
       "どう",
-      "とう"
+      "とうう"
      ],
-     "answer": 3,
-     "explain": "到着（とうちゃく）",
-     "explain_id": "kedatangan　／　到：tiba, mencapai, kedatangan"
+     "answer": 0,
+     "explain": "棟（とう）",
+     "explain_id": "bubungan atap"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "＿鎖＿ の読み方は？",
+     "q": "はさむ ／　menyelipkan",
      "choices": [
-      "くっさり",
-      "くさり",
-      "ぐさり",
-      "くざり"
+      "掛む",
+      "抑む",
+      "境む",
+      "挟む"
      ],
-     "answer": 1,
-     "explain": "鎖（くさり）",
-     "explain_id": "rantai"
+     "answer": 3,
+     "explain": "挟む（はさむ）",
+     "explain_id": "menyelipkan"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "そんけい ／　hormat",
+     "q": "「pedang」の意味の言葉は、どれですか。",
      "choices": [
-      "尊数",
-      "尊整",
-      "尊敬",
-      "導敬"
+      "刀",
+      "孫",
+      "地区",
+      "姓"
      ],
-     "answer": 2,
-     "explain": "尊敬（そんけい）",
-     "explain_id": "hormat"
+     "answer": 0,
+     "explain": "刀（かたな）",
+     "explain_id": "pedang"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "「mematuhi, mengikuti」の意味の言葉は、どれですか。",
+     "q": "皆",
      "choices": [
-      "飾り",
-      "叩く",
-      "頻脈",
-      "従う"
+      "そう",
+      "みな",
+      "めい",
+      "いか"
      ],
-     "answer": 3,
-     "explain": "従う（したがう）",
-     "explain_id": "mematuhi, mengikuti"
+     "answer": 1,
+     "explain": "皆（みな）",
+     "explain_id": "semua, segalanya"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
-   "items": [
-    {
-     "q": "礼",
-     "choices": [
-      "とう",
-      "ひん",
-      "えい",
-      "れい"
-     ],
-     "answer": 3,
-     "explain": "礼（れい）",
-     "explain_id": "sopan santun, tata krama, hormat"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿諮る＿ の読み方は？",
+     "q": "＿泉＿ の読み方は？",
      "choices": [
-      "はがる",
-      "ばかる",
-      "はかる",
-      "ぱかる"
+      "いずみ",
+      "す",
+      "いき",
+      "いすみ"
      ],
-     "answer": 2,
-     "explain": "諮る（はかる）",
-     "explain_id": "berkonsultasi, meminta pendapat"
+     "answer": 0,
+     "explain": "泉（いずみ）",
+     "explain_id": "mata air"
     }
    ]
   },
-  "問題10": {
-   "label": "問題10",
+  "問題9": {
+   "label": "問題9",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "いきおい ／　semangat, momentum, kekuatan",
+     "q": "しょうりゃく ／　penyingkatan, penghilangan",
      "choices": [
-      "整い",
-      "勢い",
-      "制い",
-      "生い"
+      "清略",
+      "性略",
+      "青略",
+      "省略"
      ],
-     "answer": 1,
-     "explain": "勢い（いきおい）",
-     "explain_id": "semangat, momentum, kekuatan"
+     "answer": 3,
+     "explain": "省略（しょうりゃく）",
+     "explain_id": "penyingkatan, penghilangan"
     }
    ]
   },
-  "問題11": {
-   "label": "問題11",
+  "問題10": {
+   "label": "問題10",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「istana, kastil」の意味の言葉は、どれですか。",
+     "q": "「belakang telinga」の意味の言葉は、どれですか。",
      "choices": [
-      "祝う",
-      "城",
-      "賢い",
-      "酢"
+      "デザイン",
+      "耳の裏",
+      "伸ばす",
+      "包帯"
      ],
      "answer": 1,
-     "explain": "城（しろ）",
-     "explain_id": "istana, kastil"
+     "explain": "耳の裏（みみのうら）",
+     "explain_id": "belakang telinga"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "＿洗＿顔",
+     "choices": [
+      "せん",
+      "はい",
+      "かい",
+      "ぜん"
+     ],
+     "answer": 0,
+     "explain": "洗顔（せんがん）",
+     "explain_id": "cuci muka　／　洗：mencuci, menyelidiki"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "昔",
+     "q": "＿寸法＿ の読み方は？",
      "choices": [
-      "むがし",
-      "むかし",
-      "むっかし",
-      "むかじ"
+      "すんほう",
+      "すぽう",
+      "すんぽう",
+      "すんっぽう"
      ],
-     "answer": 1,
-     "explain": "昔（むかし）",
-     "explain_id": "zaman dahulu, masa lampau, pada zaman dahulu kala"
+     "answer": 2,
+     "explain": "寸法（すんぽう）",
+     "explain_id": "ukuran, dimensi"
     }
    ]
   },

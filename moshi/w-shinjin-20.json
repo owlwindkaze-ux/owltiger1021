@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿教わる＿ の読み方は？",
+     "q": "＿分析＿ の読み方は？",
      "choices": [
-      "おそうわる",
-      "おぞわる",
-      "おうそわる",
-      "おそわる"
+      "ぶせき",
+      "ぶんせっき",
+      "ぶんせき",
+      "ぶんせぎ"
      ],
-     "answer": 3,
-     "explain": "教わる（おそわる）",
-     "explain_id": "diajari, belajar dari"
+     "answer": 2,
+     "explain": "分析（ぶんせき）",
+     "explain_id": "analisis"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "かさなる ／　bertumpuk, tumpang tindih",
+     "q": "そくはい ／　punggung kaki",
      "choices": [
-      "柔なる",
-      "量なる",
-      "住なる",
-      "重なる"
+      "足拝",
+      "足膨",
+      "足背",
+      "足脈"
      ],
-     "answer": 3,
-     "explain": "重なる（かさなる）",
-     "explain_id": "bertumpuk, tumpang tindih"
+     "answer": 2,
+     "explain": "足背（そくはい）",
+     "explain_id": "punggung kaki"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「piutang, pinjaman yang diberikan」の意味の言葉は、どれですか。",
+     "q": "「wanita, perempuan」の意味の言葉は、どれですか。",
      "choices": [
-      "貸し",
-      "半ば",
-      "田",
-      "頭髪"
+      "混じる",
+      "多量",
+      "願い",
+      "婦人"
      ],
-     "answer": 0,
-     "explain": "貸し（かし）",
-     "explain_id": "piutang, pinjaman yang diberikan"
+     "answer": 3,
+     "explain": "婦人（ふじん）",
+     "explain_id": "wanita, perempuan"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿若＿い",
+     "q": "＿降＿る",
      "choices": [
-      "わか",
-      "わっか",
-      "とう",
-      "わが"
+      "よ",
+      "ふ",
+      "や",
+      "そ"
      ],
-     "answer": 0,
-     "explain": "若い（わかい）",
-     "explain_id": "muda　／　若：muda, jika, mungkin"
+     "answer": 1,
+     "explain": "降る（ふる）",
+     "explain_id": "turun (hujan, salju)　／　降：turun, jatuh, turun (kendaraan)"
     }
    ]
   },
@@ -159,16 +159,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "何かご不明な点がございましたら、いつでもご＿＿＿ください。",
+     "q": "＿＿＿、あの利用者様が一人で歩けるようになった。",
      "choices": [
-      "連絡した",
-      "連絡し",
-      "連絡",
-      "連絡して"
+      "驚くことなく",
+      "驚くといっても",
+      "驚いたことに",
+      "驚くくらいなら"
      ],
      "answer": 2,
-     "explain": "【お／ご＋名詞＋くださる】",
-     "explain_id": "Pada pola 「お/ご + kata benda + ください」, bagian kata bendanya tetap dalam bentuk kata benda, bukan dikonjugasikan. 「連絡」 dipakai apa adanya."
+     "explain": "【〜ことに（は）】",
+     "explain_id": "感情を表す言葉のあとに「ことに」をつけて話の前置きにする。"
     }
    ]
   },
@@ -179,16 +179,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "こちらが本日の献立＿＿＿。",
+     "q": "彼女は疲れを見せる＿＿＿、最後まで夜勤をこなした。",
      "choices": [
-      "でございます",
-      "だ",
-      "である",
-      "です"
+      "ことなく",
+      "ことか",
+      "なんて",
+      "ことには"
      ],
      "answer": 0,
-     "explain": "【〜でございます】",
-     "explain_id": "Bentuk sopan dari 「です」 setelah kata benda adalah 「でございます」."
+     "explain": "【〜ことなく】",
+     "explain_id": "「ことなく」は「〜ないで」の硬い書き言葉。"
     }
    ]
   },
@@ -199,16 +199,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "腰が痛くて、＿＿＿にも立てません。",
+     "q": "みんなで力を合わせて、より良いケアを＿＿＿ではないか。",
      "choices": [
-      "立つ",
-      "立った",
-      "立とう",
-      "立って"
+      "目指した",
+      "目指して",
+      "目指そう",
+      "目指す"
      ],
      "answer": 2,
-     "explain": "【〜（よ）うにも〜ない】",
-     "explain_id": "Sebelum 〜（よ）うにも〜ない dipakai bentuk意向形（volitional）. Bentuk意向 dari 「立つ」 adalah 「立とう」."
+     "explain": "【〜（よ）うではないか】",
+     "explain_id": "「（よ）うではないか」は意向形につく。"
     }
    ]
   },
@@ -219,16 +219,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "山田様のご家族の連絡先を＿＿＿か。",
+     "q": "同じミスは二度と＿＿＿と、心に決めた。",
      "choices": [
-      "ご存じです",
-      "知っています",
-      "存じます",
-      "存じません"
+      "繰り返すまい",
+      "繰り返すこと",
+      "繰り返さない",
+      "繰り返すな"
      ],
      "answer": 0,
-     "explain": "【ご存じですか／存じません】",
-     "explain_id": "Untuk bertanya sopan apakah lawan bicara (keluarga atau senior) tahu sesuatu, pakai 「ご存じですか」."
+     "explain": "【〜まい】",
+     "explain_id": "「まい」は辞書形につき、強い否定の意志「絶対に〜ない」を表す。"
     }
    ]
   },
@@ -239,16 +239,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "体温を＿＿＿いただけますでしょうか。",
+     "q": "無理を＿＿＿、一人で利用者様を移乗させる必要はありません。",
      "choices": [
-      "測って",
-      "測る",
-      "測らせて",
-      "測られて"
+      "しないで",
+      "したなら",
+      "してまで",
+      "しても"
      ],
      "answer": 2,
-     "explain": "【〜ていただけますでしょうか】",
-     "explain_id": "〜せていただけますでしょうか adalah permintaan sopan memakai bentuk kausatif（させていただく）. Bentuk kausatif dari 「測る」 adalah 「測らせる」."
+     "explain": "【〜てまで】",
+     "explain_id": "「てまで」はて形につき、極端な手段を表す。"
     }
    ]
   },
@@ -259,16 +259,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "お茶はお水＿＿＿結構です。",
+     "q": "まちがえたので、記録を＿＿＿直しました。",
      "choices": [
-      "で",
-      "を",
-      "に",
-      "が"
+      "書き",
+      "書いて",
+      "書く",
+      "書か"
      ],
      "answer": 0,
-     "explain": "【〜で結構です】",
-     "explain_id": "Sebelum 「〜で結構です」 dipakai kata benda + 「で」."
+     "explain": "【〜直す】",
+     "explain_id": "「〜直す」の前はマス形からマスを取った形。「書きます」→「書き」。"
     }
    ]
   },
@@ -279,16 +279,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "今後は必ず声をかけてから＿＿＿ようにいたします。",
+     "q": "ご家族に はじめてあいさつするとき、正しいのはどれですか。",
      "choices": [
-      "体を動かした",
-      "体を動かして",
-      "体を動かす",
-      "体を動かそう"
+      "はじめてお目にかかります",
+      "はじめてお会いになります",
+      "はじめてお目にかけます",
+      "はじめて拝見します"
      ],
-     "answer": 2,
-     "explain": "【〜（よう）にいたします】",
-     "explain_id": "Sebelum 「〜ようにいたします」 dipakai bentuk kamus dari kata kerja."
+     "answer": 0,
+     "explain": "【お目にかかる】",
+     "explain_id": "自分が会うので 謙譲語の「お目にかかる」。「お会いになる」は相手の動作（尊敬語）。"
     }
    ]
   },
@@ -299,16 +299,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "＿＿＿、お名前を伺ってもよろしいでしょうか。",
+     "q": "ご家族への お知らせに 書くとき、正しいのはどれですか。",
      "choices": [
-      "恐れ入りますが",
-      "失礼しましたが",
-      "すみませんでも",
-      "お願いしますが"
+      "ご連絡申し上げます",
+      "お連絡申し上げます",
+      "ご連絡いたしません",
+      "連絡してあげます"
      ],
      "answer": 0,
-     "explain": "【恐れ入りますが】",
-     "explain_id": "Kata bantalan yang diletakkan sebelum permintaan adalah 「恐れ入りますが」."
+     "explain": "【お／ご〜申し上げる】",
+     "explain_id": "「連絡」は漢語なので「ご」。和語なら「お」（お礼・お詫び）。"
     }
    ]
   },
@@ -319,15 +319,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "ご家族の　★　＿＿　＿＿　＿＿。",
+     "q": "うれしい　★　＿＿　＿＿　＿＿　くださいました。",
      "choices": [
-      "受付は",
-      "ございます",
-      "一階の",
-      "窓口で"
+      "ことに",
+      "歌って",
+      "田中様が",
+      "今朝は"
      ],
      "answer": 0,
-     "explain": "正しい順は「ご家族の受付は一階の窓口でございます。」。【〜でございます】　「です」のいちばんていねいな形。"
+     "explain": "正しい順は「うれしいことに田中様が今朝は歌ってくださいました。」。【〜ことに（は）】　気持ちを 先に 言う形。"
     }
    ]
   },
@@ -338,15 +338,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "恐れ入りますが、こちらに　＿＿　★　＿＿　＿＿。",
+     "q": "ご家族に　＿＿　＿＿　＿＿　★。",
      "choices": [
-      "でしょうか",
-      "お書き",
-      "いただけます",
-      "お名前を"
+      "ことなく",
+      "お送りしました",
+      "心配を",
+      "かける"
      ],
      "answer": 1,
-     "explain": "正しい順は「恐れ入りますが、こちらにお名前をお書きいただけますでしょうか。」。【〜ていただけますでしょうか】　いちばんていねいな お願いの形。"
+     "explain": "正しい順は「ご家族に心配をかけることなくお送りしました。」。【〜ことなく】　「〜しないで」の書き言葉。"
     }
    ]
   },

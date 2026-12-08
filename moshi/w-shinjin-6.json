@@ -83,16 +83,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿家＿ の読み方は？",
+     "q": "＿狭い＿ の読み方は？",
      "choices": [
-      "よく",
-      "また",
-      "たいかん",
-      "いえ"
+      "さいしょ",
+      "りようしつ",
+      "ぜまい",
+      "せまい"
      ],
      "answer": 3,
-     "explain": "家（いえ）",
-     "explain_id": "rumah"
+     "explain": "狭い（せまい）",
+     "explain_id": "sempit"
     }
    ]
   },
@@ -103,16 +103,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "つくえ ／　meja belajar/kerja",
+     "q": "すな ／　pasir",
      "choices": [
-      "机",
-      "希",
-      "起",
-      "構"
+      "砂",
+      "硬",
+      "確",
+      "査"
      ],
      "answer": 0,
-     "explain": "机（つくえ）",
-     "explain_id": "meja belajar/kerja"
+     "explain": "砂（すな）",
+     "explain_id": "pasir"
     }
    ]
   },
@@ -123,36 +123,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「telur」の意味の言葉は、どれですか。",
+     "q": "「sebentar lagi, sudah waktunya」の意味の言葉は、どれですか。",
      "choices": [
-      "猫",
-      "不調",
-      "庭",
-      "卵"
+      "そろそろ",
+      "いたす",
+      "ケーキ",
+      "濡れる"
      ],
-     "answer": 3,
-     "explain": "卵（たまご）",
-     "explain_id": "telur"
+     "answer": 0,
+     "explain": "そろそろ（そろそろ）",
+     "explain_id": "sebentar lagi, sudah waktunya"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿家＿ とだいたい同じ意味の言葉は？",
+     "q": "訪《ほう》＿室＿",
      "choices": [
-      "宅",
-      "甘い",
-      "不眠",
-      "吹く"
+      "じつ",
+      "しづ",
+      "しっつ",
+      "しつ"
      ],
-     "answer": 0,
-     "explain": "家",
-     "explain_id": "宅（rumah）"
+     "answer": 3,
+     "explain": "訪室（ほうしつ）",
+     "explain_id": "mengunjungi kamar　／　室：kamar, ruangan, apartemen"
     }
    ]
   },
@@ -163,16 +163,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "ベッドの柵は＿＿＿あります。",
+     "q": "心配する＿＿＿ありませんよ。",
      "choices": [
-      "上げ",
-      "上がって",
-      "上げて",
-      "上げる"
+      "はずは",
+      "ものは",
+      "のは",
+      "ことは"
      ],
-     "answer": 2,
-     "explain": "【〜てあります】",
-     "explain_id": "Kata kerja transitif (上げる) + てあります。"
+     "answer": 3,
+     "explain": "【〜ことはありません（必要ない）】",
+     "explain_id": "\"Tidak perlu\": 「ことはありません」."
     }
    ]
   },
@@ -183,16 +183,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "お茶を＿＿＿しまいました。",
+     "q": "看護師が＿＿＿まで、そばにいてください。",
      "choices": [
-      "こぼして",
-      "こぼし",
-      "こぼす",
-      "こぼした"
+      "来た",
+      "来る",
+      "来て",
+      "来ます"
      ],
-     "answer": 0,
-     "explain": "【〜てしまいます】",
-     "explain_id": "Bentuk て + しまいました。"
+     "answer": 1,
+     "explain": "【〜まで（ずっと）】",
+     "explain_id": "Sebelum 「まで」pakai bentuk kamus."
     }
    ]
   },
@@ -203,16 +203,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "少し＿＿＿みましょうか。",
+     "q": "褥瘡＿＿＿何ですか。",
      "choices": [
-      "歩く",
-      "歩き",
-      "歩いて",
-      "歩いた"
+      "へは",
+      "では",
+      "にも",
+      "って"
      ],
-     "answer": 2,
-     "explain": "【〜てみます】",
-     "explain_id": "歩く → bentuk て = 歩いて + みます。"
+     "answer": 3,
+     "explain": "【〜って（＝という・口語）】",
+     "explain_id": "Menanyakan arti kata: 「〜って何ですか」."
     }
    ]
   },
@@ -223,16 +223,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "この方は＿＿＿やすいので、注意してください。",
+     "q": "お加減はいかが＿＿＿。",
      "choices": [
-      "むせ",
-      "むせる",
-      "むせて",
-      "むせた"
+      "ですか",
+      "でしょうか",
+      "ますか",
+      "でしたか"
      ],
-     "answer": 0,
-     "explain": "【〜やすい／〜にくい】",
-     "explain_id": "むせます → hilangkan ます → むせ + やすい。"
+     "answer": 1,
+     "explain": "【〜でしょうか（ていねいな問い）】",
+     "explain_id": "Bentuk paling halus: 「でしょうか」."
     }
    ]
   },
@@ -243,16 +243,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "転ば＿＿＿ように、手すりを付けました。",
+     "q": "試験を受けたい＿＿＿思っています。",
      "choices": [
-      "ないで",
-      "なくて",
-      "ない",
-      "ず に"
+      "に",
+      "を",
+      "が",
+      "と"
      ],
-     "answer": 2,
-     "explain": "【〜ように（目的）】",
-     "explain_id": "Bentuk ない + ように = supaya tidak."
+     "answer": 3,
+     "explain": "【〜と思っています】",
+     "explain_id": "Isi pikiran ditandai 「と」."
     }
    ]
   },
@@ -263,16 +263,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "床ずれを＿＿＿ために、体位を変えます。",
+     "q": "顔色が悪い＿＿＿見えました。",
      "choices": [
-      "防ぐ",
-      "防ぎ",
-      "防いで",
-      "防いだ"
+      "そうに",
+      "ように",
+      "みたいに",
+      "のように"
      ],
-     "answer": 0,
-     "explain": "【〜ために（目的）】",
-     "explain_id": "Sebelum 「ために」 pakai bentuk kamus: 防ぐ。"
+     "answer": 1,
+     "explain": "【〜ように見えます】",
+     "explain_id": "Kata sifat + 「ように見えます」."
     }
    ]
   },
@@ -283,16 +283,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "熱が＿＿＿ので、入浴は中止しました。",
+     "q": "変なにおい＿＿＿します。",
      "choices": [
-      "高く",
-      "高いです",
-      "高い",
-      "高くて"
+      "で",
+      "を",
+      "に",
+      "が"
      ],
-     "answer": 2,
-     "explain": "【〜ので】",
-     "explain_id": "Bentuk biasa + ので。"
+     "answer": 3,
+     "explain": "【〜がします（音・におい・味）】",
+     "explain_id": "Indra memakai 「が」."
     }
    ]
   },
@@ -303,16 +303,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "薬を＿＿＿のに、熱が下がりません。",
+     "q": "急に＿＿＿出されました。",
      "choices": [
-      "飲んだ",
-      "飲みました",
-      "飲んで",
-      "飲み"
+      "歩く",
+      "歩き",
+      "歩いて",
+      "歩いた"
      ],
-     "answer": 0,
-     "explain": "【〜のに】",
-     "explain_id": "Bentuk biasa lampau + のに。"
+     "answer": 1,
+     "explain": "【〜出します（急に始まる）】",
+     "explain_id": "Bentuk ます tanpa ます + 出す."
     }
    ]
   },
@@ -323,15 +323,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "うっかり　＿＿　＿＿　＿＿　★。",
+     "q": "今日は　＿＿　＿＿　＿＿　★。",
      "choices": [
-      "書き",
-      "記録を",
-      "しまいました",
-      "忘れて"
+      "いつもより",
+      "ないように",
+      "見えます",
+      "元気が"
      ],
      "answer": 2,
-     "explain": "正しい順は「うっかり記録を書き忘れてしまいました。」。【〜てしまいます】　失敗は「〜てしまう」。"
+     "explain": "正しい順は「今日はいつもより元気がないように見えます。」。【〜ように見えます】　そう 見える、という見立て。"
     }
    ]
   },
@@ -342,15 +342,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "薬を　★　＿＿　＿＿　＿＿　ません。",
+     "q": "ゆかが　★　＿＿　＿＿　＿＿。",
      "choices": [
-      "のに",
-      "熱が",
-      "下がり",
-      "飲んだ"
+      "足元に",
+      "いますので",
+      "気をつけてください",
+      "ぬれて"
      ],
      "answer": 3,
-     "explain": "正しい順は「薬を飲んだのに熱が下がりません。」。【〜のに】　予想と違うときは「〜のに」。"
+     "explain": "正しい順は「ゆかがぬれていますので足元に気をつけてください。」。【〜に気をつけてください】　注意を うながす言い方。"
     }
    ]
   },

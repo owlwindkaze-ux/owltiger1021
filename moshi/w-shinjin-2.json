@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 12,
+  "言語知識": 14,
   "読解": 4,
   "聴解": 4,
-  "合計": 20
+  "合計": 22
  },
  "parts": [
   {
@@ -30,7 +30,9 @@
     "問題11",
     "問題12",
     "問題13",
-    "問題14"
+    "問題14",
+    "問題15",
+    "問題16"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -62,6 +64,8 @@
   "問題12",
   "問題13",
   "問題14",
+  "問題15",
+  "問題16",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -75,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿座る＿ の読み方は？",
+     "q": "＿空く＿ の読み方は？",
      "choices": [
-      "すわる",
-      "ろうか",
-      "くち",
-      "ずわる"
+      "あく",
+      "あぐ",
+      "やすい",
+      "あっく"
      ],
      "answer": 0,
-     "explain": "座る（すわる）",
-     "explain_id": "duduk"
+     "explain": "空く（あく）",
+     "explain_id": "terbuka, menjadi kosong"
     }
    ]
   },
@@ -95,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "そと ／　luar",
+     "q": "こき ／　embusan napas",
      "choices": [
-      "外",
-      "夕",
-      "国",
-      "多"
+      "咳気",
+      "呼気",
+      "呼起",
+      "吹気"
      ],
-     "answer": 0,
-     "explain": "外（そと）",
-     "explain_id": "luar"
+     "answer": 1,
+     "explain": "呼気（こき）",
+     "explain_id": "embusan napas"
     }
    ]
   },
@@ -115,201 +119,239 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「uang」の意味の言葉は、どれですか。",
+     "q": "「katakana」の意味の言葉は、どれですか。",
      "choices": [
-      "熱い",
-      "四つ",
-      "お金",
-      "これ"
+      "それから",
+      "小さな",
+      "けいれん",
+      "片仮名"
      ],
-     "answer": 2,
-     "explain": "お金（おかね）",
-     "explain_id": "uang"
+     "answer": 3,
+     "explain": "片仮名（かたかな）",
+     "explain_id": "katakana"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿食べ物＿ とだいたい同じ意味の言葉は？",
+     "q": "百",
      "choices": [
-      "けいれん",
-      "食物",
-      "学校",
-      "今朝"
+      "びゃく",
+      "ひゃく",
+      "ひく",
+      "ひやく"
      ],
      "answer": 1,
-     "explain": "食べ物",
-     "explain_id": "食物（makanan）"
+     "explain": "百（ひゃく）",
+     "explain_id": "seratus"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "気",
+     "q": "床ずれを＿＿＿ために、体位を変えます。",
      "choices": [
-      "ず",
-      "き",
-      "だ",
-      "た"
+      "防ぐ",
+      "防ぎ",
+      "防いで",
+      "防いだ"
      ],
-     "answer": 1,
-     "explain": "気（き）",
-     "explain_id": "gas, semangat, pikiran"
+     "answer": 0,
+     "explain": "【〜ために（目的）】",
+     "explain_id": "Sebelum 「ために」 pakai bentuk kamus: 防ぐ。"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿口＿ の読み方は？",
+     "q": "熱が＿＿＿ので、入浴は中止しました。",
      "choices": [
-      "くっち",
-      "ぐち",
-      "くぢ",
-      "くち"
+      "高く",
+      "高いです",
+      "高い",
+      "高くて"
      ],
-     "answer": 3,
-     "explain": "口（くち）",
-     "explain_id": "mulut; lowongan kerja"
+     "answer": 2,
+     "explain": "【〜ので】",
+     "explain_id": "Bentuk biasa + ので。"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "すこし ／　sedikit",
+     "q": "薬を＿＿＿のに、熱が下がりません。",
      "choices": [
-      "障し",
-      "少し",
-      "承し",
-      "象し"
+      "飲んだ",
+      "飲みました",
+      "飲んで",
+      "飲み"
      ],
-     "answer": 1,
-     "explain": "少し（すこし）",
-     "explain_id": "sedikit"
+     "answer": 0,
+     "explain": "【〜のに】",
+     "explain_id": "Bentuk biasa lampau + のに。"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "「tidak pandai, kurang mahir」の意味の言葉は、どれですか。",
+     "q": "田中さんが外に＿＿＿たがっています。",
      "choices": [
-      "今朝",
-      "下手",
-      "吸気",
-      "手洗い"
+      "出て",
+      "出る",
+      "出",
+      "出た"
      ],
-     "answer": 1,
-     "explain": "下手（へた）",
-     "explain_id": "tidak pandai, kurang mahir"
+     "answer": 2,
+     "explain": "【〜たがっています】",
+     "explain_id": "出ます → hilangkan ます → 出 + たがる。"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "田",
+     "q": "見守りを＿＿＿必要があります。",
      "choices": [
-      "だ",
-      "き",
-      "た",
-      "め"
+      "続ける",
+      "続け",
+      "続けて",
+      "続けた"
      ],
-     "answer": 2,
-     "explain": "田（た）",
-     "explain_id": "sawah"
+     "answer": 0,
+     "explain": "【〜必要があります】",
+     "explain_id": "Sebelum 必要があります pakai bentuk kamus."
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿今晩＿ の読み方は？",
+     "q": "田中さんは手すりがあれば＿＿＿。",
      "choices": [
-      "こんばん",
-      "こばん",
-      "ごんばん",
-      "こんはん"
+      "歩かれます",
+      "歩けれます",
+      "歩けます",
+      "歩きられます"
      ],
-     "answer": 0,
-     "explain": "今晩（こんばん）",
-     "explain_id": "malam ini"
+     "answer": 2,
+     "explain": "【可能形（〜えます／〜られます）】",
+     "explain_id": "歩く (kelompok 1): う段 → え段 = 歩け + ます。"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "いろ ／　warna",
+     "q": "新しい手すりが＿＿＿ました。",
      "choices": [
-      "色",
-      "食",
-      "拭",
-      "触"
+      "付けられ",
+      "付けれ",
+      "付かれ",
+      "付けさせ"
      ],
      "answer": 0,
-     "explain": "色（いろ）",
-     "explain_id": "warna"
+     "explain": "【受身（〜られます）】",
+     "explain_id": "付ける (kelompok 2): る → られます。"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "「tolong, silakan」の意味の言葉は、どれですか。",
+     "q": "新人に記録を＿＿＿ています。",
      "choices": [
-      "下さい",
-      "下手",
-      "ふらつき",
-      "五つ"
+      "書きさせ",
+      "書かれ",
+      "書けさせ",
+      "書かせ"
      ],
-     "answer": 0,
-     "explain": "下さい（ください）",
-     "explain_id": "tolong, silakan"
+     "answer": 3,
+     "explain": "【使役（〜させます）】",
+     "explain_id": "書く (kelompok 1): あ段 + せます = 書かせます。"
     }
    ]
   },
   "問題13": {
    "label": "問題13",
+   "name": "文の組み立て",
+   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "薬を　★　＿＿　＿＿　＿＿　ません。",
+     "choices": [
+      "下がり",
+      "熱が",
+      "飲んだ",
+      "のに"
+     ],
+     "answer": 2,
+     "explain": "正しい順は「薬を飲んだのに熱が下がりません。」。【〜のに】　予想と違うときは「〜のに」。"
+    }
+   ]
+  },
+  "問題14": {
+   "label": "問題14",
+   "name": "文の組み立て",
+   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "それでは、　＿＿　＿＿　★　＿＿。",
+     "choices": [
+      "お部屋まで",
+      "ご案内",
+      "いただきます",
+      "させて"
+     ],
+     "answer": 3,
+     "explain": "正しい順は「それでは、お部屋までご案内させていただきます。」。【〜させていただきます】　へりくだった言い方。"
+    }
+   ]
+  },
+  "問題15": {
+   "label": "問題15",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -379,8 +421,8 @@
     }
    ]
   },
-  "問題14": {
-   "label": "問題14",
+  "問題16": {
+   "label": "問題16",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",

@@ -78,81 +78,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿単位＿ の読み方は？",
-     "choices": [
-      "だんい",
-      "たんい",
-      "じんきのう",
-      "たい"
-     ],
-     "answer": 1,
-     "explain": "単位（たんい）",
-     "explain_id": "satuan; sks (satuan kredit semester)"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ざいほじこんなん ／　sulit mempertahankan posisi duduk",
+     "q": "た ／　sawah",
      "choices": [
-      "座住保持困難",
-      "座位保自困難",
-      "座位保持困難",
-      "座位依持困難"
+      "電",
+      "由",
+      "田",
+      "甲"
      ],
      "answer": 2,
-     "explain": "座位保持困難（ざいほじこんなん）",
-     "explain_id": "sulit mempertahankan posisi duduk"
+     "explain": "田（た）",
+     "explain_id": "sawah"
     }
    ]
   },
-  "問題3": {
-   "label": "問題3",
+  "問題2": {
+   "label": "問題2",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「mahal, harga tinggi」の意味の言葉は、どれですか。",
+     "q": "「baik」の意味の言葉は、どれですか。",
      "choices": [
-      "高価",
-      "流涎",
-      "終える",
-      "中味"
+      "命日",
+      "良好",
+      "差別",
+      "頭皮"
      ],
-     "answer": 0,
-     "explain": "高価（こうか）",
-     "explain_id": "mahal, harga tinggi"
+     "answer": 1,
+     "explain": "良好（りょうこう）",
+     "explain_id": "baik"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿皮＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "食卓",
+      "肌",
+      "好み",
+      "負け"
+     ],
+     "answer": 1,
+     "explain": "皮",
+     "explain_id": "肌（kulit）"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿流＿出",
+     "q": "福",
      "choices": [
-      "りゆう",
-      "りゅう",
-      "りう",
-      "りゅ"
+      "ぷく",
+      "ぶく",
+      "ふぐ",
+      "ふく"
      ],
-     "answer": 1,
-     "explain": "流出（りゅうしゅつ）",
-     "explain_id": "aliran keluar　／　流：mengalir, arus, gaya"
+     "answer": 3,
+     "explain": "福（ふく）",
+     "explain_id": "berkah, keberuntungan, kekayaan"
     }
    ]
   },
@@ -163,16 +163,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "転んだ利用者様は泥＿＿＿の状態で発見されました。",
+     "q": "山田様のご家族の連絡先を＿＿＿か。",
      "choices": [
-      "まみれ",
-      "ぎみ",
-      "だらけ",
-      "がち"
+      "ご存じです",
+      "知っています",
+      "存じます",
+      "存じません"
      ],
      "answer": 0,
-     "explain": "【〜まみれ】",
-     "explain_id": "泥のような液体・粘着物が全身についているときは「まみれ」を使う。"
+     "explain": "【ご存じですか／存じません】",
+     "explain_id": "Untuk bertanya sopan apakah lawan bicara (keluarga atau senior) tahu sesuatu, pakai 「ご存じですか」."
     }
    ]
   },
@@ -183,16 +183,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "新人のころ、私の記録は間違い＿＿＿でした。",
+     "q": "体温を＿＿＿いただけますでしょうか。",
      "choices": [
-      "げ",
-      "まみれ",
-      "だらけ",
-      "っぽい"
+      "測って",
+      "測る",
+      "測らせて",
+      "測られて"
      ],
      "answer": 2,
-     "explain": "【〜だらけ】",
-     "explain_id": "「間違いだらけ」は数えられる間違いがたくさんあることを表す。"
+     "explain": "【〜ていただけますでしょうか】",
+     "explain_id": "〜せていただけますでしょうか adalah permintaan sopan memakai bentuk kausatif（させていただく）. Bentuk kausatif dari 「測る」 adalah 「測らせる」."
     }
    ]
   },
@@ -203,16 +203,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "医師の指示＿＿＿に薬を服用させてください。",
+     "q": "お茶はお水＿＿＿結構です。",
      "choices": [
-      "通り",
-      "かわり",
-      "うえ",
-      "ため"
+      "で",
+      "を",
+      "に",
+      "が"
      ],
      "answer": 0,
-     "explain": "【〜通り（に）／どおり】",
-     "explain_id": "「指示通りに」で「指示された内容のとおりに」という意味になる。"
+     "explain": "【〜で結構です】",
+     "explain_id": "Sebelum 「〜で結構です」 dipakai kata benda + 「で」."
     }
    ]
   },
@@ -223,16 +223,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "新人のころは先輩に指示＿＿＿ままに動いていました。",
+     "q": "今後は必ず声をかけてから＿＿＿ようにいたします。",
      "choices": [
-      "されて",
-      "した",
-      "される",
-      "する"
+      "体を動かした",
+      "体を動かして",
+      "体を動かす",
+      "体を動かそう"
      ],
      "answer": 2,
-     "explain": "【〜まま（に）】",
-     "explain_id": "「されるままに」で「自分の意志ではなく相手に従って」という意味になる。"
+     "explain": "【〜（よう）にいたします】",
+     "explain_id": "Sebelum 「〜ようにいたします」 dipakai bentuk kamus dari kata kerja."
     }
    ]
   },
@@ -243,16 +243,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "昔の写真を見た利用者様は、まるで若い頃に戻った＿＿＿笑顔になりました。",
+     "q": "＿＿＿、お名前を伺ってもよろしいでしょうか。",
      "choices": [
-      "かのように",
-      "からには",
-      "といっても",
-      "とすれば"
+      "恐れ入りますが",
+      "失礼しましたが",
+      "すみませんでも",
+      "お願いしますが"
      ],
      "answer": 0,
-     "explain": "【〜かのようだ】",
-     "explain_id": "「かのように」は実際はそうではないが、まるでそうであるかのように見える様子を表す。"
+     "explain": "【恐れ入りますが】",
+     "explain_id": "Kata bantalan yang diletakkan sebelum permintaan adalah 「恐れ入りますが」."
     }
    ]
   },
@@ -263,16 +263,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "利用者様は薬を＿＿＿ふりをして、口の中に隠していました。",
+     "q": "＿＿＿、ご病歴を教えていただけますか。",
      "choices": [
-      "飲む",
-      "飲み",
-      "飲んだ",
-      "飲んで"
+      "構いませんが",
+      "恐縮ですので",
+      "差し支えなければ",
+      "申し訳ありませんが"
      ],
      "answer": 2,
-     "explain": "【〜ふりをする】",
-     "explain_id": "「〜ふりをする」の前は普通形（た形も可）を使う。「飲んだふり」で正しい。"
+     "explain": "【差し支えなければ】",
+     "explain_id": "Kata bantalan yang diletakkan sebelum pertanyaan pribadi adalah 「差し支えなければ」."
     }
    ]
   },
@@ -283,16 +283,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "リハビリのおかげで、歩行機能は回復し＿＿＿あります。",
+     "q": "医師が病状を丁寧に説明＿＿＿。",
      "choices": [
-      "つつ",
-      "がち",
-      "まま",
-      "きり"
+      "してくださいました",
+      "していただきました",
+      "してあげました",
+      "してもらいました"
      ],
      "answer": 0,
-     "explain": "【〜つつある】",
-     "explain_id": "「回復しつつある」は「少しずつ回復している最中だ」という意味。"
+     "explain": "【〜てくださる／〜ていただく（使い分け）】",
+     "explain_id": "Ketika 「医師が」 (pelaku tindakan) menjadi subjek, pakai 「〜てくださいました」. 「〜ていただきました」 memerlukan pelaku ditandai dengan 「に」."
     }
    ]
   },
@@ -303,16 +303,16 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "対応が遅れると、容体は悪化する＿＿＿です。",
+     "q": "ナースコールに対して「＿＿＿。少々お待ちください」と言う。",
      "choices": [
-      "一方から",
-      "一方で",
-      "一方",
-      "一方に"
+      "行きます",
+      "来ます",
+      "参ります",
+      "伺います"
      ],
      "answer": 2,
-     "explain": "【〜一方だ】",
-     "explain_id": "「悪化する一方だ」で「悪くなり続ける」という意味になる。"
+     "explain": "【参ります／伺います（謙譲の移動動詞）】",
+     "explain_id": "Saat menjawab telepon atau panggilan perawat dengan sopan mengatakan \"saya akan pergi/datang\", pakai 「参ります」."
     }
    ]
   },
@@ -323,15 +323,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "ころばれたので、　＿＿　★　＿＿　＿＿。",
+     "q": "恐れ入りますが、こちらに　＿＿　★　＿＿　＿＿。",
      "choices": [
-      "なっていました",
-      "土",
-      "ズボンが",
-      "だらけに"
+      "お名前を",
+      "お書き",
+      "いただけます",
+      "でしょうか"
      ],
      "answer": 1,
-     "explain": "正しい順は「ころばれたので、ズボンが土だらけになっていました。」。【〜だらけ】　いっぱいに ついている。"
+     "explain": "正しい順は「恐れ入りますが、こちらにお名前をお書きいただけますでしょうか。」。【〜ていただけますでしょうか】　いちばんていねいな お願いの形。"
     }
    ]
   },
@@ -342,15 +342,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "リハビリの　＿＿　＿＿　★　＿＿。",
+     "q": "立ち上がった　＿＿　＿＿　★　＿＿　ました。",
      "choices": [
-      "つつあります",
-      "歩く力が",
-      "もどり",
-      "おかげで"
+      "とたん",
+      "しまわれ",
+      "ふらついて",
+      "に"
      ],
      "answer": 2,
-     "explain": "正しい順は「リハビリのおかげで歩く力がもどりつつあります。」。【〜つつある】　だんだん そうなっている。"
+     "explain": "正しい順は「立ち上がったとたんにふらついてしまわれました。」。【〜たとたん（に）】　したすぐあとに起きた。"
     }
    ]
   },

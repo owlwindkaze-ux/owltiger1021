@@ -139,13 +139,16 @@ CHECKS = [
     ('index.html', r'5形式(\d+)問',                CJLPT,  'JLPT形式の問数'),
     ('index.html', r'第1〜14週・([\d,]+)問',        NQ,     '100日コースの問数'),
     ('index.html', r'収録 ([\d,]+)字',              TCHARS, '手書きの字数'),
-    ('shinjin/index.html', r"n:'(\d+)項目を8週で'",  GC['N4'], '新人コース N4文型'),
-    ('shinjin/index.html', r"n:'(\d+)語を8週で'",    SCHEDV['shinjin']['N4'], '新人コース N4語彙'),
+    # **2026-12-08（z101）で 期の 区切りが 変わった。**
+    # N5・N4は 第1〜6週の「復習」に まとめ、N3は 第7〜28週（22週）。
+    # 画面の 文言も 書き直したので、見る所も 合わせた。
+    ('shinjin/index.html', r"n:'(\d+)項目を6週で'",  GC['N4'], '新人コース N4文型'),
+    ('shinjin/index.html', r"n:'([\d,]+)語を6週で", SCHEDV['shinjin']['N5'] + SCHEDV['shinjin']['N4'],
+                                       '新人コース N5・N4語彙'),
     ('shinjin/index.html', r'N4の語彙(\d+)語・文型(\d+)項目',
                                        (SCHEDV['shinjin']['N4'], SCHED['shinjin']['N4']), '新人コース 第2期のねらい'),
-    ('shinjin/index.html', r"n:'(\d+)字を4週で一周'", KC['N5'], '新人コース N5漢字'),
-    ('shinjin/index.html', r"n:'(\d+)字を8週で'",    KC['N4'], '新人コース N4漢字'),
-    ('shinjin/index.html', r"n:'(\d+)字を16週で（第28週まで）'",   KC['N3'], '新人コース N3漢字'),
+    ('shinjin/index.html', r"n:'(\d+)字を6週で一周'", KC['N5'] + KC['N4'], '新人コース N5・N4漢字'),
+    ('shinjin/index.html', r"n:'(\d+)字を22週で（第28週まで）'",   KC['N3'], '新人コース N3漢字'),
     # 入口メニューの説明文と、漢字画面の注記。ここは **見ていなかったので**
     # 「漢字1,066字と言葉6,272語」のまま 古くなっていた（語彙は6,309語だった）。
     ('index.html', r'漢字([\d,]+)字と言葉([\d,]+)語',
@@ -172,7 +175,7 @@ CHECKS = [
     # **「コースが教える数」は、データの総数ではなく 週に割り当てた数。**
     # N3の文型は 244項目あるが、新人コースが教えるのは 割り当てた 153項目。
     # データの総数と比べていたので、項目を足した日に 鳴った（2026-10-30）。
-    ('shinjin/index.html', r"n:'(\d+)項目を16週で（第28週まで）'", SCHED['shinjin']['N3'],
+    ('shinjin/index.html', r"n:'(\d+)項目を22週で（第28週まで）'", SCHED['shinjin']['N3'],
                                        '新人コース N3文型'),
 ]
 
@@ -395,6 +398,24 @@ for m in re.finditer(r'<span>[^<]*?(1日\s*\d+\s*(?:時間|分))[^<]*?</span>', 
 if 'function minutesOf' not in gen:
     bad.append('tools/hani/gen.js に minutesOf() が ありません（時間を 数える所）')
 print('   %s' % ('minutesOf() で 数えている' if 'function minutesOf' in gen else '**手書き**'))
+
+# ── 読解・聴解が 週に 割り当ててあるか（2026-12-08・SPEC 2.6-z102）──
+# 持ち主から「読解と聴解もですね、N3になったら、週に割り当ててやりましょう」。
+# それまで **週ごとの割り当てが 無かった**。週テストには 読解4問・聴解4問が
+# 出るのに、**いつ 準備するかが 範囲表に 書かれていなかった**。
+print()
+print('■ 読解・聴解の 週割り')
+kwj = json.load(io.open(R + 'kanji-weeks.json', encoding='utf-8'))['courses']['shinjin']
+for key, nm in (('dokkai', '読解'), ('choukai', '聴解')):
+    if key not in kwj:
+        bad.append('kanji-weeks.json の 新人コースに %s の 週割りが ありません' % nm)
+        continue
+    kara = [w for w in range(1, 29) if not kwj[key].get(str(w))]
+    tot = sum(len(kwj[key].get(str(w), [])) for w in range(1, 31))
+    print('   %s 合計%3d  第1〜28週で 空の週 %d' % (nm, tot, len(kara)))
+    if kara:
+        bad.append('%s：第1〜28週のうち %d週が 空です（第%s週）'
+                   % (nm, len(kara), '・'.join(map(str, kara[:6]))))
 
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))

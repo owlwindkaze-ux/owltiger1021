@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 13,
+  "言語知識": 12,
   "読解": 4,
   "聴解": 4,
-  "合計": 21
+  "合計": 20
  },
  "parts": [
   {
@@ -29,8 +29,7 @@
     "問題10",
     "問題11",
     "問題12",
-    "問題13",
-    "問題14"
+    "問題13"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -61,7 +60,6 @@
   "問題11",
   "問題12",
   "問題13",
-  "問題14",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -75,16 +73,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿すぐに戻ります＿ の読み方は？",
+     "q": "＿とてもお似合いですよ＿ の読み方は？",
      "choices": [
-      "すくにもどります",
-      "すぐにもどりまず",
-      "すぐにもどります",
-      "すぐにもどうります"
+      "とてもおにあいでっすよ",
+      "とでもおにあいですよ",
+      "とてもおうにあいですよ",
+      "とてもおにあいですよ"
      ],
-     "answer": 2,
-     "explain": "すぐに戻ります（すぐにもどります）",
-     "explain_id": "Saya segera kembali"
+     "answer": 3,
+     "explain": "とてもお似合いですよ（とてもおにあいですよ）",
+     "explain_id": "Sangat cocok untuk Anda."
     }
    ]
   },
@@ -95,16 +93,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "こうしゅくよぼう ／　pencegahan kontraktur",
+     "q": "うわさ ／　gosip, desas-desus",
      "choices": [
-      "効縮予防",
-      "拘縮予除",
-      "拘縮予棒",
-      "拘縮予防"
+      "噂",
+      "輸液",
+      "缶",
+      "灰"
      ],
-     "answer": 3,
-     "explain": "拘縮予防（こうしゅくよぼう）",
-     "explain_id": "pencegahan kontraktur"
+     "answer": 0,
+     "explain": "噂（うわさ）",
+     "explain_id": "gosip, desas-desus"
     }
    ]
   },
@@ -115,16 +113,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「pertimbangan」の意味の言葉は、どれですか。",
+     "q": "「bulat, lingkaran」の意味の言葉は、どれですか。",
      "choices": [
-      "姓名",
-      "清拭",
-      "印刷",
-      "考慮"
+      "岸",
+      "餌",
+      "丸",
+      "勘"
      ],
-     "answer": 3,
-     "explain": "考慮（こうりょ）",
-     "explain_id": "pertimbangan"
+     "answer": 2,
+     "explain": "丸（まる）",
+     "explain_id": "bulat, lingkaran"
     }
    ]
   },
@@ -135,136 +133,136 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿抱＿く",
+     "q": "＿笑＿い",
      "choices": [
-      "もど",
-      "いだ",
-      "いた",
-      "ひつ"
+      "へい",
+      "わら",
+      "えつ",
+      "たば"
      ],
      "answer": 1,
-     "explain": "抱く（いだく）",
-     "explain_id": "memeluk, menyimpan (perasaan)　／　抱：memeluk, mendekap"
+     "explain": "笑い（わらい）",
+     "explain_id": "tawa, senyum　／　笑：tertawa"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "さす ／　menyinari, memancar (cahaya)",
-     "choices": [
-      "燃える",
-      "沈む",
-      "滴",
-      "射す"
-     ],
-     "answer": 3,
-     "explain": "射す（さす）",
-     "explain_id": "menyinari, memancar (cahaya)"
-    }
-   ]
-  },
-  "問題6": {
-   "label": "問題6",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「menyeka badan」の意味の言葉は、どれですか。",
-     "choices": [
-      "燃やす",
-      "はさみ",
-      "操縦",
-      "清拭"
-     ],
-     "answer": 3,
-     "explain": "清拭（せいしき）",
-     "explain_id": "menyeka badan"
-    }
-   ]
-  },
-  "問題7": {
-   "label": "問題7",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿遠＿く",
-     "choices": [
-      "どお",
-      "とお",
-      "とうお",
-      "とおう"
-     ],
-     "answer": 1,
-     "explain": "遠く（とおく）",
-     "explain_id": "jauh　／　遠：jauh"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿尊重＿ の読み方は？",
+     "q": "＿勘＿ の読み方は？",
      "choices": [
-      "そちょう",
-      "そんちょう",
-      "そうんちょう",
-      "そんちょうう"
+      "がん",
+      "うず",
+      "かん",
+      "か"
      ],
-     "answer": 1,
-     "explain": "尊重（そんちょう）",
-     "explain_id": "menghargai, menghormati"
+     "answer": 2,
+     "explain": "勘（かん）",
+     "explain_id": "firasat, intuisi"
     }
    ]
   },
-  "問題9": {
-   "label": "問題9",
+  "問題6": {
+   "label": "問題6",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "たま ／　bola, bulatan, koin",
+     "q": "あくしゅう ／　bau tidak sedap",
      "choices": [
-      "印刷",
-      "同居",
-      "針",
-      "玉"
+      "悪臭",
+      "怒臭",
+      "念臭",
+      "息臭"
      ],
-     "answer": 3,
-     "explain": "玉（たま）",
-     "explain_id": "bola, bulatan, koin"
+     "answer": 0,
+     "explain": "悪臭（あくしゅう）",
+     "explain_id": "bau tidak sedap"
     }
    ]
   },
-  "問題10": {
-   "label": "問題10",
+  "問題7": {
+   "label": "問題7",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「rinci, mendalam, lengkap」の意味の言葉は、どれですか。",
+     "q": "「jodoh, hubungan, ikatan」の意味の言葉は、どれですか。",
      "choices": [
-      "訴える",
-      "経管栄養",
-      "詳しい",
-      "国境"
+      "縁",
+      "芽",
+      "列",
+      "街"
+     ],
+     "answer": 0,
+     "explain": "縁（えん）",
+     "explain_id": "jodoh, hubungan, ikatan"
+    }
+   ]
+  },
+  "問題8": {
+   "label": "問題8",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
+   "items": [
+    {
+     "q": "列",
+     "choices": [
+      "ゆめ",
+      "れづ",
+      "れつ",
+      "れっつ"
      ],
      "answer": 2,
-     "explain": "詳しい（くわしい）",
-     "explain_id": "rinci, mendalam, lengkap"
+     "explain": "列（れつ）",
+     "explain_id": "baris, deret, peringkat"
+    }
+   ]
+  },
+  "問題9": {
+   "label": "問題9",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿稲＿ の読み方は？",
+     "choices": [
+      "ちょうおん",
+      "わずか",
+      "いね",
+      "さる"
+     ],
+     "answer": 2,
+     "explain": "稲（いね）",
+     "explain_id": "tanaman padi"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "わずか ／　hanya sedikit",
+     "choices": [
+      "脂肪腫",
+      "肺炎像",
+      "課",
+      "僅か"
+     ],
+     "answer": 3,
+     "explain": "僅か（わずか）",
+     "explain_id": "hanya sedikit"
     }
    ]
   },
@@ -275,16 +273,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "上＿等＿",
+     "q": "＿迷＿う",
      "choices": [
-      "とう",
-      "とうう",
-      "おく",
-      "どう"
+      "まよ",
+      "まよう",
+      "わら",
+      "たば"
      ],
      "answer": 0,
-     "explain": "上等（じょうとう）",
-     "explain_id": "kelas satu, berkualitas tinggi　／　等：setara, kelas, dan lain-lain"
+     "explain": "迷う（まよう）",
+     "explain_id": "bingung, tersesat　／　迷：bingung, tersesat, ragu-ragu"
     }
    ]
   },
@@ -295,40 +293,21 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿仏像＿ の読み方は？",
+     "q": "＿理学療法士＿ の読み方は？",
      "choices": [
-      "ぶっつぞう",
-      "ぶつぞ",
-      "ふつぞう",
-      "ぶつぞう"
+      "りがくりょうほし",
+      "りがくりょうほうし",
+      "りがくりょうぽうし",
+      "りがくりょううほうし"
      ],
-     "answer": 3,
-     "explain": "仏像（ぶつぞう）",
-     "explain_id": "patung Buddha"
+     "answer": 1,
+     "explain": "理学療法士（りがくりょうほうし）",
+     "explain_id": "fisioterapis"
     }
    ]
   },
   "問題13": {
    "label": "問題13",
-   "name": "文の組み立て",
-   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
-   "items": [
-    {
-     "q": "食事の前は　＿＿　＿＿　＿＿　★　います。",
-     "choices": [
-      "洗うことに",
-      "なって",
-      "必ず",
-      "手を"
-     ],
-     "answer": 1,
-     "explain": "正しい順は「食事の前は必ず手を洗うことになっています。」。【〜ことになっている】　決まりは「〜ことになっている」。"
-    }
-   ]
-  },
-  "問題14": {
-   "label": "問題14",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
