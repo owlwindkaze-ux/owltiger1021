@@ -378,6 +378,24 @@ if ng:
     bad.append('学習区分：表とデータが %d語 食い違う（python3 tools/vocab-study.py --apply）' % ng)
 
 
+# ── 学習範囲表の 時間が 手書きに なっていないか（2026-12-08・SPEC 2.6-z100）──
+# 持ち主から「1日15分となっていますが、15分の量ですか？」。
+# **15分は 計算した数では なかった。**見出しに 1日15分・1日30分・
+# 1日55分・1日65分と **そのまま 書いてあった**だけで、中身が 変わっても
+# 動かなかった。しかも **前の中身でも 合っていなかった**
+#   第1〜4週  紙 15分 ／ 本当は 41分
+#   第5〜12週 紙 30分 ／ 本当は 66分
+# いまは minutesOf() で 数えて 出している。手書きに 戻っていないか 見る。
+gen = io.open(R + 'tools/hani/gen.js', encoding='utf-8').read()
+print()
+print('■ 学習範囲表の 時間')
+for m in re.finditer(r'<span>[^<]*?(1日\s*\d+\s*(?:時間|分))[^<]*?</span>', gen):
+    bad.append('tools/hani/gen.js：見出しに 時間が 直に 書いてあります「%s」'
+               '── minutesOf() で 数えてください' % m.group(1))
+if 'function minutesOf' not in gen:
+    bad.append('tools/hani/gen.js に minutesOf() が ありません（時間を 数える所）')
+print('   %s' % ('minutesOf() で 数えている' if 'function minutesOf' in gen else '**手書き**'))
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)
