@@ -79,56 +79,56 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿昔＿ の読み方は？",
+     "q": "＿看護婦＿ の読み方は？",
      "choices": [
-      "むがし",
-      "むかし",
-      "むかじ",
-      "むかっし"
+      "かんごぶ",
+      "かんごうふ",
+      "がんごふ",
+      "かんごふ"
      ],
-     "answer": 1,
-     "explain": "昔（むかし）",
-     "explain_id": "dahulu, zaman dulu"
+     "answer": 3,
+     "explain": "看護婦（かんごふ）",
+     "explain_id": "perawat (wanita)"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "「tanjakan, lereng」の意味の言葉は、どれですか。",
+     "q": "げしゅく ／　kos, indekos",
      "choices": [
-      "適当",
-      "坂",
-      "倍",
-      "気分"
+      "火宿",
+      "下宿",
+      "下縮",
+      "可宿"
      ],
      "answer": 1,
-     "explain": "坂（さか）",
-     "explain_id": "tanjakan, lereng"
+     "explain": "下宿（げしゅく）",
+     "explain_id": "kos, indekos"
     }
    ]
   },
   "問題3": {
    "label": "問題3",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "＿または＿ とだいたい同じ意味の言葉は？",
+     "q": "「papa, ayah」の意味の言葉は、どれですか。",
      "choices": [
-      "特急",
-      "季節",
-      "投げる",
-      "それとも"
+      "ミトン",
+      "パパ",
+      "～町",
+      "台風"
      ],
-     "answer": 3,
-     "explain": "または",
-     "explain_id": "それとも（atau）"
+     "answer": 1,
+     "explain": "パパ（パパ）",
+     "explain_id": "papa, ayah"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿有＿機《き》",
+     "q": "材《ざい》＿料＿",
      "choices": [
-      "はこ",
-      "しん",
-      "とく",
-      "ゆう"
+      "りょうう",
+      "りう",
+      "りょう",
+      "りょ"
      ],
-     "answer": 3,
-     "explain": "有機（ゆうき）",
-     "explain_id": "organik　／　有：memiliki, ada, terjadi"
+     "answer": 2,
+     "explain": "材料（ざいりょう）",
+     "explain_id": "bahan, material　／　料：biaya, bahan"
     }
    ]
   },
@@ -313,6 +313,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -328,10 +329,10 @@
      "answer": 0,
      "explain": "正しい順は「ここはみどり荘という名前の施設です。」。【〜という】　名前を 言うときの形。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -347,8 +348,7 @@
      "answer": 1,
      "explain": "正しい順は「お部屋のテレビは自由に使ってもかまいません。」。【〜てもかまいません】　してもよい、という許し。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

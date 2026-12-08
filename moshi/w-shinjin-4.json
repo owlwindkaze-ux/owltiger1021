@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿天気＿ の読み方は？",
+     "q": "＿開く＿ の読み方は？",
      "choices": [
-      "てんき",
-      "でんき",
-      "てんぎ",
-      "てき"
+      "あっく",
+      "あぐ",
+      "あく",
+      "しゃしん"
      ],
-     "answer": 0,
-     "explain": "天気（てんき）",
-     "explain_id": "cuaca"
+     "answer": 2,
+     "explain": "開く（あく）",
+     "explain_id": "terbuka"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "たべる ／　makan",
+     "q": "しょくじせっしゅじょうたい ／　kondisi asupan makanan",
      "choices": [
-      "食べる",
-      "拭べる",
-      "職べる",
-      "養べる"
+      "食事摂取城態",
+      "食事操取状態",
+      "食事摂取状態",
+      "食中摂取状態"
      ],
-     "answer": 0,
-     "explain": "食べる（たべる）",
-     "explain_id": "makan"
+     "answer": 2,
+     "explain": "食事摂取状態（しょくじせっしゅじょうたい）",
+     "explain_id": "kondisi asupan makanan"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「putih」の意味の言葉は、どれですか。",
+     "q": "「merah」の意味の言葉は、どれですか。",
      "choices": [
-      "自動車",
-      "キロ",
-      "毎晩",
-      "白い"
+      "赤",
+      "授業",
+      "軽い",
+      "何"
      ],
-     "answer": 3,
-     "explain": "白い（しろい）",
-     "explain_id": "putih"
+     "answer": 0,
+     "explain": "赤（あか）",
+     "explain_id": "merah"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "水＿曜＿",
+     "q": "＿足＿底《てい》",
      "choices": [
-      "ばん",
-      "よう",
-      "ふる",
-      "ようう"
+      "そく",
+      "そぐ",
+      "そっく",
+      "ぞく"
      ],
-     "answer": 1,
-     "explain": "水曜（すいよう）",
-     "explain_id": "hari Rabu　／　曜：hari dalam seminggu, hari kerja"
+     "answer": 0,
+     "explain": "足底（そくてい）",
+     "explain_id": "telapak kaki　／　足：kaki, mencukupi, menambah"
     }
    ]
   },
@@ -159,16 +159,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿面白い＿ の読み方は？",
+     "q": "＿お父さん＿ の読み方は？",
      "choices": [
-      "おもじろい",
-      "おもっしろい",
-      "おうもしろい",
-      "おもしろい"
+      "おとうざん",
+      "おどうさん",
+      "おっとうさん",
+      "おとうさん"
      ],
      "answer": 3,
-     "explain": "面白い（おもしろい）",
-     "explain_id": "menarik, lucu"
+     "explain": "お父さん（おとうさん）",
+     "explain_id": "ayah"
     }
    ]
   },
@@ -179,16 +179,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "なつやすみ ／　libur musim panas",
+     "q": "よる ／　malam",
      "choices": [
-      "荷休み",
-      "夏休み",
-      "夏伝み",
-      "夏久み"
+      "夜",
+      "夕",
+      "多",
+      "違う"
      ],
-     "answer": 1,
-     "explain": "夏休み（なつやすみ）",
-     "explain_id": "libur musim panas"
+     "answer": 0,
+     "explain": "夜（よる）",
+     "explain_id": "malam"
     }
    ]
   },
@@ -199,116 +199,116 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「hujan」の意味の言葉は、どれですか。",
+     "q": "「tanda-tanda vital」の意味の言葉は、どれですか。",
      "choices": [
-      "買う",
-      "白い",
-      "毎日",
-      "雨"
+      "バイタルサイン",
+      "食事摂取状態",
+      "食事エプロン",
+      "ヒヤリハット"
      ],
-     "answer": 3,
-     "explain": "雨（あめ）",
-     "explain_id": "hujan"
+     "answer": 0,
+     "explain": "バイタルサイン（ばいたるさいん）",
+     "explain_id": "tanda-tanda vital"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿毎＿週",
+     "q": "＿次＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "まい",
-      "よう",
-      "そう",
-      "しろ"
+      "どの",
+      "問題",
+      "次回",
+      "車"
      ],
-     "answer": 0,
-     "explain": "毎週（まいしゅう）",
-     "explain_id": "setiap minggu　／　毎：setiap"
+     "answer": 2,
+     "explain": "次",
+     "explain_id": "次回（berikutnya）"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿友達＿ の読み方は？",
+     "q": "水＿曜＿",
      "choices": [
-      "とうもだち",
-      "ともだち",
-      "ともだぢ",
-      "どもだち"
+      "ようう",
+      "あま",
+      "よう",
+      "てん"
      ],
-     "answer": 1,
-     "explain": "友達（ともだち）",
-     "explain_id": "teman"
+     "answer": 2,
+     "explain": "水曜（すいよう）",
+     "explain_id": "hari Rabu　／　曜：hari dalam seminggu, hari kerja"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "はやい ／　awal, pagi-pagi",
-     "choices": [
-      "掻い",
-      "捜い",
-      "早い",
-      "日い"
-     ],
-     "answer": 2,
-     "explain": "早い（はやい）",
-     "explain_id": "awal, pagi-pagi"
-    }
-   ]
-  },
-  "問題11": {
-   "label": "問題11",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
-   "items": [
-    {
-     "q": "母",
-     "choices": [
-      "はぱ",
-      "ばは",
-      "はは",
-      "ぱは"
-     ],
-     "answer": 2,
-     "explain": "母（はは）",
-     "explain_id": "ibu"
-    }
-   ]
-  },
-  "問題12": {
-   "label": "問題12",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿自動車＿ の読み方は？",
+     "q": "＿近く＿ の読み方は？",
      "choices": [
-      "じとうしゃ",
-      "じどうし",
-      "じどうしゃ",
-      "じどしゃ"
+      "ちかく",
+      "ちかぐ",
+      "ちかっく",
+      "ちっかく"
      ],
-     "answer": 2,
-     "explain": "自動車（じどうしゃ）",
-     "explain_id": "mobil, kendaraan bermotor"
+     "answer": 0,
+     "explain": "近く（ちかく）",
+     "explain_id": "dekat, sekitar"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "ふくしょく ／　lauk pendamping",
+     "choices": [
+      "副食",
+      "副触",
+      "副拭",
+      "前食"
+     ],
+     "answer": 0,
+     "explain": "副食（ふくしょく）",
+     "explain_id": "lauk pendamping"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「kuat」の意味の言葉は、どれですか。",
+     "choices": [
+      "強い",
+      "早い",
+      "お弁当",
+      "料理"
+     ],
+     "answer": 0,
+     "explain": "強い（つよい）",
+     "explain_id": "kuat"
     }
    ]
   },

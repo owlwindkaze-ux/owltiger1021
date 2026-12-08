@@ -44,15 +44,21 @@ const vocabPlan = {};
   const N3W = (function(){
     const rank = {};                       /* 漢字 → 頻度順位。習う字だけ */
     kd.forEach(k => { if (['N5','N4','N3'].includes(k.level)) rank[k.character] = k.freq || 9999; });
-    const readable = vw.filter(w => w.level === 'N3' && charsOf(w).every(c => c in rank));
+    /* **読めない語も 入れる**（2026-12-08・z99・持ち主の ご判断「案2」）。
+       もとは `charsOf(w).every(c => c in rank)` で **620字で 読める語だけ**に
+       していた。そのため N3の 908語が 落ちていた ──
+       皿・舌・従う・湿度・指導・児童・芝生 など、N3に ふつうに 出る語である。
+       **読めない字は ふりがなで 読む。**画面は もともと ふりがなを 出す。 */
+    const readable = vw.filter(w => w.level === 'N3');
     const keep = w => w.care || w.workplace ||
       (w.category && !['カタカナ語','基本語'].includes(w.category)) ||
       w.category === '基本語' || w.category === 'カタカナ語';
     const must = readable.filter(keep);
     const restN3 = readable.filter(w => !keep(w)).sort((a,b) => {
       const av = charsOf(a), bv = charsOf(b);
-      const am = av.length ? av.reduce((s,c)=>s+rank[c],0)/av.length : 0;   /* かなだけの語は先に */
-      const bm = bv.length ? bv.reduce((s,c)=>s+rank[c],0)/bv.length : 0;
+      /* 習わない字は 順位を 持たないので いちばん後ろ（9999）にする */
+      const am = av.length ? av.reduce((s,c)=>s+(rank[c]||9999),0)/av.length : 0;
+      const bm = bv.length ? bv.reduce((s,c)=>s+(rank[c]||9999),0)/bv.length : 0;
       return am - bm || a.word.localeCompare(b.word);
     });
     /* **読める語は 全部 入れる**（2026-12-06a・z92）。
@@ -62,7 +68,7 @@ const vocabPlan = {};
        恐ろしい・お互い・観光 など、N3に ふつうに 出る語である。
        切った理由は「1日24語では 続かない」だったが、
        **1,219語でも 平日1日15語**（週76語）で、24語の 半分ほど。
-       読めない語（909語）は これまでどおり 入れない。 */
+       **2026-12-08（z99）で 読めない908語も 入れた。**N3の語は 2,128語 全部に なる。 */
     const out = must.concat(restN3);
     console.log('N3語彙：読める語', readable.length, '→ 必ず残す', must.length,
                 '＋ よく使う字の語', out.length - must.length, '＝', out.length, '語');
@@ -100,10 +106,39 @@ const vocabPlan = {};
     return kan.concat(kana);
   };
 
+  /* ---- 2026-12-08・SPEC 2.6-z99：持ち主の ご判断で「案2＋3」に した ----
+     持ち主から「N3取得に十分な内容か 再度チェックしてください」。
+     数えたら **語彙が 2,069語／3,484語（59%）**しか 入っていなかった。
+
+     とくに **N5の 基本語が 504語 抜けていた**。
+     痛い・お腹・薬・歩く・言う・会う・寝る・起きる・目・
+     お風呂・階段・お弁当・椅子 …。**「痛い」が 無い**のは
+     介護の 現場として 見過ごせない。
+
+     原因は 2つ。
+       ① **N5だけ 週50語×4週＝200語で 頭打ち**に していた。
+          N4（650語）と N3（1,219語）は 全部 配っているのに、
+          N5は 706語中 200語しか 配っていなかった。
+       ② **「習う620字で 読めない語は 入れない」**という 決まりが、
+          お風呂・階段・お弁当のような **必須語まで 落として**いた
+          （呂・階・弁が 620字の 外）。かなで 覚えれば よい語である。
+
+     持ち主の ご判断：**案2（1,412語すべて 足す）＋ 3（介護・記録・現場の
+     1,448語も 週割りに 入れる）**。語彙は 2,069 → **4,932語**に なる。
+
+     **N5を 第1〜6週に 広げた。**そのままだと 第1〜4週が 1日46語に なる。
+     広げると 1日34／32／37語で ほぼ 平らに なる。
+     漢字の 週は 動かしていない（N5字=1〜4週・N4字=5〜12週・N3字=13〜28週）。
+
+     **現場の語（介護566＋記録757＋現場125）は 28週に 平らに 配る。**
+     仕事では 第1週から 要るので、後ろに まとめない。 */
+  const KAIGO = byGenba(vw.filter(w => ['介護','記録','現場'].includes(w.level)));
+  const ALLW = Array.from({length:28}, (_,i) => i + 1);
   const pools = [
-    { weeks:[1,2,3,4],           per:50, list: byGenba(vw.filter(w => w.level==='N5')) },
-    { weeks:[5,6,7,8,9,10,11,12], per:null, list: byGenba(vw.filter(w => w.level==='N4')) },
-    { weeks:[13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28], per:null, list: byGenba(N3W) }
+    { weeks:[1,2,3,4,5,6],       per:null, list: byGenba(vw.filter(w => w.level==='N5')) },
+    { weeks:[7,8,9,10,11,12],    per:null, list: byGenba(vw.filter(w => w.level==='N4')) },
+    { weeks:[13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28], per:null, list: byGenba(N3W) },
+    { weeks:ALLW,                per:null, list: KAIGO }
   ];
   pools.forEach(pool => {
     const used = new Set();
@@ -148,7 +183,12 @@ const vocabPlan = {};
          持ち主が 気にされたのは まさに そこだった。
          かな語（得点 −1）は 後ろに まとまる。 */
       pick.sort((a, b) => gscore(b) - gscore(a) || a.word.localeCompare(b.word, 'ja'));
-      vocabPlan[w] = pick;
+      /* **足し合わせる**（2026-12-08・z99）。
+         もとは `vocabPlan[w] = pick` で **上書き**していた。
+         プールが 3つの ときは 週が 重ならなかったので 気づかなかったが、
+         現場の語を 第1〜28週に 配る 4つ目を 足したとたん、
+         **N5・N4・N3が 全部 消えて 現場の1,448語だけ**に なった。 */
+      vocabPlan[w] = (vocabPlan[w] || []).concat(pick);
     });
   });
 })();

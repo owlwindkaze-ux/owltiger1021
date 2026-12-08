@@ -75,16 +75,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿立つ＿ の読み方は？",
+     "q": "＿座る＿ の読み方は？",
      "choices": [
-      "たつ",
-      "たづ",
-      "だつ",
-      "たっつ"
+      "すわる",
+      "ろうか",
+      "くち",
+      "ずわる"
      ],
      "answer": 0,
-     "explain": "立つ（たつ）",
-     "explain_id": "berdiri"
+     "explain": "座る（すわる）",
+     "explain_id": "duduk"
     }
    ]
   },
@@ -95,16 +95,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "いりぐち ／　pintu masuk",
+     "q": "そと ／　luar",
      "choices": [
-      "入台",
-      "入和",
-      "入否",
-      "入口"
+      "外",
+      "夕",
+      "国",
+      "多"
      ],
-     "answer": 3,
-     "explain": "入口（いりぐち）",
-     "explain_id": "pintu masuk"
+     "answer": 0,
+     "explain": "外（そと）",
+     "explain_id": "luar"
     }
    ]
   },
@@ -115,196 +115,196 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「tinggi, mahal」の意味の言葉は、どれですか。",
+     "q": "「uang」の意味の言葉は、どれですか。",
      "choices": [
-      "うち",
-      "高い",
-      "今週",
-      "立つ"
+      "熱い",
+      "四つ",
+      "お金",
+      "これ"
      ],
-     "answer": 1,
-     "explain": "高い（たかい）",
-     "explain_id": "tinggi, mahal"
+     "answer": 2,
+     "explain": "お金（おかね）",
+     "explain_id": "uang"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "下",
+     "q": "＿食べ物＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "じた",
-      "しった",
-      "した",
-      "しだ"
+      "けいれん",
+      "食物",
+      "学校",
+      "今朝"
      ],
-     "answer": 2,
-     "explain": "下（した）",
-     "explain_id": "bawah, turun, memberi"
+     "answer": 1,
+     "explain": "食べ物",
+     "explain_id": "食物（makanan）"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿切手＿ の読み方は？",
+     "q": "気",
      "choices": [
-      "きって",
-      "きて",
-      "きっで",
-      "ぎって"
+      "ず",
+      "き",
+      "だ",
+      "た"
      ],
-     "answer": 0,
-     "explain": "切手（きって）",
-     "explain_id": "perangko"
+     "answer": 1,
+     "explain": "気（き）",
+     "explain_id": "gas, semangat, pikiran"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "くつした ／　kaus kaki",
+     "q": "＿口＿ の読み方は？",
      "choices": [
-      "花下",
-      "歌下",
-      "加下",
-      "靴下"
+      "くっち",
+      "ぐち",
+      "くぢ",
+      "くち"
      ],
      "answer": 3,
-     "explain": "靴下（くつした）",
-     "explain_id": "kaus kaki"
+     "explain": "口（くち）",
+     "explain_id": "mulut; lowongan kerja"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "「berapa (jumlah), berapa umur」の意味の言葉は、どれですか。",
+     "q": "すこし ／　sedikit",
      "choices": [
-      "いくつ",
-      "小さい",
-      "高い",
-      "今年"
+      "障し",
+      "少し",
+      "承し",
+      "象し"
      ],
-     "answer": 0,
-     "explain": "いくつ（いくつ）",
-     "explain_id": "berapa (jumlah), berapa umur"
+     "answer": 1,
+     "explain": "少し（すこし）",
+     "explain_id": "sedikit"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
-   "items": [
-    {
-     "q": "目",
-     "choices": [
-      "け",
-      "め",
-      "だ",
-      "こ"
-     ],
-     "answer": 1,
-     "explain": "目（め）",
-     "explain_id": "mata, butir/pos, kelas"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿小さい＿ の読み方は？",
-     "choices": [
-      "ちいざい",
-      "ちいっさい",
-      "ぢいさい",
-      "ちいさい"
-     ],
-     "answer": 3,
-     "explain": "小さい（ちいさい）",
-     "explain_id": "kecil"
-    }
-   ]
-  },
-  "問題10": {
-   "label": "問題10",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「kaus kaki」の意味の言葉は、どれですか。",
+     "q": "「tidak pandai, kurang mahir」の意味の言葉は、どれですか。",
      "choices": [
-      "多分",
-      "女の子",
-      "外",
-      "靴下"
+      "今朝",
+      "下手",
+      "吸気",
+      "手洗い"
      ],
-     "answer": 3,
-     "explain": "靴下（くつした）",
-     "explain_id": "kaus kaki"
+     "answer": 1,
+     "explain": "下手（へた）",
+     "explain_id": "tidak pandai, kurang mahir"
     }
    ]
   },
-  "問題11": {
-   "label": "問題11",
+  "問題9": {
+   "label": "問題9",
    "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "六",
+     "q": "田",
      "choices": [
-      "ろうく",
-      "ろぐ",
-      "ろっく",
-      "ろく"
+      "だ",
+      "き",
+      "た",
+      "め"
      ],
-     "answer": 3,
-     "explain": "六（ろく）",
-     "explain_id": "enam"
+     "answer": 2,
+     "explain": "田（た）",
+     "explain_id": "sawah"
     }
    ]
   },
-  "問題12": {
-   "label": "問題12",
+  "問題10": {
+   "label": "問題10",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿靴下＿ の読み方は？",
+     "q": "＿今晩＿ の読み方は？",
      "choices": [
-      "くつっした",
-      "ぐつした",
-      "くつしった",
-      "くつした"
+      "こんばん",
+      "こばん",
+      "ごんばん",
+      "こんはん"
      ],
-     "answer": 3,
-     "explain": "靴下（くつした）",
-     "explain_id": "kaus kaki"
+     "answer": 0,
+     "explain": "今晩（こんばん）",
+     "explain_id": "malam ini"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "いろ ／　warna",
+     "choices": [
+      "色",
+      "食",
+      "拭",
+      "触"
+     ],
+     "answer": 0,
+     "explain": "色（いろ）",
+     "explain_id": "warna"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「tolong, silakan」の意味の言葉は、どれですか。",
+     "choices": [
+      "下さい",
+      "下手",
+      "ふらつき",
+      "五つ"
+     ],
+     "answer": 0,
+     "explain": "下さい（ください）",
+     "explain_id": "tolong, silakan"
     }
    ]
   },

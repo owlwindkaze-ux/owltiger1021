@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿明後日＿ の読み方は？",
+     "q": "＿火曜日＿ の読み方は？",
      "choices": [
-      "あっさって",
-      "あざって",
-      "あさって",
-      "あさて"
+      "かようひ",
+      "がようび",
+      "かようび",
+      "かよび"
      ],
      "answer": 2,
-     "explain": "明後日（あさって）",
-     "explain_id": "lusa"
+     "explain": "火曜日（かようび）",
+     "explain_id": "hari Selasa"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "いつつ ／　lima buah",
+     "q": "たちあがり ／　berdiri dari posisi duduk",
      "choices": [
-      "語つ",
-      "巨つ",
-      "誤つ",
-      "五つ"
+      "立ち万がり",
+      "立ち下がり",
+      "童ち上がり",
+      "立ち上がり"
      ],
      "answer": 3,
-     "explain": "五つ（いつつ）",
-     "explain_id": "lima buah"
+     "explain": "立ち上がり（たちあがり）",
+     "explain_id": "berdiri dari posisi duduk"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「luar negeri」の意味の言葉は、どれですか。",
+     "q": "「orang (kebangsaan)」の意味の言葉は、どれですか。",
      "choices": [
       "外国",
-      "行く",
-      "～月",
-      "外国人"
+      "大きな",
+      "出血痕",
+      "～人"
      ],
-     "answer": 0,
-     "explain": "外国（がいこく）",
-     "explain_id": "luar negeri"
+     "answer": 3,
+     "explain": "～人（～じん）",
+     "explain_id": "orang (kebangsaan)"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "人",
+     "q": "二",
      "choices": [
-      "ぴと",
-      "ひとう",
-      "びと",
-      "ひと"
+      "ひ",
+      "び",
+      "に",
+      "ご"
      ],
-     "answer": 3,
-     "explain": "人（ひと）",
-     "explain_id": "manusia, orang"
+     "answer": 2,
+     "explain": "二（に）",
+     "explain_id": "dua, radikal dua (no. 7)"
     }
    ]
   },
@@ -159,16 +159,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿五日＿ の読み方は？",
+     "q": "＿大使館＿ の読み方は？",
      "choices": [
-      "いっつか",
-      "いつっか",
-      "いづか",
-      "いつか"
+      "たいっしかん",
+      "だいしかん",
+      "たいしかん",
+      "たいしがん"
      ],
-     "answer": 3,
-     "explain": "五日（いつか）",
-     "explain_id": "lima hari, tanggal lima"
+     "answer": 2,
+     "explain": "大使館（たいしかん）",
+     "explain_id": "kedutaan besar"
     }
    ]
   },
@@ -179,16 +179,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ご ／　lima",
+     "q": "うえ ／　atas",
      "choices": [
-      "語",
-      "巨",
-      "護",
-      "五"
+      "両",
+      "常",
+      "上",
+      "錠"
      ],
-     "answer": 3,
-     "explain": "五（ご）",
-     "explain_id": "lima"
+     "answer": 2,
+     "explain": "上（うえ）",
+     "explain_id": "atas"
     }
    ]
   },
@@ -199,16 +199,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「kemarin」の意味の言葉は、どれですか。",
+     "q": "「tanggal ~, selama ~ hari」の意味の言葉は、どれですか。",
      "choices": [
-      "九日",
-      "後ろ",
-      "大きい",
-      "昨日"
+      "二",
+      "上げる",
+      "～日",
+      "八日"
      ],
-     "answer": 3,
-     "explain": "昨日（きのう）",
-     "explain_id": "kemarin"
+     "answer": 2,
+     "explain": "～日（～にち）",
+     "explain_id": "tanggal ~, selama ~ hari"
     }
    ]
   },
@@ -219,16 +219,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿見＿学",
+     "q": "夜《や》＿行＿",
      "choices": [
-      "あと",
-      "けん",
-      "げん",
-      "さん"
+      "こうう",
+      "ごう",
+      "おお",
+      "こう"
      ],
-     "answer": 1,
-     "explain": "見学（けんがく）",
-     "explain_id": "kunjungan belajar; observasi　／　見：melihat, harapan, kemungkinan"
+     "answer": 3,
+     "explain": "夜行（やこう）",
+     "explain_id": "perjalanan malam; kereta malam　／　行：pergi, bertindak, baris"
     }
    ]
   },
@@ -239,56 +239,56 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿後＿ の読み方は？",
+     "q": "＿生徒＿ の読み方は？",
      "choices": [
-      "あど",
-      "あと",
-      "あとう",
-      "あっと"
+      "せいど",
+      "せいとう",
+      "ぜいと",
+      "せいと"
      ],
-     "answer": 1,
-     "explain": "後（あと）",
-     "explain_id": "setelah, nanti, sisanya"
+     "answer": 3,
+     "explain": "生徒（せいと）",
+     "explain_id": "murid, siswa"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "きょう ／　hari ini",
-     "choices": [
-      "今景",
-      "今更",
-      "今日",
-      "今暮"
-     ],
-     "answer": 2,
-     "explain": "今日（きょう）",
-     "explain_id": "hari ini"
-    }
-   ]
-  },
-  "問題11": {
-   "label": "問題11",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「tahun lalu」の意味の言葉は、どれですか。",
+     "q": "「dua orang」の意味の言葉は、どれですか。",
      "choices": [
-      "明後日",
-      "午後",
-      "去年",
-      "会う"
+      "二人",
+      "二日",
+      "いい",
+      "中"
      ],
-     "answer": 2,
-     "explain": "去年（きょねん）",
-     "explain_id": "tahun lalu"
+     "answer": 0,
+     "explain": "二人（ふたり）",
+     "explain_id": "dua orang"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿大きい＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "上着",
+      "食後",
+      "さ来年",
+      "大きな"
+     ],
+     "answer": 3,
+     "explain": "大きい",
+     "explain_id": "大きな（besar）"
     }
    ]
   },
@@ -299,16 +299,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "日",
+     "q": "本",
      "choices": [
-      "き",
-      "ひ",
-      "う",
-      "と"
+      "ほん",
+      "ぽん",
+      "ほうん",
+      "ぼん"
      ],
-     "answer": 1,
-     "explain": "日（ひ）",
-     "explain_id": "hari, matahari, Jepang"
+     "answer": 0,
+     "explain": "本（ほん）",
+     "explain_id": "dasar, buku, ini"
     }
    ]
   },

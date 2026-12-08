@@ -74,81 +74,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿場合＿ の読み方は？",
-     "choices": [
-      "はあい",
-      "ばあい",
-      "じゆう",
-      "てんいん"
-     ],
-     "answer": 1,
-     "explain": "場合（ばあい）",
-     "explain_id": "keadaan, kasus, situasi"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "きこえる ／　terdengar",
-     "choices": [
-      "聞こえる",
-      "文こえる",
-      "開こえる",
-      "関こえる"
-     ],
-     "answer": 0,
-     "explain": "聞こえる（きこえる）",
-     "explain_id": "terdengar"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「jika, kalau」の意味の言葉は、どれですか。",
+     "q": "「cukup, bagus juga, boleh juga」の意味の言葉は、どれですか。",
      "choices": [
-      "～会",
-      "もし",
-      "入学",
-      "小学校"
+      "結構",
+      "お皿",
+      "降る",
+      "夕飯"
+     ],
+     "answer": 0,
+     "explain": "結構（けっこう）",
+     "explain_id": "cukup, bagus juga, boleh juga"
+    }
+   ]
+  },
+  "問題2": {
+   "label": "問題2",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
+   "items": [
+    {
+     "q": "方",
+     "choices": [
+      "がた",
+      "かた",
+      "かだ",
+      "かった"
      ],
      "answer": 1,
-     "explain": "もし（もし）",
-     "explain_id": "jika, kalau"
+     "explain": "方（かた）",
+     "explain_id": "arah, cara, persegi"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "なくす ／　kehilangan, menghilangkan",
+     "choices": [
+      "為くす",
+      "照くす",
+      "無くす",
+      "熱くす"
+     ],
+     "answer": 2,
+     "explain": "無くす（なくす）",
+     "explain_id": "kehilangan, menghilangkan"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "＿自＿己《こ》",
+     "q": "「demam」の意味の言葉は、どれですか。",
      "choices": [
-      "じ",
-      "つ",
-      "ば",
-      "が"
+      "発熱",
+      "紙",
+      "地図",
+      "欲しい"
      ],
      "answer": 0,
-     "explain": "自己（じこ）",
-     "explain_id": "diri sendiri　／　自：diri sendiri"
+     "explain": "発熱（はつねつ）",
+     "explain_id": "demam"
     }
    ]
   },
@@ -313,6 +313,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -328,10 +329,10 @@
      "answer": 1,
      "explain": "正しい順は「熱が三十八度を超えたらすぐに知らせてください。」。【〜たら】　条件は「〜たら」。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -347,8 +348,7 @@
      "answer": 2,
      "explain": "正しい順は「空を見ると、午後から雨が降るかもしれません。」。【〜かもしれません】　はっきりしない予想。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",

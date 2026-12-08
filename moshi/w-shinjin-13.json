@@ -72,81 +72,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「atlet, pemain terpilih」の意味の言葉は、どれですか。",
-     "choices": [
-      "現代",
-      "全国",
-      "選手",
-      "連れ"
-     ],
-     "answer": 2,
-     "explain": "選手（せんしゅ）",
-     "explain_id": "atlet, pemain terpilih"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿議＿会",
-     "choices": [
-      "づ",
-      "あ",
-      "ぎ",
-      "た"
-     ],
-     "answer": 2,
-     "explain": "議会（ぎかい）",
-     "explain_id": "dewan legislatif, parlemen　／　議：berdiskusi, badan legislatif, musyawarah"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿出合い＿ の読み方は？",
+     "q": "＿経る＿ の読み方は？",
      "choices": [
-      "げんだい",
-      "であい",
-      "てあい",
-      "しかも"
+      "べる",
+      "へる",
+      "ぺる",
+      "だいぶぶん"
      ],
      "answer": 1,
-     "explain": "出合い（であい）",
-     "explain_id": "pertemuan"
+     "explain": "経る（へる）",
+     "explain_id": "melewati, mengalami"
     }
    ]
   },
-  "問題4": {
-   "label": "問題4",
+  "問題2": {
+   "label": "問題2",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "けっこう ／　melaksanakan dengan tekad",
+     "choices": [
+      "池行",
+      "決高",
+      "決行",
+      "決講"
+     ],
+     "answer": 2,
+     "explain": "決行（けっこう）",
+     "explain_id": "melaksanakan dengan tekad"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「buah, biji」の意味の言葉は、どれですか。",
+     "q": "「kota」の意味の言葉は、どれですか。",
      "choices": [
-      "米国",
-      "対",
-      "現代",
-      "実"
+      "順調",
+      "仮定",
+      "都市",
+      "調子"
      ],
-     "answer": 3,
-     "explain": "実（み）",
-     "explain_id": "buah, biji"
+     "answer": 2,
+     "explain": "都市（とし）",
+     "explain_id": "kota"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "強＿調＿",
+     "choices": [
+      "ちょ",
+      "ちょう",
+      "ぢょう",
+      "ちょうう"
+     ],
+     "answer": 1,
+     "explain": "強調（きょうちょう）",
+     "explain_id": "penekanan　／　調：nada, menyelidiki, mempersiapkan"
     }
    ]
   },
@@ -311,6 +311,7 @@
    ]
   },
   "問題13": {
+   "label": "問題13",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -326,10 +327,10 @@
      "answer": 1,
      "explain": "正しい順は「記録を見ると、昨夜は何度も起きたに違いありません。」。【〜に違いない】　証拠からの強い確信。"
     }
-   ],
-   "label": "問題13"
+   ]
   },
   "問題14": {
+   "label": "問題14",
    "name": "文の組み立て",
    "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
    "group": "言語知識",
@@ -345,8 +346,7 @@
      "answer": 2,
      "explain": "正しい順は「床がぬれたままだと、転んでけがをされかねません。」。【〜かねない】　わるいことが 起こる かもしれない。"
     }
-   ],
-   "label": "問題14"
+   ]
   },
   "問題15": {
    "label": "問題15",
