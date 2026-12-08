@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 14,
+  "言語知識": 12,
   "読解": 4,
   "聴解": 4,
-  "合計": 22
+  "合計": 20
  },
  "parts": [
   {
@@ -29,9 +29,7 @@
     "問題10",
     "問題11",
     "問題12",
-    "問題13",
-    "問題14",
-    "問題15"
+    "問題13"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -62,8 +60,6 @@
   "問題11",
   "問題12",
   "問題13",
-  "問題14",
-  "問題15",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -77,121 +73,21 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿金融＿ の読み方は？",
+     "q": "＿衛星＿ の読み方は？",
      "choices": [
-      "きんゆ",
-      "きんゆう",
-      "ぎんゆう",
-      "きゆう"
+      "えいぜい",
+      "えいっせい",
+      "しんちょう",
+      "えいせい"
      ],
-     "answer": 1,
-     "explain": "金融（きんゆう）",
-     "explain_id": "keuangan, perbankan"
+     "answer": 3,
+     "explain": "衛星（えいせい）",
+     "explain_id": "satelit"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "せんじょう ／　pembersihan; pencucian",
-     "choices": [
-      "洗浄",
-      "沸浄",
-      "深浄",
-      "汚浄"
-     ],
-     "answer": 0,
-     "explain": "洗浄（せんじょう）",
-     "explain_id": "pembersihan; pencucian"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「pajak」の意味の言葉は、どれですか。",
-     "choices": [
-      "双子",
-      "税金",
-      "寝つき",
-      "老化"
-     ],
-     "answer": 1,
-     "explain": "税金（ぜいきん）",
-     "explain_id": "pajak"
-    }
-   ]
-  },
-  "問題4": {
-   "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿頼＿む",
-     "choices": [
-      "たのう",
-      "ばつ",
-      "たの",
-      "だの"
-     ],
-     "answer": 2,
-     "explain": "頼む（たのむ）",
-     "explain_id": "meminta, memohon　／　頼：mengandalkan, meminta, percaya"
-    }
-   ]
-  },
-  "問題5": {
-   "label": "問題5",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿包装＿ の読み方は？",
-     "choices": [
-      "ぽうそう",
-      "ほううそう",
-      "ほうぞう",
-      "ほうそう"
-     ],
-     "answer": 3,
-     "explain": "包装（ほうそう）",
-     "explain_id": "pengemasan, pembungkusan"
-    }
-   ]
-  },
-  "問題6": {
-   "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "いらい ／　permintaan, permohonan",
-     "choices": [
-      "委頼",
-      "移頼",
-      "依頼",
-      "位頼"
-     ],
-     "answer": 2,
-     "explain": "依頼（いらい）",
-     "explain_id": "permintaan, permohonan"
-    }
-   ]
-  },
-  "問題7": {
-   "label": "問題7",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
@@ -199,9 +95,9 @@
     {
      "q": "「obat sesuai kebutuhan」の意味の言葉は、どれですか。",
      "choices": [
-      "菓子",
-      "金額",
-      "散らす",
+      "基本",
+      "建築",
+      "股関節",
       "屯用"
      ],
      "answer": 3,
@@ -210,23 +106,123 @@
     }
    ]
   },
-  "問題8": {
-   "label": "問題8",
+  "問題3": {
+   "label": "問題3",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "風＿船＿",
+     "q": "＿遅＿い",
      "choices": [
-      "せん",
-      "たよ",
-      "ぜん",
-      "ばつ"
+      "おぞ",
+      "おそ",
+      "おっそ",
+      "おうそ"
+     ],
+     "answer": 1,
+     "explain": "遅い（おそい）",
+     "explain_id": "lambat, terlambat　／　遅：lambat, terlambat, kemudian"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿膿＿ の読み方は？",
+     "choices": [
+      "こくせき",
+      "うみ",
+      "のうひん",
+      "こうくう"
+     ],
+     "answer": 1,
+     "explain": "膿（うみ）",
+     "explain_id": "nanah"
+    }
+   ]
+  },
+  "問題5": {
+   "label": "問題5",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "おそれ ／　risiko; kemungkinan",
+     "choices": [
+      "恐れ",
+      "教れ",
+      "息れ",
+      "思れ"
      ],
      "answer": 0,
-     "explain": "風船（ふうせん）",
-     "explain_id": "balon　／　船：kapal, perahu"
+     "explain": "恐れ（おそれ）",
+     "explain_id": "risiko; kemungkinan"
+    }
+   ]
+  },
+  "問題6": {
+   "label": "問題6",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「menujukan, mengalamatkan」の意味の言葉は、どれですか。",
+     "choices": [
+      "燃やす",
+      "永遠",
+      "絵画",
+      "宛てる"
+     ],
+     "answer": 3,
+     "explain": "宛てる（あてる）",
+     "explain_id": "menujukan, mengalamatkan"
+    }
+   ]
+  },
+  "問題7": {
+   "label": "問題7",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "＿刻＿む",
+     "choices": [
+      "きざ",
+      "はん",
+      "ぎざ",
+      "きさ"
+     ],
+     "answer": 0,
+     "explain": "刻む（きざむ）",
+     "explain_id": "mencincang; mengukir　／　刻：mengukir, memotong halus, saat/waktu"
+    }
+   ]
+  },
+  "問題8": {
+   "label": "問題8",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿半額＿ の読み方は？",
+     "choices": [
+      "ぱんがく",
+      "はんがく",
+      "はがく",
+      "はんかく"
+     ],
+     "answer": 1,
+     "explain": "半額（はんがく）",
+     "explain_id": "setengah harga"
     }
    ]
   },
@@ -237,16 +233,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ゆるす ／　mengizinkan, memaafkan",
+     "q": "もやす ／　membakar",
      "choices": [
-      "拒す",
-      "許す",
-      "巨す",
-      "設す"
+      "燃やす",
+      "焼やす",
+      "爆やす",
+      "燥やす"
      ],
-     "answer": 1,
-     "explain": "許す（ゆるす）",
-     "explain_id": "mengizinkan, memaafkan"
+     "answer": 0,
+     "explain": "燃やす（もやす）",
+     "explain_id": "membakar"
     }
    ]
   },
@@ -257,99 +253,61 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「waktu yang dijadwalkan」の意味の言葉は、どれですか。",
+     "q": "「suatu, tertentu」の意味の言葉は、どれですか。",
      "choices": [
-      "金銭",
-      "汚れ",
-      "帯",
-      "定刻"
+      "或",
+      "被る",
+      "徹底",
+      "添う"
      ],
-     "answer": 3,
-     "explain": "定刻（ていこく）",
-     "explain_id": "waktu yang dijadwalkan"
+     "answer": 0,
+     "explain": "或（ある）",
+     "explain_id": "suatu, tertentu"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿抜＿く",
+     "q": "＿姓名＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "ぬ",
-      "る",
-      "た",
-      "ふ"
+      "氏名",
+      "目標",
+      "建築",
+      "考慮"
      ],
      "answer": 0,
-     "explain": "抜く（ぬく）",
-     "explain_id": "mencabut, mencopot, menghilangkan　／　抜：mencabut, menonjol, melampaui"
+     "explain": "姓名",
+     "explain_id": "氏名（nama lengkap）"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿抵抗＿ の読み方は？",
+     "q": "変＿更＿",
      "choices": [
-      "ていこ",
-      "ていごう",
-      "ていこう",
-      "ていこうう"
+      "ごう",
+      "おそ",
+      "こうう",
+      "こう"
      ],
-     "answer": 2,
-     "explain": "抵抗（ていこう）",
-     "explain_id": "perlawanan"
+     "answer": 3,
+     "explain": "変更（へんこう）",
+     "explain_id": "perubahan, revisi　／　更：memperbarui, lagi, lebih jauh"
     }
    ]
   },
   "問題13": {
    "label": "問題13",
-   "name": "文の組み立て",
-   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
-   "items": [
-    {
-     "q": "先輩が　＿＿　＿＿　＿＿　★　終わりました。",
-     "choices": [
-      "早く",
-      "くださった",
-      "おかげで",
-      "手伝って"
-     ],
-     "answer": 0,
-     "explain": "正しい順は「先輩が手伝ってくださったおかげで早く終わりました。」。【〜おかげで】　よい結果の理由。"
-    }
-   ]
-  },
-  "問題14": {
-   "label": "問題14",
-   "name": "文の組み立て",
-   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
-   "group": "言語知識",
-   "items": [
-    {
-     "q": "昨夜　★　＿＿　＿＿　＿＿　元気がありません。",
-     "choices": [
-      "今日は",
-      "よく",
-      "せいで",
-      "眠れなかった"
-     ],
-     "answer": 1,
-     "explain": "正しい順は「昨夜よく眠れなかったせいで今日は元気がありません。」。【〜せいで】　よくない結果の理由。"
-    }
-   ]
-  },
-  "問題15": {
-   "label": "問題15",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",

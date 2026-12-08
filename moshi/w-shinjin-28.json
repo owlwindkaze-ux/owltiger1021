@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿埃＿ の読み方は？",
+     "q": "＿訴え＿ の読み方は？",
      "choices": [
-      "ほうこり",
-      "ほっこり",
-      "ほこり",
-      "ほごり"
+      "りく",
+      "うったえ",
+      "うたえ",
+      "うっだえ"
      ],
-     "answer": 2,
-     "explain": "埃（ほこり）",
-     "explain_id": "debu"
+     "answer": 1,
+     "explain": "訴え（うったえ）",
+     "explain_id": "keluhan; penyampaian"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "こおる ／　membeku",
+     "q": "わく ／　muncul, mendidih",
      "choices": [
-      "湯る",
-      "島る",
-      "凍る",
-      "灯る"
+      "湧く",
+      "版",
+      "腐る",
+      "住民票"
      ],
-     "answer": 2,
-     "explain": "凍る（こおる）",
-     "explain_id": "membeku"
+     "answer": 0,
+     "explain": "湧く（わく）",
+     "explain_id": "muncul, mendidih"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「berlimpah, kaya, makmur」の意味の言葉は、どれですか。",
+     "q": "「papan」の意味の言葉は、どれですか。",
      "choices": [
-      "豊か",
-      "描く",
-      "籠",
-      "秒"
+      "碗",
+      "挿肛",
+      "板",
+      "と"
      ],
-     "answer": 0,
-     "explain": "豊か（ゆたか）",
-     "explain_id": "berlimpah, kaya, makmur"
+     "answer": 2,
+     "explain": "板（いた）",
+     "explain_id": "papan"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "皆",
+     "q": "恥",
      "choices": [
-      "はこ",
-      "みな",
-      "さい",
-      "ねこ"
+      "か",
+      "ふ",
+      "ほ",
+      "ち"
      ],
-     "answer": 1,
-     "explain": "皆（みな）",
-     "explain_id": "semua, segalanya"
+     "answer": 3,
+     "explain": "恥",
+     "explain_id": "malu, aib, pemalu"
     }
    ]
   },
@@ -159,16 +159,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿誘導＿ の読み方は？",
+     "q": "＿贅沢＿ の読み方は？",
      "choices": [
-      "ゆうど",
-      "ゆうどう",
-      "ゆどう",
-      "ゆうどうう"
+      "ぜいったく",
+      "ぜいたっく",
+      "ぜいたく",
+      "せいたく"
      ],
-     "answer": 1,
-     "explain": "誘導（ゆうどう）",
-     "explain_id": "mengantar; membimbing"
+     "answer": 2,
+     "explain": "贅沢（ぜいたく）",
+     "explain_id": "mewah, kemewahan"
     }
    ]
   },
@@ -179,16 +179,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "しょうだくする ／　menyetujui",
+     "q": "なみ ／　biasa, sedang",
      "choices": [
-      "商諾する",
-      "承諾する",
-      "小諾する",
-      "章諾する"
+      "閉",
+      "並",
+      "兵",
+      "不"
      ],
      "answer": 1,
-     "explain": "承諾する（しょうだくする）",
-     "explain_id": "menyetujui"
+     "explain": "並（なみ）",
+     "explain_id": "biasa, sedang"
     }
    ]
   },
@@ -199,116 +199,116 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「air mata」の意味の言葉は、どれですか。",
+     "q": "「embun」の意味の言葉は、どれですか。",
      "choices": [
-      "伴う",
-      "踵",
-      "涙",
-      "塔"
+      "描く",
+      "露",
+      "暫く",
+      "午睡"
      ],
-     "answer": 2,
-     "explain": "涙（なみだ）",
-     "explain_id": "air mata"
+     "answer": 1,
+     "explain": "露（つゆ）",
+     "explain_id": "embun"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
-   "items": [
-    {
-     "q": "＿すべて＿ とだいたい同じ意味の言葉は？",
-     "choices": [
-      "批評",
-      "全部",
-      "印鑑",
-      "尤も"
-     ],
-     "answer": 1,
-     "explain": "すべて",
-     "explain_id": "全部（semua, seluruhnya）"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "喘《ぜん》＿鳴＿",
+     "q": "＿寒＿帯《たい》",
      "choices": [
-      "たま",
-      "めい",
-      "おそ",
-      "ぼう"
+      "がん",
+      "かん",
+      "しょ",
+      "けむ"
      ],
      "answer": 1,
-     "explain": "喘鳴（ぜんめい）",
-     "explain_id": "mengi　／　鳴：berbunyi, bersuara, berdering"
+     "explain": "寒帯（かんたい）",
+     "explain_id": "daerah beriklim dingin　／　寒：dingin"
     }
    ]
   },
-  "問題10": {
-   "label": "問題10",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿騙す＿ の読み方は？",
-     "choices": [
-      "だまっす",
-      "だまず",
-      "たます",
-      "だます"
-     ],
-     "answer": 3,
-     "explain": "騙す（だます）",
-     "explain_id": "menipu"
-    }
-   ]
-  },
-  "問題11": {
-   "label": "問題11",
+  "問題9": {
+   "label": "問題9",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "どうよう ／　lagu anak-anak",
+     "q": "ゆたか ／　berlimpah, kaya, makmur",
      "choices": [
-      "堂謡",
-      "同謡",
-      "働謡",
-      "童謡"
+      "宝か",
+      "豊か",
+      "報か",
+      "法か"
      ],
-     "answer": 3,
-     "explain": "童謡（どうよう）",
-     "explain_id": "lagu anak-anak"
+     "answer": 1,
+     "explain": "豊か（ゆたか）",
+     "explain_id": "berlimpah, kaya, makmur"
     }
    ]
   },
-  "問題12": {
-   "label": "問題12",
+  "問題10": {
+   "label": "問題10",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「mengintip, melihat ke dalam」の意味の言葉は、どれですか。",
+     "q": "「penjualan」の意味の言葉は、どれですか。",
      "choices": [
-      "覗く",
-      "咀嚼",
-      "基準",
-      "籠"
+      "綿",
+      "販売",
+      "髭剃り",
+      "住民票"
      ],
-     "answer": 0,
-     "explain": "覗く（のぞく）",
-     "explain_id": "mengintip, melihat ke dalam"
+     "answer": 1,
+     "explain": "販売（はんばい）",
+     "explain_id": "penjualan"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "睡《すい》＿眠＿",
+     "choices": [
+      "ばん",
+      "えら",
+      "ぼう",
+      "みん"
+     ],
+     "answer": 3,
+     "explain": "睡眠（すいみん）",
+     "explain_id": "tidur　／　眠：tidur, meninggal, mengantuk"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿販売＿ の読み方は？",
+     "choices": [
+      "はばい",
+      "ばんばい",
+      "はんばい",
+      "ぱんばい"
+     ],
+     "answer": 2,
+     "explain": "販売（はんばい）",
+     "explain_id": "penjualan"
     }
    ]
   },

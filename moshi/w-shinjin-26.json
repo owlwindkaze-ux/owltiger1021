@@ -70,21 +70,21 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "こえる ／　melewati, melampaui",
+     "q": "＿隆起＿ の読み方は？",
      "choices": [
-      "起える",
-      "越える",
-      "暮らす",
-      "丘陵"
+      "りゅうき",
+      "りゅうぎ",
+      "りゆうき",
+      "りゅうっき"
      ],
-     "answer": 1,
-     "explain": "越える（こえる）",
-     "explain_id": "melewati, melampaui"
+     "answer": 0,
+     "explain": "隆起（りゅうき）",
+     "explain_id": "tonjolan"
     }
    ]
   },
@@ -95,16 +95,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「partai oposisi」の意味の言葉は、どれですか。",
+     "q": "「marga, sebutan hormat (Tuan)」の意味の言葉は、どれですか。",
      "choices": [
-      "爪",
-      "奥",
-      "野党",
-      "鬼"
+      "香り",
+      "誇り",
+      "氏",
+      "刺激"
      ],
      "answer": 2,
-     "explain": "野党（やとう）",
-     "explain_id": "partai oposisi"
+     "explain": "氏（し）",
+     "explain_id": "marga, sebutan hormat (Tuan)"
     }
    ]
   },
@@ -115,196 +115,196 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿探＿す",
+     "q": "太＿陽＿",
      "choices": [
-      "ゆう",
-      "さが",
-      "さか",
-      "ざが"
+      "よう",
+      "ようう",
+      "ぼう",
+      "ゆき"
      ],
-     "answer": 1,
-     "explain": "探す（さがす）",
-     "explain_id": "mencari　／　探：menyelidiki, mencari, meraba-raba"
+     "answer": 0,
+     "explain": "太陽（たいよう）",
+     "explain_id": "matahari　／　陽：matahari, positif, sinar matahari"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "＿偶＿ の読み方は？",
+     "q": "すがた ／　sosok, wujud, penampilan",
      "choices": [
-      "だま",
-      "かくす",
-      "うわさ",
-      "たま"
+      "碁",
+      "黒板",
+      "姿",
+      "攻撃"
      ],
-     "answer": 3,
-     "explain": "偶（たま）",
-     "explain_id": "genap, pasangan"
+     "answer": 2,
+     "explain": "姿（すがた）",
+     "explain_id": "sosok, wujud, penampilan"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "く ／　frasa, ungkapan",
+     "q": "「tidak dapat menerima; tidak puas」の意味の言葉は、どれですか。",
      "choices": [
-      "対策",
-      "句",
-      "蕎麦",
-      "殴る"
+      "納得がいかない",
+      "リハビリパンツ",
+      "フットレスト",
+      "ギャザーパンツ"
      ],
-     "answer": 1,
-     "explain": "句（く）",
-     "explain_id": "frasa, ungkapan"
+     "answer": 0,
+     "explain": "納得がいかない（なっとくがいかない）",
+     "explain_id": "tidak dapat menerima; tidak puas"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "「rencana」の意味の言葉は、どれですか。",
+     "q": "雪",
      "choices": [
-      "暮らし",
-      "プラン",
-      "堅い",
-      "ベルト"
+      "ゆぎ",
+      "ゆき",
+      "そう",
+      "ゆっき"
      ],
      "answer": 1,
-     "explain": "プラン（プラン）",
-     "explain_id": "rencana"
+     "explain": "雪（ゆき）",
+     "explain_id": "salju"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿迷＿信",
-     "choices": [
-      "つか",
-      "めい",
-      "がん",
-      "たば"
-     ],
-     "answer": 1,
-     "explain": "迷信（めいしん）",
-     "explain_id": "takhayul　／　迷：bingung, tersesat, ragu-ragu"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿核＿ の読み方は？",
-     "choices": [
-      "かく",
-      "かっく",
-      "かぐ",
-      "がく"
-     ],
-     "answer": 0,
-     "explain": "核（かく）",
-     "explain_id": "inti, nuklir"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「respons lemah」の意味の言葉は、どれですか。",
-     "choices": [
-      "腎盂腎炎",
-      "会話が弾む",
-      "CT撮影",
-      "反応が薄い"
-     ],
-     "answer": 3,
-     "explain": "反応が薄い（はんのうがうすい）",
-     "explain_id": "respons lemah"
-    }
-   ]
-  },
-  "問題10": {
-   "label": "問題10",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿堅い＿ の読み方は？",
-     "choices": [
-      "かたい",
-      "かだい",
-      "がたい",
-      "かったい"
-     ],
-     "answer": 0,
-     "explain": "堅い（かたい）",
-     "explain_id": "keras, kokoh"
-    }
-   ]
-  },
-  "問題11": {
-   "label": "問題11",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "じんうじんえん ／　pielonefritis",
+     "q": "つなげる ／　menghubungkan",
      "choices": [
-      "腎盂腰炎",
-      "腎盂腎嚥",
-      "肩盂腎炎",
-      "腎盂腎炎"
+      "校舎",
+      "蒔く",
+      "祝う",
+      "繋げる"
      ],
      "answer": 3,
-     "explain": "腎盂腎炎（じんうじんえん）",
-     "explain_id": "pielonefritis"
+     "explain": "繋げる（つなげる）",
+     "explain_id": "menghubungkan"
     }
    ]
   },
-  "問題12": {
-   "label": "問題12",
+  "問題8": {
+   "label": "問題8",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「memukul」の意味の言葉は、どれですか。",
+     "q": "「menyerang」の意味の言葉は、どれですか。",
      "choices": [
-      "殴る",
-      "軍隊",
-      "臥床",
-      "ボート"
+      "剥がす",
+      "祝う",
+      "至る",
+      "攻める"
+     ],
+     "answer": 3,
+     "explain": "攻める（せめる）",
+     "explain_id": "menyerang"
+    }
+   ]
+  },
+  "問題9": {
+   "label": "問題9",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿掻痒＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "湿疹",
+      "衆",
+      "祝う",
+      "かゆい"
+     ],
+     "answer": 3,
+     "explain": "掻痒",
+     "explain_id": "かゆい（gatal）"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
+   "items": [
+    {
+     "q": "草",
+     "choices": [
+      "くさ",
+      "くざ",
+      "くっさ",
+      "ぐさ"
      ],
      "answer": 0,
-     "explain": "殴る（なぐる）",
-     "explain_id": "memukul"
+     "explain": "草（くさ）",
+     "explain_id": "rumput, gulma, tumbuhan herbal"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿CT撮影＿ の読み方は？",
+     "choices": [
+      "シーティーさつえい",
+      "シティーさつえい",
+      "シーティーっさつえい",
+      "シーティーざつえい"
+     ],
+     "answer": 0,
+     "explain": "CT撮影（シーティーさつえい）",
+     "explain_id": "pemeriksaan CT"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "さら ／　piring",
+     "choices": [
+      "盗",
+      "狩り",
+      "皿",
+      "嘔吐"
+     ],
+     "answer": 2,
+     "explain": "皿（さら）",
+     "explain_id": "piring"
     }
    ]
   },

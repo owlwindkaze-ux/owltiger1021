@@ -7,10 +7,10 @@
   "聴解": 6
  },
  "counts": {
-  "言語知識": 12,
+  "言語知識": 14,
   "読解": 4,
   "聴解": 4,
-  "合計": 20
+  "合計": 22
  },
  "parts": [
   {
@@ -32,7 +32,9 @@
     "問題13",
     "問題14",
     "問題15",
-    "問題16"
+    "問題16",
+    "問題17",
+    "問題18"
    ],
    "next": "聴解へ進む（約6分）",
    "lead": "<b>その週に習った分だけ</b>から出ています。23分の目安です。"
@@ -66,6 +68,8 @@
   "問題14",
   "問題15",
   "問題16",
+  "問題17",
+  "問題18",
   "聴解1",
   "聴解2",
   "聴解3",
@@ -79,16 +83,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿火曜日＿ の読み方は？",
+     "q": "＿出す＿ の読み方は？",
      "choices": [
-      "かようひ",
-      "がようび",
-      "かようび",
-      "かよび"
+      "だず",
+      "たす",
+      "だっす",
+      "だす"
      ],
-     "answer": 2,
-     "explain": "火曜日（かようび）",
-     "explain_id": "hari Selasa"
+     "answer": 3,
+     "explain": "出す（だす）",
+     "explain_id": "mengeluarkan, menyerahkan"
     }
    ]
   },
@@ -99,16 +103,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "たちあがり ／　berdiri dari posisi duduk",
+     "q": "ここのか ／　sembilan hari, tanggal sembilan",
      "choices": [
-      "立ち万がり",
-      "立ち下がり",
-      "童ち上がり",
-      "立ち上がり"
+      "究日",
+      "九昇",
+      "臼日",
+      "九日"
      ],
      "answer": 3,
-     "explain": "立ち上がり（たちあがり）",
-     "explain_id": "berdiri dari posisi duduk"
+     "explain": "九日（ここのか）",
+     "explain_id": "sembilan hari, tanggal sembilan"
     }
    ]
   },
@@ -119,201 +123,239 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「orang (kebangsaan)」の意味の言葉は、どれですか。",
+     "q": "「kemarin lusa」の意味の言葉は、どれですか。",
      "choices": [
-      "外国",
-      "大きな",
-      "出血痕",
-      "～人"
+      "二十日",
+      "一昨日",
+      "会話",
+      "意見"
      ],
-     "answer": 3,
-     "explain": "～人（～じん）",
-     "explain_id": "orang (kebangsaan)"
+     "answer": 1,
+     "explain": "一昨日（おととい）",
+     "explain_id": "kemarin lusa"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
-   "items": [
-    {
-     "q": "二",
-     "choices": [
-      "ひ",
-      "び",
-      "に",
-      "ご"
-     ],
-     "answer": 2,
-     "explain": "二（に）",
-     "explain_id": "dua, radikal dua (no. 7)"
-    }
-   ]
-  },
-  "問題5": {
-   "label": "問題5",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿大使館＿ の読み方は？",
-     "choices": [
-      "たいっしかん",
-      "だいしかん",
-      "たいしかん",
-      "たいしがん"
-     ],
-     "answer": 2,
-     "explain": "大使館（たいしかん）",
-     "explain_id": "kedutaan besar"
-    }
-   ]
-  },
-  "問題6": {
-   "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "うえ ／　atas",
-     "choices": [
-      "両",
-      "常",
-      "上",
-      "錠"
-     ],
-     "answer": 2,
-     "explain": "上（うえ）",
-     "explain_id": "atas"
-    }
-   ]
-  },
-  "問題7": {
-   "label": "問題7",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「tanggal ~, selama ~ hari」の意味の言葉は、どれですか。",
-     "choices": [
-      "二",
-      "上げる",
-      "～日",
-      "八日"
-     ],
-     "answer": 2,
-     "explain": "～日（～にち）",
-     "explain_id": "tanggal ~, selama ~ hari"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "夜《や》＿行＿",
+     "q": "身《しん》＿長＿",
      "choices": [
-      "こうう",
-      "ごう",
-      "おお",
-      "こう"
+      "ぢょう",
+      "ちう",
+      "ちょう",
+      "ちょうう"
      ],
-     "answer": 3,
-     "explain": "夜行（やこう）",
-     "explain_id": "perjalanan malam; kereta malam　／　行：pergi, bertindak, baris"
+     "answer": 2,
+     "explain": "身長（しんちょう）",
+     "explain_id": "tinggi badan　／　長：panjang, kepala, pemimpin"
+    }
+   ]
+  },
+  "問題5": {
+   "label": "問題5",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "「飲みます」の普通形はどれですか。",
+     "choices": [
+      "飲みる",
+      "飲む",
+      "飲んで",
+      "飲まる"
+     ],
+     "answer": 1,
+     "explain": "【普通形（ふつうの形）】",
+     "explain_id": "「飲みます」→「飲む」（bentuk kamus）."
+    }
+   ]
+  },
+  "問題6": {
+   "label": "問題6",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "痛＿＿＿、すぐに言ってくださいね。",
+     "choices": [
+      "かったら",
+      "いたら",
+      "くたら",
+      "かったなら ば"
+     ],
+     "answer": 0,
+     "explain": "【〜たら】",
+     "explain_id": "Kata sifat い: 痛い → 痛かった → 痛かったら。"
+    }
+   ]
+  },
+  "問題7": {
+   "label": "問題7",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "急に＿＿＿と、めまいがします。",
+     "choices": [
+      "立って",
+      "立ち",
+      "立つ",
+      "立った"
+     ],
+     "answer": 2,
+     "explain": "【〜と（条件）】",
+     "explain_id": "Sebelum 「と」 pakai bentuk kamus: 立つ。"
+    }
+   ]
+  },
+  "問題8": {
+   "label": "問題8",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "手すりを＿＿＿ば、安全に歩けます。",
+     "choices": [
+      "使え",
+      "使い",
+      "使う",
+      "使って"
+     ],
+     "answer": 0,
+     "explain": "【〜ば】",
+     "explain_id": "使う → 使え + ば。Vokal akhir menjadi え。"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿生徒＿ の読み方は？",
+     "q": "水分をもっと＿＿＿ほうがいいですよ。",
      "choices": [
-      "せいど",
-      "せいとう",
-      "ぜいと",
-      "せいと"
+      "取って",
+      "取る",
+      "取った",
+      "取り"
      ],
-     "answer": 3,
-     "explain": "生徒（せいと）",
-     "explain_id": "murid, siswa"
+     "answer": 2,
+     "explain": "【〜たほうがいいです】",
+     "explain_id": "Pakai bentuk た: 取った + ほうがいい。"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "「dua orang」の意味の言葉は、どれですか。",
+     "q": "風邪を＿＿＿かもしれません。",
      "choices": [
-      "二人",
-      "二日",
-      "いい",
-      "中"
+      "ひいた",
+      "ひきます",
+      "ひいて",
+      "ひきました"
      ],
      "answer": 0,
-     "explain": "二人（ふたり）",
-     "explain_id": "dua orang"
+     "explain": "【〜かもしれません】",
+     "explain_id": "Sebelum かもしれません pakai bentuk biasa (futsuu-kei): ひいた。"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "＿大きい＿ とだいたい同じ意味の言葉は？",
+     "q": "少し疲れて＿＿＿と思います。",
      "choices": [
-      "上着",
-      "食後",
-      "さ来年",
-      "大きな"
+      "いて",
+      "います",
+      "いる",
+      "いた です"
      ],
-     "answer": 3,
-     "explain": "大きい",
-     "explain_id": "大きな（besar）"
+     "answer": 2,
+     "explain": "【〜と思います】",
+     "explain_id": "Sebelum と思います pakai bentuk biasa: いる。"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "文法形式の判断",
+   "inst": "つぎの文の（　）に入れるのに最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
    "items": [
     {
-     "q": "本",
+     "q": "田中さんが、頭が＿＿＿と言っていました。",
      "choices": [
-      "ほん",
-      "ぽん",
-      "ほうん",
-      "ぼん"
+      "痛い",
+      "痛いです",
+      "痛くて",
+      "痛み"
      ],
      "answer": 0,
-     "explain": "本（ほん）",
-     "explain_id": "dasar, buku, ini"
+     "explain": "【〜と言っていました】",
+     "explain_id": "Sebelum と言っていました pakai bentuk biasa: 痛い。"
     }
    ]
   },
   "問題13": {
    "label": "問題13",
+   "name": "文の組み立て",
+   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "熱が　＿＿　＿＿　＿＿　★　知らせてください。",
+     "choices": [
+      "三十八度を",
+      "すぐに",
+      "たら",
+      "超え"
+     ],
+     "answer": 1,
+     "explain": "正しい順は「熱が三十八度を超えたらすぐに知らせてください。」。【〜たら】　条件は「〜たら」。"
+    }
+   ]
+  },
+  "問題14": {
+   "label": "問題14",
+   "name": "文の組み立て",
+   "inst": "つぎの文の　★　に入る最もよいものを、一つえらびなさい。",
+   "group": "言語知識",
+   "items": [
+    {
+     "q": "空を見ると、　★　＿＿　＿＿　＿＿　しれません。",
+     "choices": [
+      "かも",
+      "降る",
+      "午後から",
+      "雨が"
+     ],
+     "answer": 2,
+     "explain": "正しい順は「空を見ると、午後から雨が降るかもしれません。」。【〜かもしれません】　はっきりしない予想。"
+    }
+   ]
+  },
+  "問題15": {
+   "label": "問題15",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -360,8 +402,8 @@
     }
    ]
   },
-  "問題14": {
-   "label": "問題14",
+  "問題16": {
+   "label": "問題16",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -408,8 +450,8 @@
     }
    ]
   },
-  "問題15": {
-   "label": "問題15",
+  "問題17": {
+   "label": "問題17",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",
@@ -451,8 +493,8 @@
     }
    ]
   },
-  "問題16": {
-   "label": "問題16",
+  "問題18": {
+   "label": "問題18",
    "name": "内容理解",
    "inst": "つぎの文章を読んで、質問に答えなさい。",
    "group": "読解",

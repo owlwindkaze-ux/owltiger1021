@@ -81,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿行為＿ の読み方は？",
+     "q": "＿四季＿ の読み方は？",
      "choices": [
-      "こううい",
-      "ごうい",
-      "こい",
-      "こうい"
+      "しぎ",
+      "しき",
+      "しっき",
+      "じき"
      ],
-     "answer": 3,
-     "explain": "行為（こうい）",
-     "explain_id": "tindakan; perbuatan"
+     "answer": 1,
+     "explain": "四季（しき）",
+     "explain_id": "empat musim"
     }
    ]
   },
@@ -101,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "しり ／　pantat",
+     "q": "そで ／　lengan baju",
      "choices": [
-      "肛",
-      "荒",
-      "尻",
-      "講"
+      "袖",
+      "複",
+      "周",
+      "補"
      ],
-     "answer": 2,
-     "explain": "尻（しり）",
-     "explain_id": "pantat"
+     "answer": 0,
+     "explain": "袖（そで）",
+     "explain_id": "lengan baju"
     }
    ]
   },
@@ -121,16 +121,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「pendapat, klaim, tuntutan」の意味の言葉は、どれですか。",
+     "q": "「bola, bulatan, koin」の意味の言葉は、どれですか。",
      "choices": [
-      "主張",
-      "雑用",
-      "顔つき",
-      "起源"
+      "日勤",
+      "効く",
+      "玉",
+      "絶滅"
      ],
-     "answer": 0,
-     "explain": "主張（しゅちょう）",
-     "explain_id": "pendapat, klaim, tuntutan"
+     "answer": 2,
+     "explain": "玉（たま）",
+     "explain_id": "bola, bulatan, koin"
     }
    ]
   },
@@ -141,16 +141,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿適＿宜《ぎ》",
+     "q": "＿老＿人",
      "choices": [
-      "てっき",
-      "てき",
-      "てぎ",
-      "でき"
+      "ろう",
+      "だお",
+      "はら",
+      "ろうう"
      ],
-     "answer": 1,
-     "explain": "適宜（てきぎ）",
-     "explain_id": "sesuai kebutuhan　／　適：cocok, sesuai, tepat"
+     "answer": 0,
+     "explain": "老人（ろうじん）",
+     "explain_id": "orang tua, lansia　／　老：tua, menjadi tua, orang tua (lanjut usia)"
     }
    ]
   },
@@ -161,16 +161,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿休暇＿ の読み方は？",
+     "q": "＿補償＿ の読み方は？",
      "choices": [
-      "きうか",
-      "きゆうか",
-      "きゅうっか",
-      "きゅうか"
+      "ほしう",
+      "ぽしょう",
+      "ほしょう",
+      "ほしよう"
      ],
-     "answer": 3,
-     "explain": "休暇（きゅうか）",
-     "explain_id": "cuti, liburan"
+     "answer": 2,
+     "explain": "補償（ほしょう）",
+     "explain_id": "kompensasi, ganti rugi"
     }
    ]
   },
@@ -181,16 +181,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "かげ ／　bayangan",
+     "q": "きゃたつ ／　tangga lipat",
      "choices": [
-      "影",
-      "栄",
-      "泳",
-      "永"
+      "脚章",
+      "脚立",
+      "脚童",
+      "脚律"
      ],
-     "answer": 0,
-     "explain": "影（かげ）",
-     "explain_id": "bayangan"
+     "answer": 1,
+     "explain": "脚立（きゃたつ）",
+     "explain_id": "tangga lipat"
     }
    ]
   },
@@ -201,36 +201,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「kehilangan (orang yang meninggal)」の意味の言葉は、どれですか。",
+     "q": "「keterlambatan」の意味の言葉は、どれですか。",
      "choices": [
-      "亡くす",
-      "生涯",
-      "起源",
-      "栄養"
+      "遅れ",
+      "像",
+      "転倒",
+      "日勤"
      ],
      "answer": 0,
-     "explain": "亡くす（なくす）",
-     "explain_id": "kehilangan (orang yang meninggal)"
+     "explain": "遅れ（おくれ）",
+     "explain_id": "keterlambatan"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "漢字の読み",
+   "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "愛",
+     "q": "＿散＿歩",
      "choices": [
-      "たぐ",
-      "おう",
-      "はい",
-      "あい"
+      "せい",
+      "ざん",
+      "くわ",
+      "さん"
      ],
      "answer": 3,
-     "explain": "愛（あい）",
-     "explain_id": "cinta, kasih sayang, favorit"
+     "explain": "散歩（さんぽ）",
+     "explain_id": "jalan-jalan　／　散：berserakan, tersebar, membubarkan"
     }
    ]
   },
@@ -241,16 +241,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿設計＿ の読み方は？",
+     "q": "＿詳しい＿ の読み方は？",
      "choices": [
-      "せっけい",
-      "せけい",
-      "ぜっけい",
-      "せっげい"
+      "くわしい",
+      "くわじい",
+      "くわっしい",
+      "ぐわしい"
      ],
      "answer": 0,
-     "explain": "設計（せっけい）",
-     "explain_id": "rancangan, desain"
+     "explain": "詳しい（くわしい）",
+     "explain_id": "rinci, mendalam, lengkap"
     }
    ]
   },
@@ -261,16 +261,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "まきこまれ ／　terjerat/tergulung mesin",
+     "q": "はり ／　jarum",
      "choices": [
-      "感き込まれ",
-      "漢き込まれ",
-      "館き込まれ",
-      "巻き込まれ"
+      "鉱",
+      "針",
+      "寝",
+      "振"
      ],
-     "answer": 3,
-     "explain": "巻き込まれ（まきこまれ）",
-     "explain_id": "terjerat/tergulung mesin"
+     "answer": 1,
+     "explain": "針（はり）",
+     "explain_id": "jarum"
     }
    ]
   },
@@ -281,36 +281,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「ratu」の意味の言葉は、どれですか。",
+     "q": "「shift siang」の意味の言葉は、どれですか。",
      "choices": [
-      "女王",
-      "粘稠痰",
-      "適する",
-      "寝返り"
+      "大腿",
+      "日勤",
+      "疼痛",
+      "汁物"
      ],
-     "answer": 0,
-     "explain": "女王（じょおう）",
-     "explain_id": "ratu"
+     "answer": 1,
+     "explain": "日勤（にっきん）",
+     "explain_id": "shift siang"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "漢字の読み",
+   "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "背",
+     "q": "＿婚＿約",
      "choices": [
       "せい",
-      "あい",
-      "あま",
-      "ぜい"
+      "こうん",
+      "こん",
+      "ごん"
      ],
-     "answer": 0,
-     "explain": "背（せい）",
-     "explain_id": "tinggi badan, tinggi, punggung"
+     "answer": 2,
+     "explain": "婚約（こんやく）",
+     "explain_id": "pertunangan　／　婚：menikah, pernikahan"
     }
    ]
   },
@@ -321,15 +321,15 @@
    "group": "言語知識",
    "items": [
     {
-     "q": "この一年　＿＿　＿＿　★　＿＿　聞く力です。",
+     "q": "食事の前は　＿＿　＿＿　＿＿　★　います。",
      "choices": [
-      "通じて",
-      "を",
-      "伸びたのは",
-      "いちばん"
+      "洗うことに",
+      "手を",
+      "必ず",
+      "なって"
      ],
      "answer": 3,
-     "explain": "正しい順は「この一年を通じていちばん伸びたのは聞く力です。」。【〜を通じて】　期間全体を通して。"
+     "explain": "正しい順は「食事の前は必ず手を洗うことになっています。」。【〜ことになっている】　決まりは「〜ことになっている」。"
     }
    ]
   },
