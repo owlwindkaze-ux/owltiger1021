@@ -75,96 +75,96 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿隆起＿ の読み方は？",
+     "q": "＿裁く＿ の読み方は？",
      "choices": [
-      "りゅうき",
-      "りゅうぎ",
-      "りゆうき",
-      "りゅうっき"
+      "さばく",
+      "さはく",
+      "さばっく",
+      "ざばく"
      ],
      "answer": 0,
-     "explain": "隆起（りゅうき）",
-     "explain_id": "tonjolan"
+     "explain": "裁く（さばく）",
+     "explain_id": "mengadili"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「marga, sebutan hormat (Tuan)」の意味の言葉は、どれですか。",
-     "choices": [
-      "香り",
-      "誇り",
-      "氏",
-      "刺激"
-     ],
-     "answer": 2,
-     "explain": "氏（し）",
-     "explain_id": "marga, sebutan hormat (Tuan)"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿陽＿射《ざし》",
-     "choices": [
-      "ぼ",
-      "す",
-      "ね",
-      "ひ"
-     ],
-     "answer": 3,
-     "explain": "陽射（ひざし）",
-     "explain_id": "pancaran sinar matahari　／　陽：matahari, positif, sinar matahari"
-    }
-   ]
-  },
-  "問題4": {
-   "label": "問題4",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿玉掛け＿ の読み方は？",
-     "choices": [
-      "たまかげ",
-      "たまかっけ",
-      "だまかけ",
-      "たまかけ"
-     ],
-     "answer": 3,
-     "explain": "玉掛け（たまかけ）",
-     "explain_id": "pemasangan tali/sling pada crane"
-    }
-   ]
-  },
-  "問題5": {
-   "label": "問題5",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "せめる ／　menyerang",
+     "q": "さら ／　piring",
      "choices": [
-      "湿布",
-      "攻める",
-      "貢献",
-      "膝折れ"
+      "皿",
+      "盗",
+      "寝言",
+      "祭"
+     ],
+     "answer": 0,
+     "explain": "皿（さら）",
+     "explain_id": "piring"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「harimau」の意味の言葉は、どれですか。",
+     "choices": [
+      "肩",
+      "虎",
+      "堅い",
+      "離床"
      ],
      "answer": 1,
-     "explain": "攻める（せめる）",
-     "explain_id": "menyerang"
+     "explain": "虎（とら）",
+     "explain_id": "harimau"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
+   "items": [
+    {
+     "q": "雪",
+     "choices": [
+      "ゆき",
+      "ゆぎ",
+      "しゅ",
+      "ゆっき"
+     ],
+     "answer": 0,
+     "explain": "雪（ゆき）",
+     "explain_id": "salju"
+    }
+   ]
+  },
+  "問題5": {
+   "label": "問題5",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿貢献＿ の読み方は？",
+     "choices": [
+      "こけん",
+      "こううけん",
+      "こうげん",
+      "こうけん"
+     ],
+     "answer": 3,
+     "explain": "貢献（こうけん）",
+     "explain_id": "kontribusi, sumbangsih"
     }
    ]
   },
@@ -175,16 +175,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「terbit, naik」の意味の言葉は、どれですか。",
+     "q": "「suara usus」の意味の言葉は、どれですか。",
      "choices": [
-      "濠",
-      "昇る",
-      "胡椒",
-      "徐々に"
+      "香り",
+      "肩",
+      "腸音",
+      "まあ"
      ],
-     "answer": 1,
-     "explain": "昇る（のぼる）",
-     "explain_id": "terbit, naik"
+     "answer": 2,
+     "explain": "腸音（ちょうおん）",
+     "explain_id": "suara usus"
     }
    ]
   },
@@ -195,116 +195,116 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿晴＿れ",
+     "q": "骨《こっ》＿折＿",
      "choices": [
-      "が",
-      "ひ",
-      "す",
-      "は"
+      "ぜつ",
+      "せづ",
+      "せっつ",
+      "せつ"
      ],
      "answer": 3,
-     "explain": "晴れ（はれ）",
-     "explain_id": "cerah　／　晴：cuaca cerah, menjadi cerah"
+     "explain": "骨折（こっせつ）",
+     "explain_id": "patah tulang　／　折：mematahkan, melipat, membengkokkan"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿爪甲＿ の読み方は？",
-     "choices": [
-      "そうっこう",
-      "そうこう",
-      "そこう",
-      "そううこう"
-     ],
-     "answer": 1,
-     "explain": "爪甲（そうこう）",
-     "explain_id": "lempeng kuku"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "げき ／　drama, sandiwara",
+     "q": "しゅうきょう ／　agama",
      "choices": [
-      "利",
-      "制",
-      "到",
-      "劇"
+      "宗政",
+      "宗強",
+      "宗橋",
+      "宗教"
      ],
      "answer": 3,
-     "explain": "劇（げき）",
-     "explain_id": "drama, sandiwara"
+     "explain": "宗教（しゅうきょう）",
+     "explain_id": "agama"
     }
    ]
   },
-  "問題10": {
-   "label": "問題10",
+  "問題9": {
+   "label": "問題9",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「memelihara」の意味の言葉は、どれですか。",
+     "q": "「hukuman」の意味の言葉は、どれですか。",
      "choices": [
-      "飼う",
-      "誇り",
-      "蹴る",
-      "ホーム"
+      "詩",
+      "刑",
+      "刷る",
+      "臥床"
      ],
-     "answer": 0,
-     "explain": "飼う（かう）",
-     "explain_id": "memelihara"
+     "answer": 1,
+     "explain": "刑（けい）",
+     "explain_id": "hukuman"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿煮る＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "支援",
+      "マイク",
+      "炊く",
+      "寝言"
+     ],
+     "answer": 2,
+     "explain": "煮る",
+     "explain_id": "炊く（merebus, memasak）"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿到＿着",
+     "q": "掛",
      "choices": [
-      "とう",
-      "どう",
-      "そう",
-      "とうう"
+      "かい",
+      "がい",
+      "いた",
+      "とう"
      ],
      "answer": 0,
-     "explain": "到着（とうちゃく）",
-     "explain_id": "kedatangan　／　到：tiba, mencapai, kedatangan"
+     "explain": "掛",
+     "explain_id": "menggantungkan, memasang, menggantung"
     }
    ]
   },
   "問題12": {
    "label": "問題12",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "＿裁く＿ の読み方は？",
+     "q": "「hiasan, modifikasi (tata bahasa)」の意味の言葉は、どれですか。",
      "choices": [
-      "さはく",
-      "さばぐ",
-      "ざばく",
-      "さばく"
+      "劇",
+      "支援",
+      "修飾",
+      "離床"
      ],
-     "answer": 3,
-     "explain": "裁く（さばく）",
-     "explain_id": "mengadili"
+     "answer": 2,
+     "explain": "修飾（しゅうしょく）",
+     "explain_id": "hiasan, modifikasi (tata bahasa)"
     }
    ]
   },

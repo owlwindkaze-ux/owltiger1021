@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿ボタンを外しますね＿ の読み方は？",
+     "q": "＿組む＿ の読み方は？",
      "choices": [
-      "ボタンをはずしまずね",
-      "ボタンをはすしますね",
-      "ボタンをはずしますね",
-      "ボタンをはずしまっすね"
+      "せきにん",
+      "くむ",
+      "ぐむ",
+      "はん"
      ],
-     "answer": 2,
-     "explain": "ボタンを外しますね（ボタンをはずしますね）",
-     "explain_id": "Saya buka kancingnya, ya."
+     "answer": 1,
+     "explain": "組む（くむ）",
+     "explain_id": "menyusun, bekerja sama"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "にんちしょう ／　demensia (pikun)",
+     "q": "しんぱん ／　wasit, hakim, keputusan",
      "choices": [
-      "認知紹",
-      "認知症",
-      "認知承",
-      "試知症"
+      "審判",
+      "審搬",
+      "審創",
+      "審刺"
      ],
-     "answer": 1,
-     "explain": "認知症（にんちしょう）",
-     "explain_id": "demensia (pikun)"
+     "answer": 0,
+     "explain": "審判（しんぱん）",
+     "explain_id": "wasit, hakim, keputusan"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「selamat!」の意味の言葉は、どれですか。",
+     "q": "「halte」の意味の言葉は、どれですか。",
      "choices": [
-      "在留カード",
-      "聞き入れる",
-      "エンジン",
-      "おめでとう"
+      "反省",
+      "うがい",
+      "停留所",
+      "右側"
      ],
-     "answer": 3,
-     "explain": "おめでとう（おめでとう）",
-     "explain_id": "selamat!"
+     "answer": 2,
+     "explain": "停留所（ていりゅうじょ）",
+     "explain_id": "halte"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "組",
+     "q": "判",
      "choices": [
-      "とこ",
-      "はん",
-      "くみ",
-      "ぐみ"
+      "ばん",
+      "しょ",
+      "ぱん",
+      "はん"
      ],
-     "answer": 2,
-     "explain": "組（くみ）",
-     "explain_id": "mengorganisasi, merakit, kelompok"
+     "answer": 3,
+     "explain": "判（はん）",
+     "explain_id": "cap, stempel, menilai"
     }
    ]
   },

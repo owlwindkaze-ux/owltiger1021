@@ -81,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿勤める＿ の読み方は？",
+     "q": "＿交通＿ の読み方は？",
      "choices": [
-      "つとめる",
-      "つっとめる",
-      "づとめる",
-      "つとうめる"
+      "こうつ",
+      "こうつう",
+      "こうっつう",
+      "こつう"
      ],
-     "answer": 0,
-     "explain": "勤める（つとめる）",
-     "explain_id": "bekerja di (perusahaan)"
+     "answer": 1,
+     "explain": "交通（こうつう）",
+     "explain_id": "lalu lintas, transportasi"
     }
    ]
   },
@@ -101,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "けしゴム ／　penghapus",
+     "q": "こえ ／　suara",
      "choices": [
-      "消しゴム",
-      "深しゴム",
-      "流しゴム",
-      "象しゴム"
+      "整",
+      "晴",
+      "清",
+      "声"
      ],
-     "answer": 0,
-     "explain": "消しゴム（けしゴム）",
-     "explain_id": "penghapus"
+     "answer": 3,
+     "explain": "声（こえ）",
+     "explain_id": "suara"
     }
    ]
   },
@@ -121,16 +121,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「hadiah, kado」の意味の言葉は、どれですか。",
+     "q": "「menarik, lucu」の意味の言葉は、どれですか。",
      "choices": [
-      "贈り物",
+      "面白い",
+      "無理",
       "火事",
-      "覚える",
-      "休み"
+      "起きる"
      ],
      "answer": 0,
-     "explain": "贈り物（おくりもの）",
-     "explain_id": "hadiah, kado"
+     "explain": "面白い（おもしろい）",
+     "explain_id": "menarik, lucu"
     }
    ]
   },
@@ -141,16 +141,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿自＿衛《えい》",
+     "q": "助《じょ》＿言＿",
      "choices": [
-      "あ",
-      "も",
-      "じ",
-      "び"
+      "あき",
+      "かわ",
+      "げん",
+      "けん"
      ],
      "answer": 2,
-     "explain": "自衛（じえい）",
-     "explain_id": "bela diri; membela diri sendiri　／　自：diri sendiri"
+     "explain": "助言（じょげん）",
+     "explain_id": "nasihat, saran　／　言：berkata, ucapan, kata"
     }
    ]
   },

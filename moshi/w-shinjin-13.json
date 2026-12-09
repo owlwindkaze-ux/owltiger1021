@@ -72,81 +72,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿流出＿ の読み方は？",
-     "choices": [
-      "りゅうしゅっつ",
-      "りゅうじゅつ",
-      "りゆうしゅつ",
-      "りゅうしゅつ"
-     ],
-     "answer": 3,
-     "explain": "流出（りゅうしゅつ）",
-     "explain_id": "aliran keluar"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ちいさくきりますね ／　Saya potong kecil-kecil, ya.",
+     "q": "りゅうどうしょく ／　makanan cair",
      "choices": [
-      "小さく切りますね",
-      "消さく切りますね",
-      "小さく雪りますね",
-      "照さく切りますね"
+      "流働食",
+      "流動食",
+      "済動食",
+      "港動食"
      ],
-     "answer": 0,
-     "explain": "小さく切りますね（ちいさくきりますね）",
-     "explain_id": "Saya potong kecil-kecil, ya."
+     "answer": 1,
+     "explain": "流動食（りゅうどうしょく）",
+     "explain_id": "makanan cair"
     }
    ]
   },
-  "問題3": {
-   "label": "問題3",
+  "問題2": {
+   "label": "問題2",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「tumbuh (rambut, tanaman, gigi)」の意味の言葉は、どれですか。",
+     "q": "「jeli (makanan lunak)」の意味の言葉は、どれですか。",
      "choices": [
-      "演奏",
-      "流行",
-      "装置",
-      "生える"
+      "切れる",
+      "流動食",
+      "ゼリー",
+      "世間"
      ],
-     "answer": 3,
-     "explain": "生える（はえる）",
-     "explain_id": "tumbuh (rambut, tanaman, gigi)"
+     "answer": 2,
+     "explain": "ゼリー（ぜりー）",
+     "explain_id": "jeli (makanan lunak)"
     }
    ]
   },
-  "問題4": {
-   "label": "問題4",
+  "問題3": {
+   "label": "問題3",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿過＿程",
+     "q": "＿無＿駄《だ》",
      "choices": [
-      "か",
-      "よ",
-      "ぶ",
-      "る"
+      "む",
+      "い",
+      "お",
+      "よ"
      ],
      "answer": 0,
-     "explain": "過程（かてい）",
-     "explain_id": "proses　／　過：berlalu, melampaui, menghabiskan (waktu)"
+     "explain": "無駄（むだ）",
+     "explain_id": "sia-sia, percuma　／　無：tidak ada, nihil, tanpa"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿持ち物＿ の読み方は？",
+     "choices": [
+      "もっちもの",
+      "もちもの",
+      "もちもうの",
+      "もうちもの"
+     ],
+     "answer": 1,
+     "explain": "持ち物（もちもの）",
+     "explain_id": "barang bawaan"
     }
    ]
   },

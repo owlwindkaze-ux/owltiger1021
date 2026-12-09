@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿年鑑＿ の読み方は？",
+     "q": "＿腰痛ベルト＿ の読み方は？",
      "choices": [
-      "ねんっかん",
-      "ねんかん",
-      "ねんか",
-      "ねんがん"
+      "よううつうベルト",
+      "ようつうベルト",
+      "ようづうベルト",
+      "ようっつうベルト"
      ],
      "answer": 1,
-     "explain": "年鑑（ねんかん）",
-     "explain_id": "buku tahunan"
+     "explain": "腰痛ベルト（ようつうベルト）",
+     "explain_id": "sabuk penyangga pinggang"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "どわすれ ／　lupa sesaat",
+     "q": "そうぞう ／　penciptaan",
      "choices": [
-      "度恐れ",
-      "度望れ",
-      "度忘れ",
-      "度暴れ"
+      "創造",
+      "想造",
+      "創込",
+      "創送"
      ],
-     "answer": 2,
-     "explain": "度忘れ（どわすれ）",
-     "explain_id": "lupa sesaat"
+     "answer": 0,
+     "explain": "創造（そうぞう）",
+     "explain_id": "penciptaan"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「membunyikan」の意味の言葉は、どれですか。",
+     "q": "「masih, lebih lagi」の意味の言葉は、どれですか。",
      "choices": [
+      "許可",
       "なお",
       "鳴らす",
-      "訓練",
-      "船長"
+      "摘便"
      ],
      "answer": 1,
-     "explain": "鳴らす（ならす）",
-     "explain_id": "membunyikan"
+     "explain": "なお（なお）",
+     "explain_id": "masih, lebih lagi"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿許＿す",
+     "q": "自＿覚＿",
      "choices": [
-      "ゆる",
-      "さと",
-      "たよ",
-      "けわ"
+      "かっく",
+      "がく",
+      "かく",
+      "かぐ"
      ],
-     "answer": 0,
-     "explain": "許す（ゆるす）",
-     "explain_id": "mengizinkan, memaafkan　／　許：mengizinkan, menyetujui"
+     "answer": 2,
+     "explain": "自覚（じかく）",
+     "explain_id": "kesadaran akan kondisi diri　／　覚：menyadari, mengingat, terbangun"
     }
    ]
   },
@@ -159,116 +159,116 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿覚醒＿ の読み方は？",
+     "q": "＿菓子＿ の読み方は？",
      "choices": [
-      "かくぜい",
-      "がくせい",
-      "かくっせい",
-      "かくせい"
+      "かし",
+      "がし",
+      "かっし",
+      "かじ"
      ],
-     "answer": 3,
-     "explain": "覚醒（かくせい）",
-     "explain_id": "terbangun"
+     "answer": 0,
+     "explain": "菓子（かし）",
+     "explain_id": "kue, permen"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "まね ／　tiruan, peniruan",
-     "choices": [
-      "真似",
-      "診似",
-      "真例",
-      "真代"
-     ],
-     "answer": 0,
-     "explain": "真似（まね）",
-     "explain_id": "tiruan, peniruan"
-    }
-   ]
-  },
-  "問題7": {
-   "label": "問題7",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「pembangunan, konstruksi」の意味の言葉は、どれですか。",
+     "q": "「pelatihan, latihan」の意味の言葉は、どれですか。",
      "choices": [
-      "なお",
-      "頼る",
-      "建設",
-      "離婚"
-     ],
-     "answer": 2,
-     "explain": "建設（けんせつ）",
-     "explain_id": "pembangunan, konstruksi"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
-   "items": [
-    {
-     "q": "＿税金＿ とだいたい同じ意味の言葉は？",
-     "choices": [
-      "汚染",
-      "税",
-      "船長",
-      "近頃"
+      "謝罪",
+      "訓練",
+      "新鮮",
+      "異なる"
      ],
      "answer": 1,
-     "explain": "税金",
-     "explain_id": "税（pajak）"
+     "explain": "訓練（くんれん）",
+     "explain_id": "pelatihan, latihan"
     }
    ]
   },
-  "問題9": {
-   "label": "問題9",
+  "問題7": {
+   "label": "問題7",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "味＿覚＿",
+     "q": "＿留＿学",
      "choices": [
-      "がく",
-      "かく",
-      "かぐ",
-      "かっく"
+      "りゅう",
+      "りう",
+      "りゆう",
+      "りゅ"
      ],
-     "answer": 1,
-     "explain": "味覚（みかく）",
-     "explain_id": "indra pengecap　／　覚：menyadari, mengingat, terbangun"
+     "answer": 0,
+     "explain": "留学（りゅうがく）",
+     "explain_id": "belajar di luar negeri　／　留：menahan, tinggal, mengikat"
     }
    ]
   },
-  "問題10": {
-   "label": "問題10",
+  "問題8": {
+   "label": "問題8",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿疲れ＿ の読み方は？",
+     "q": "＿腰痛＿ の読み方は？",
      "choices": [
-      "つがれ",
-      "つかれ",
-      "つっかれ",
-      "づかれ"
+      "よううつう",
+      "よつう",
+      "ようづう",
+      "ようつう"
      ],
-     "answer": 1,
-     "explain": "疲れ（つかれ）",
-     "explain_id": "kelelahan"
+     "answer": 3,
+     "explain": "腰痛（ようつう）",
+     "explain_id": "nyeri pinggang"
+    }
+   ]
+  },
+  "問題9": {
+   "label": "問題9",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「kerja sama」の意味の言葉は、どれですか。",
+     "choices": [
+      "覚醒",
+      "建設",
+      "協力",
+      "滅多に"
+     ],
+     "answer": 2,
+     "explain": "協力（きょうりょく）",
+     "explain_id": "kerja sama"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
+   "items": [
+    {
+     "q": "便",
+     "choices": [
+      "ひん",
+      "けん",
+      "ねつ",
+      "びん"
+     ],
+     "answer": 3,
+     "explain": "便（びん）",
+     "explain_id": "surat, pos, nyaman"
     }
    ]
   },
@@ -279,16 +279,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "おりかえし ／　menghubungi kembali",
+     "q": "けんせつ ／　pembangunan, konstruksi",
      "choices": [
-      "折り迷し",
-      "払り返し",
-      "折り返し",
-      "折り造し"
+      "建証",
+      "見設",
+      "建課",
+      "建設"
      ],
-     "answer": 2,
-     "explain": "折り返し（おりかえし）",
-     "explain_id": "menghubungi kembali"
+     "answer": 3,
+     "explain": "建設（けんせつ）",
+     "explain_id": "pembangunan, konstruksi"
     }
    ]
   },
@@ -299,16 +299,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「asuransi sosial」の意味の言葉は、どれですか。",
+     "q": "「singkatan suhu tubuh」の意味の言葉は、どれですか。",
      "choices": [
-      "振り返る",
-      "社会保険",
-      "折り返し",
-      "言語聴覚士"
+      "KT",
+      "吐物",
+      "抜去",
+      "双子"
      ],
-     "answer": 1,
-     "explain": "社会保険（しゃかいほけん）",
-     "explain_id": "asuransi sosial"
+     "answer": 0,
+     "explain": "KT（ケーティー）",
+     "explain_id": "singkatan suhu tubuh"
     }
    ]
   },

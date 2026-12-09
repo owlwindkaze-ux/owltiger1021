@@ -78,81 +78,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "た ／　sawah",
+     "q": "＿尿失禁＿ の読み方は？",
      "choices": [
-      "電",
-      "由",
-      "田",
-      "甲"
+      "にょしっきん",
+      "にょううしっきん",
+      "にうしっきん",
+      "にょうしっきん"
      ],
-     "answer": 2,
-     "explain": "田（た）",
-     "explain_id": "sawah"
+     "answer": 3,
+     "explain": "尿失禁（にょうしっきん）",
+     "explain_id": "inkontinensia urine"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "「baik」の意味の言葉は、どれですか。",
+     "q": "けっかん ／　pembuluh darah",
      "choices": [
-      "命日",
-      "良好",
-      "差別",
-      "頭皮"
+      "血簡",
+      "血築",
+      "血管",
+      "血干"
      ],
-     "answer": 1,
-     "explain": "良好（りょうこう）",
-     "explain_id": "baik"
+     "answer": 2,
+     "explain": "血管（けっかん）",
+     "explain_id": "pembuluh darah"
     }
    ]
   },
   "問題3": {
    "label": "問題3",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "＿皮＿ とだいたい同じ意味の言葉は？",
+     "q": "「sarana, cara, penerbangan (pesawat)」の意味の言葉は、どれですか。",
      "choices": [
-      "食卓",
-      "肌",
-      "好み",
-      "負け"
+      "尿",
+      "便り",
+      "便",
+      "旅"
      ],
-     "answer": 1,
-     "explain": "皮",
-     "explain_id": "肌（kulit）"
+     "answer": 2,
+     "explain": "便（びん）",
+     "explain_id": "sarana, cara, penerbangan (pesawat)"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "福",
+     "q": "＿生命＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "ぷく",
-      "ぶく",
-      "ふぐ",
-      "ふく"
+      "命",
+      "美人",
+      "父親",
+      "旅"
      ],
-     "answer": 3,
-     "explain": "福（ふく）",
-     "explain_id": "berkah, keberuntungan, kekayaan"
+     "answer": 0,
+     "explain": "生命",
+     "explain_id": "命（nyawa, kehidupan）"
     }
    ]
   },

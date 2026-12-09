@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿空く＿ の読み方は？",
+     "q": "＿九＿ の読み方は？",
      "choices": [
-      "あく",
-      "あぐ",
-      "やすい",
-      "あっく"
+      "きゅう",
+      "きう",
+      "きゆう",
+      "きゅ"
      ],
      "answer": 0,
-     "explain": "空く（あく）",
-     "explain_id": "terbuka, menjadi kosong"
+     "explain": "九（きゅう）",
+     "explain_id": "sembilan"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "こき ／　embusan napas",
+     "q": "じぶん ／　diri sendiri",
      "choices": [
-      "咳気",
-      "呼気",
-      "呼起",
-      "吹気"
+      "持分",
+      "自分",
+      "次分",
+      "示分"
      ],
      "answer": 1,
-     "explain": "呼気（こき）",
-     "explain_id": "embusan napas"
+     "explain": "自分（じぶん）",
+     "explain_id": "diri sendiri"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「katakana」の意味の言葉は、どれですか。",
+     "q": "「telepon」の意味の言葉は、どれですか。",
      "choices": [
-      "それから",
-      "小さな",
-      "けいれん",
-      "片仮名"
+      "山",
+      "電話",
+      "つける",
+      "六"
      ],
-     "answer": 3,
-     "explain": "片仮名（かたかな）",
-     "explain_id": "katakana"
+     "answer": 1,
+     "explain": "電話（でんわ）",
+     "explain_id": "telepon"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "百",
+     "q": "女",
      "choices": [
-      "びゃく",
-      "ひゃく",
-      "ひく",
-      "ひやく"
+      "おうんな",
+      "くるま",
+      "おんな",
+      "おな"
      ],
-     "answer": 1,
-     "explain": "百（ひゃく）",
-     "explain_id": "seratus"
+     "answer": 2,
+     "explain": "女（おんな）",
+     "explain_id": "wanita, perempuan"
     }
    ]
   },
