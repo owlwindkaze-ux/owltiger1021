@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿有機＿ の読み方は？",
+     "q": "＿成績＿ の読み方は？",
      "choices": [
-      "ゆうき",
-      "ゆうぎ",
-      "ゆき",
-      "ゆうっき"
+      "せいせっき",
+      "せいぜき",
+      "せいっせき",
+      "せいせき"
      ],
-     "answer": 0,
-     "explain": "有機（ゆうき）",
-     "explain_id": "organik"
+     "answer": 3,
+     "explain": "成績（せいせき）",
+     "explain_id": "nilai, prestasi akademik"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "しょくりょう ／　bahan makanan",
+     "q": "じんきのう ／　fungsi ginjal",
      "choices": [
-      "植料",
-      "食料",
-      "食良",
-      "拭料"
+      "腎村能",
+      "腎検能",
+      "腎機能",
+      "腎機腕"
      ],
-     "answer": 1,
-     "explain": "食料（しょくりょう）",
-     "explain_id": "bahan makanan"
+     "answer": 2,
+     "explain": "腎機能（じんきのう）",
+     "explain_id": "fungsi ginjal"
     }
    ]
   },
@@ -119,36 +119,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「troli」の意味の言葉は、どれですか。",
+     "q": "「di sana-sini」の意味の言葉は、どれですか。",
      "choices": [
-      "ワゴン",
-      "数字",
-      "加減",
-      "受傷"
+      "取れる",
+      "あちこち",
+      "成人病",
+      "支える"
      ],
-     "answer": 0,
-     "explain": "ワゴン（わごん）",
-     "explain_id": "troli"
+     "answer": 1,
+     "explain": "あちこち（あちこち）",
+     "explain_id": "di sana-sini"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "英＿和＿",
+     "q": "数",
      "choices": [
-      "つ",
-      "わ",
-      "か",
-      "せ"
+      "はた",
+      "なご",
+      "すう",
+      "ずう"
      ],
-     "answer": 1,
-     "explain": "英和（えいわ）",
-     "explain_id": "Inggris-Jepang (kamus)　／　和：harmoni, damai, Jepang"
+     "answer": 2,
+     "explain": "数（すう）",
+     "explain_id": "angka, menghitung, kekuatan (jumlah)"
     }
    ]
   },

@@ -81,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿予定表＿ の読み方は？",
+     "q": "＿対照＿ の読み方は？",
      "choices": [
-      "ようていひょう",
-      "よていひょう",
-      "よていびょう",
-      "よていひよう"
+      "たいっしょう",
+      "だいしょう",
+      "たいしょう",
+      "たいしょ"
      ],
-     "answer": 1,
-     "explain": "予定表（よていひょう）",
-     "explain_id": "jadwal"
+     "answer": 2,
+     "explain": "対照（たいしょう）",
+     "explain_id": "kontras, perbandingan"
     }
    ]
   },
@@ -101,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "じょうちょふあんてい ／　emosi tidak stabil",
+     "q": "じかい ／　berikutnya",
      "choices": [
-      "情練不安定",
-      "情緒不客定",
-      "情細不安定",
-      "情緒不安定"
+      "次困",
+      "次絵",
+      "次囲",
+      "次回"
      ],
      "answer": 3,
-     "explain": "情緒不安定（じょうちょふあんてい）",
-     "explain_id": "emosi tidak stabil"
+     "explain": "次回（じかい）",
+     "explain_id": "berikutnya"
     }
    ]
   },
@@ -121,36 +121,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「isi, konten」の意味の言葉は、どれですか。",
+     "q": "「melaksanakan dengan tekad」の意味の言葉は、どれですか。",
      "choices": [
-      "内容",
-      "相当",
-      "政府",
-      "腰部"
+      "議論",
+      "決行",
+      "気体",
+      "対面"
      ],
-     "answer": 0,
-     "explain": "内容（ないよう）",
-     "explain_id": "isi, konten"
+     "answer": 1,
+     "explain": "決行（けっこう）",
+     "explain_id": "melaksanakan dengan tekad"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿関＿西",
+     "q": "＿相変わらず＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "つい",
-      "てい",
-      "かん",
-      "がん"
+      "平常",
+      "ジュース",
+      "気に入る",
+      "したがって"
      ],
-     "answer": 2,
-     "explain": "関西（かんさい）",
-     "explain_id": "wilayah Kansai (Osaka・Kyoto)　／　関：berhubungan, penghalang, hubungan"
+     "answer": 0,
+     "explain": "相変わらず",
+     "explain_id": "平常（seperti biasa）"
     }
    ]
   },

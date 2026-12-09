@@ -74,81 +74,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿交感神経＿ の読み方は？",
-     "choices": [
-      "こううかんしんけい",
-      "こうかんしんけい",
-      "こうかんじんけい",
-      "こうがんしんけい"
-     ],
-     "answer": 1,
-     "explain": "交感神経（こうかんしんけい）",
-     "explain_id": "saraf simpatis"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "ほうほう ／　cara, metode",
-     "choices": [
-      "方波",
-      "方滑",
-      "豊法",
-      "方法"
-     ],
-     "answer": 3,
-     "explain": "方法（ほうほう）",
-     "explain_id": "cara, metode"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「tertinggi, paling bagus」の意味の言葉は、どれですか。",
+     "q": "「batuk berdahak」の意味の言葉は、どれですか。",
      "choices": [
-      "現在",
-      "表す",
-      "最高",
-      "最低"
+      "安全靴",
+      "痰の性状",
+      "湿性咳嗽",
+      "全量摂取"
      ],
      "answer": 2,
-     "explain": "最高（さいこう）",
-     "explain_id": "tertinggi, paling bagus"
+     "explain": "湿性咳嗽（しっせいがいそう）",
+     "explain_id": "batuk berdahak"
     }
    ]
   },
-  "問題4": {
-   "label": "問題4",
+  "問題2": {
+   "label": "問題2",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "勤＿務＿",
+     "q": "＿現＿代",
      "choices": [
-      "む",
-      "へ",
-      "じ",
-      "ば"
+      "けん",
+      "さい",
+      "げん",
+      "くび"
+     ],
+     "answer": 2,
+     "explain": "現代（げんだい）",
+     "explain_id": "zaman sekarang, masa kini　／　現：nyata, muncul, saat ini"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿慢性心不全＿ の読み方は？",
+     "choices": [
+      "ませいしんふぜん",
+      "まんせいしんふぜん",
+      "まんぜいしんふぜん",
+      "まんせいしんふせん"
+     ],
+     "answer": 1,
+     "explain": "慢性心不全（まんせいしんふぜん）",
+     "explain_id": "gagal jantung kronis"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "さほう ／　sopan santun, tata krama",
+     "choices": [
+      "作法",
+      "作濯",
+      "代法",
+      "件法"
      ],
      "answer": 0,
-     "explain": "勤務（きんむ）",
-     "explain_id": "tugas kerja　／　務：tugas, pekerjaan, melayani"
+     "explain": "作法（さほう）",
+     "explain_id": "sopan santun, tata krama"
     }
    ]
   },

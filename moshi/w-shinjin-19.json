@@ -77,76 +77,76 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿植物＿ の読み方は？",
+     "q": "＿冷静＿ の読み方は？",
      "choices": [
-      "しょうくぶつ",
-      "しよくぶつ",
-      "しょくぶっつ",
-      "しょくぶつ"
+      "れいぜい",
+      "れいせい",
+      "れいっせい",
+      "すいみん"
      ],
-     "answer": 3,
-     "explain": "植物（しょくぶつ）",
-     "explain_id": "tumbuhan"
+     "answer": 1,
+     "explain": "冷静（れいせい）",
+     "explain_id": "tenang"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "つみこみ ／　pemuatan",
-     "choices": [
-      "移み込み",
-      "積み込み",
-      "積み週み",
-      "積み道み"
-     ],
-     "answer": 1,
-     "explain": "積み込み（つみこみ）",
-     "explain_id": "pemuatan"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「sering, berulang kali」の意味の言葉は、どれですか。",
+     "q": "「saat, sekejap」の意味の言葉は、どれですか。",
      "choices": [
-      "処方箋",
-      "たまらない",
-      "ダンス",
-      "たびたび"
+      "震度",
+      "巨大",
+      "瞬間",
+      "教科書"
      ],
-     "answer": 3,
-     "explain": "たびたび（たびたび）",
-     "explain_id": "sering, berulang kali"
+     "answer": 2,
+     "explain": "瞬間（しゅんかん）",
+     "explain_id": "saat, sekejap"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿医師＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "間隔",
+      "医者",
+      "飛ばす",
+      "温める"
+     ],
+     "answer": 1,
+     "explain": "医師",
+     "explain_id": "医者（dokter）"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "面＿積＿",
+     "q": "他",
      "choices": [
-      "せっき",
-      "せぎ",
-      "せき",
-      "ぜき"
+      "つ",
+      "ろ",
+      "た",
+      "か"
      ],
      "answer": 2,
-     "explain": "面積（めんせき）",
-     "explain_id": "luas area　／　積：menumpuk, volume, hasil kali"
+     "explain": "他（た）",
+     "explain_id": "lain, yang lain"
     }
    ]
   },

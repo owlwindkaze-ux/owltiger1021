@@ -75,16 +75,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿冒険＿ の読み方は？",
+     "q": "＿武器＿ の読み方は？",
      "choices": [
-      "ぼうけ",
-      "ぼうけん",
-      "ぼうっけん",
-      "ぼううけん"
+      "ぶぎ",
+      "ぶき",
+      "ぶっき",
+      "ふき"
      ],
      "answer": 1,
-     "explain": "冒険（ぼうけん）",
-     "explain_id": "petualangan"
+     "explain": "武器（ぶき）",
+     "explain_id": "senjata"
     }
    ]
   },
@@ -95,16 +95,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "せんがん ／　cuci muka",
+     "q": "はくしょくたん ／　dahak putih",
      "choices": [
-      "洗丸",
-      "洗顔",
-      "油顔",
-      "溶顔"
+      "白色痒",
+      "薄色痰",
+      "白色病",
+      "白色痰"
      ],
-     "answer": 1,
-     "explain": "洗顔（せんがん）",
-     "explain_id": "cuci muka"
+     "answer": 3,
+     "explain": "白色痰（はくしょくたん）",
+     "explain_id": "dahak putih"
     }
    ]
   },
@@ -115,196 +115,196 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「nyeri telinga」の意味の言葉は、どれですか。",
+     "q": "「diare」の意味の言葉は、どれですか。",
      "choices": [
-      "脂肪",
-      "温暖",
-      "耳痛",
-      "便秘"
+      "欠く",
+      "裂ける",
+      "熱中症",
+      "下痢"
      ],
-     "answer": 2,
-     "explain": "耳痛（じつう）",
-     "explain_id": "nyeri telinga"
+     "answer": 3,
+     "explain": "下痢（げり）",
+     "explain_id": "diare"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "顔",
+     "q": "＿死亡＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "がお",
-      "れい",
-      "かお",
-      "かおう"
+      "減量",
+      "豊富",
+      "死",
+      "振興"
      ],
      "answer": 2,
-     "explain": "顔（かお）",
-     "explain_id": "wajah, ekspresi"
+     "explain": "死亡",
+     "explain_id": "死（kematian）"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿一旦＿ の読み方は？",
+     "q": "死＿亡＿",
      "choices": [
-      "いっだん",
-      "いったん",
-      "いった",
-      "いたん"
+      "ぼう",
+      "まい",
+      "ぼうう",
+      "ほう"
      ],
-     "answer": 1,
-     "explain": "一旦（いったん）",
-     "explain_id": "sementara; untuk sementara"
+     "answer": 0,
+     "explain": "死亡（しぼう）",
+     "explain_id": "kematian　／　亡：meninggal, mati, almarhum"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "かこむ ／　mengelilingi",
+     "q": "＿余裕＿ の読み方は？",
      "choices": [
-      "委む",
-      "移む",
-      "囲む",
-      "依む"
+      "よゆ",
+      "ようゆう",
+      "しばふ",
+      "よゆう"
      ],
-     "answer": 2,
-     "explain": "囲む（かこむ）",
-     "explain_id": "mengelilingi"
+     "answer": 3,
+     "explain": "余裕（よゆう）",
+     "explain_id": "kelonggaran, kelebihan (waktu/uang)"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "「raut wajah」の意味の言葉は、どれですか。",
+     "q": "ほうふ ／　melimpah, kaya (akan)",
      "choices": [
-      "顔つき",
-      "パット",
-      "馬鹿",
-      "囲む"
+      "豊定",
+      "豊富",
+      "豊宝",
+      "豊守"
      ],
-     "answer": 0,
-     "explain": "顔つき（かおつき）",
-     "explain_id": "raut wajah"
+     "answer": 1,
+     "explain": "豊富（ほうふ）",
+     "explain_id": "melimpah, kaya (akan)"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿冷＿感",
-     "choices": [
-      "うま",
-      "かお",
-      "るい",
-      "れい"
-     ],
-     "answer": 3,
-     "explain": "冷感（れいかん）",
-     "explain_id": "rasa dingin saat disentuh　／　冷：dingin, sejuk, dingin (bir"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿巻き込まれ＿ の読み方は？",
-     "choices": [
-      "まきこうまれ",
-      "まぎこまれ",
-      "まきこまれ",
-      "まきっこまれ"
-     ],
-     "answer": 2,
-     "explain": "巻き込まれ（まきこまれ）",
-     "explain_id": "terjerat/tergulung mesin"
-    }
-   ]
-  },
-  "問題10": {
-   "label": "問題10",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「singkatan denyut nadi」の意味の言葉は、どれですか。",
+     "q": "「mengusap」の意味の言葉は、どれですか。",
      "choices": [
-      "息",
-      "補水",
-      "停電",
-      "P"
+      "温暖",
+      "さする",
+      "寝不足",
+      "可愛そう"
      ],
-     "answer": 3,
-     "explain": "P（ピー）",
-     "explain_id": "singkatan denyut nadi"
+     "answer": 1,
+     "explain": "さする（さする）",
+     "explain_id": "mengusap"
     }
    ]
   },
-  "問題11": {
-   "label": "問題11",
+  "問題9": {
+   "label": "問題9",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "夫＿婦＿",
+     "q": "豊《ほう》＿富＿",
      "choices": [
-      "ば",
+      "ひ",
       "ふ",
-      "ぶ",
-      "み"
+      "き",
+      "か"
      ],
      "answer": 1,
-     "explain": "夫婦（ふうふ）",
-     "explain_id": "pasangan suami istri　／　婦：wanita dewasa, nyonya, istri"
+     "explain": "豊富（ほうふ）",
+     "explain_id": "melimpah, kaya (akan)　／　富：kaya, kekayaan, memperkaya"
     }
    ]
   },
-  "問題12": {
-   "label": "問題12",
+  "問題10": {
+   "label": "問題10",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿囲む＿ の読み方は？",
+     "q": "＿寝不足＿ の読み方は？",
      "choices": [
-      "がこむ",
-      "かごむ",
-      "かこうむ",
-      "かこむ"
+      "ねぶぞく",
+      "ねぶそく",
+      "ねぶそうく",
+      "ねふそく"
+     ],
+     "answer": 1,
+     "explain": "寝不足（ねぶそく）",
+     "explain_id": "kurang tidur"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「Sekarang saatnya ganti baju.」の意味の言葉は、どれですか。",
+     "choices": [
+      "どうぞよろしく",
+      "靴下を脱ぎますね",
+      "飲み込めましたか",
+      "着替えの時間です"
      ],
      "answer": 3,
-     "explain": "囲む（かこむ）",
-     "explain_id": "mengelilingi"
+     "explain": "着替えの時間です（きがえのじかんです）",
+     "explain_id": "Sekarang saatnya ganti baju."
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿温暖＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "裏切る",
+      "暖かい",
+      "亡くす",
+      "博士"
+     ],
+     "answer": 1,
+     "explain": "温暖",
+     "explain_id": "暖かい（hangat）"
     }
    ]
   },

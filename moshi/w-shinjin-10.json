@@ -79,76 +79,76 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿抗菌点眼薬＿ の読み方は？",
+     "q": "＿面会室＿ の読み方は？",
      "choices": [
-      "こうきんてんかんやく",
-      "こきんてんがんやく",
-      "こうきんてんがんやく",
-      "こうきてんがんやく"
+      "めんかいしっつ",
+      "めんがいしつ",
+      "めんかいしつ",
+      "めんっかいしつ"
      ],
      "answer": 2,
-     "explain": "抗菌点眼薬（こうきんてんがんやく）",
-     "explain_id": "tetes mata antibiotik"
+     "explain": "面会室（めんかいしつ）",
+     "explain_id": "ruang besuk"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "「menghentikan; melepaskan」の意味の言葉は、どれですか。",
+     "q": "しげん ／　sumber daya",
      "choices": [
-      "自動",
-      "活気",
-      "解除",
-      "点検"
+      "市源",
+      "詞源",
+      "貿源",
+      "資源"
      ],
-     "answer": 2,
-     "explain": "解除（かいじょ）",
-     "explain_id": "menghentikan; melepaskan"
+     "answer": 3,
+     "explain": "資源（しげん）",
+     "explain_id": "sumber daya"
     }
    ]
   },
   "問題3": {
    "label": "問題3",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "納《なっ》＿得＿",
+     "q": "「mengikat, menjalin」の意味の言葉は、どれですか。",
      "choices": [
-      "どく",
-      "とく",
-      "とぐ",
-      "とうく"
+      "意向",
+      "解熱剤",
+      "結ぶ",
+      "顔面"
      ],
-     "answer": 1,
-     "explain": "納得（なっとく）",
-     "explain_id": "memahami, menerima dengan logika　／　得：memperoleh, mendapat, untung"
+     "answer": 2,
+     "explain": "結ぶ（むすぶ）",
+     "explain_id": "mengikat, menjalin"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿体重＿ の読み方は？",
+     "q": "際",
      "choices": [
-      "たいじゅ",
-      "たいしゅう",
-      "たいじゅう",
-      "だいじゅう"
+      "ざい",
+      "さい",
+      "しゃ",
+      "めん"
      ],
-     "answer": 2,
-     "explain": "体重（たいじゅう）",
-     "explain_id": "berat badan"
+     "answer": 1,
+     "explain": "際（さい）",
+     "explain_id": "saat, kesempatan, ambang batas"
     }
    ]
   },

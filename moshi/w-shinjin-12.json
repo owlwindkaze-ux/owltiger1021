@@ -78,81 +78,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿論じる＿ の読み方は？",
-     "choices": [
-      "ろじる",
-      "ろんじる",
-      "ろうんじる",
-      "ろんしる"
-     ],
-     "answer": 1,
-     "explain": "論じる（ろんじる）",
-     "explain_id": "membahas, berdebat"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "せいり ／　fisiologi, menstruasi",
-     "choices": [
-      "清理",
-      "声理",
-      "生理",
-      "青理"
-     ],
-     "answer": 2,
-     "explain": "生理（せいり）",
-     "explain_id": "fisiologi, menstruasi"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「mulai sekarang, ke depannya」の意味の言葉は、どれですか。",
+     "q": "「Saya bantu duduk, ya」の意味の言葉は、どれですか。",
      "choices": [
-      "今後",
-      "増す",
-      "大使",
-      "見事"
+      "シャワーチェア",
+      "体を起こしますね",
+      "ストレッチャー",
+      "ここは少ししみます"
      ],
-     "answer": 0,
-     "explain": "今後（こんご）",
-     "explain_id": "mulai sekarang, ke depannya"
+     "answer": 1,
+     "explain": "体を起こしますね（からだをおこしますね）",
+     "explain_id": "Saya bantu duduk, ya"
     }
    ]
   },
-  "問題4": {
-   "label": "問題4",
+  "問題2": {
+   "label": "問題2",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿官＿庁《ちょう》",
+     "q": "＿打＿撲《ぼく》",
      "choices": [
-      "しき",
-      "てる",
-      "がん",
-      "かん"
+      "ふ",
+      "ま",
+      "だ",
+      "し"
+     ],
+     "answer": 2,
+     "explain": "打撲（だぼく）",
+     "explain_id": "memar akibat benturan　／　打：memukul, menghantam, mengetuk"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿正直＿ の読み方は？",
+     "choices": [
+      "じょうじき",
+      "しょううじき",
+      "しょうじぎ",
+      "しょうじき"
      ],
      "answer": 3,
-     "explain": "官庁（かんちょう）",
-     "explain_id": "instansi pemerintah　／　官：pemerintah, pejabat pemerintah, otoritas"
+     "explain": "正直（しょうじき）",
+     "explain_id": "kejujuran"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "かわらず ／　tetap; tidak berubah",
+     "choices": [
+      "変わらず",
+      "片わらず",
+      "編わらず",
+      "返わらず"
+     ],
+     "answer": 0,
+     "explain": "変わらず（かわらず）",
+     "explain_id": "tetap; tidak berubah"
     }
    ]
   },

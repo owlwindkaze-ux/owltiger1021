@@ -77,16 +77,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿男子＿ の読み方は？",
+     "q": "＿移乗＿ の読み方は？",
      "choices": [
-      "だんし",
-      "たんし",
-      "だんじ",
-      "だし"
+      "いじょう",
+      "いしょう",
+      "いじょうう",
+      "いじよう"
      ],
      "answer": 0,
-     "explain": "男子（だんし）",
-     "explain_id": "laki-laki, pria"
+     "explain": "移乗（いじょう）",
+     "explain_id": "memindahkan (dari tempat tidur ke kursi roda)"
     }
    ]
   },
@@ -97,16 +97,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "どくとく ／　khas, unik",
+     "q": "だいきん ／　harga, biaya",
      "choices": [
-      "独物",
-      "独得",
-      "猫特",
-      "独特"
+      "倍金",
+      "値金",
+      "代金",
+      "件金"
      ],
-     "answer": 3,
-     "explain": "独特（どくとく）",
-     "explain_id": "khas, unik"
+     "answer": 2,
+     "explain": "代金（だいきん）",
+     "explain_id": "harga, biaya"
     }
    ]
   },
@@ -117,36 +117,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「sendirian, belum menikah」の意味の言葉は、どれですか。",
+     "q": "「seolah-olah, persis seperti」の意味の言葉は、どれですか。",
      "choices": [
-      "独り",
-      "備考",
-      "完備",
-      "来訪者"
+      "受け答え",
+      "何とか",
+      "危害",
+      "まるで"
      ],
-     "answer": 0,
-     "explain": "独り（ひとり）",
-     "explain_id": "sendirian, belum menikah"
+     "answer": 3,
+     "explain": "まるで（まるで）",
+     "explain_id": "seolah-olah, persis seperti"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿規＿則《そく》",
+     "q": "宅",
      "choices": [
-      "け",
-      "と",
-      "び",
-      "き"
+      "たっく",
+      "たく",
+      "たぐ",
+      "だく"
      ],
-     "answer": 3,
-     "explain": "規則（きそく）",
-     "explain_id": "aturan, peraturan　／　規：peraturan, ukuran, standar"
+     "answer": 1,
+     "explain": "宅（たく）",
+     "explain_id": "rumah, kediaman, rumah kami"
     }
    ]
   },

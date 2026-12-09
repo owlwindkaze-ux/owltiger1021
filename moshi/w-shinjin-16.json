@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿保護する＿ の読み方は？",
+     "q": "＿笑い声＿ の読み方は？",
      "choices": [
-      "ほごする",
-      "ほごずる",
-      "ほこする",
-      "ぼごする"
+      "わらいこえ",
+      "たすける",
+      "わらいごえ",
+      "わらいごうえ"
      ],
-     "answer": 0,
-     "explain": "保護する（ほごする）",
-     "explain_id": "melindungi"
+     "answer": 2,
+     "explain": "笑い声（わらいごえ）",
+     "explain_id": "suara tawa"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "でんたつ ／　penyampaian informasi",
+     "q": "てんらく ／　jatuh dari ketinggian",
      "choices": [
-      "便達",
-      "伝達",
-      "値達",
-      "偶達"
+      "転荘",
+      "転菌",
+      "転落",
+      "転草"
      ],
-     "answer": 1,
-     "explain": "伝達（でんたつ）",
-     "explain_id": "penyampaian informasi"
+     "answer": 2,
+     "explain": "転落（てんらく）",
+     "explain_id": "jatuh dari ketinggian"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「minggu」の意味の言葉は、どれですか。",
+     "q": "「iritasi; kulit meradang」の意味の言葉は、どれですか。",
      "choices": [
-      "風景",
-      "週",
-      "死",
-      "左右"
+      "地味",
+      "商品",
+      "ただれ",
+      "試しに"
      ],
-     "answer": 1,
-     "explain": "週（しゅう）",
-     "explain_id": "minggu"
+     "answer": 2,
+     "explain": "ただれ（ただれ）",
+     "explain_id": "iritasi; kulit meradang"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿商＿人",
+     "q": "＿追＿う",
      "choices": [
-      "しよう",
-      "しょう",
-      "しう",
-      "じょう"
+      "は",
+      "お",
+      "さ",
+      "おう"
      ],
      "answer": 1,
-     "explain": "商人（しょうにん）",
-     "explain_id": "pedagang　／　商：perdagangan, membuat kesepakatan, penjualan"
+     "explain": "追う（おう）",
+     "explain_id": "mengejar　／　追：mengejar, mengusir, mengikuti"
     }
    ]
   },

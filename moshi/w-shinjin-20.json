@@ -74,61 +74,61 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿分析＿ の読み方は？",
-     "choices": [
-      "ぶせき",
-      "ぶんせっき",
-      "ぶんせき",
-      "ぶんせぎ"
-     ],
-     "answer": 2,
-     "explain": "分析（ぶんせき）",
-     "explain_id": "analisis"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "そくはい ／　punggung kaki",
+     "q": "むく ／　mengupas",
      "choices": [
-      "足拝",
-      "足膨",
-      "足背",
-      "足脈"
+      "薄く",
+      "刷く",
+      "到く",
+      "剥く"
      ],
-     "answer": 2,
-     "explain": "足背（そくはい）",
-     "explain_id": "punggung kaki"
+     "answer": 3,
+     "explain": "剥く（むく）",
+     "explain_id": "mengupas"
     }
    ]
   },
-  "問題3": {
-   "label": "問題3",
+  "問題2": {
+   "label": "問題2",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「wanita, perempuan」の意味の言葉は、どれですか。",
+     "q": "「museum」の意味の言葉は、どれですか。",
      "choices": [
-      "混じる",
-      "多量",
-      "願い",
-      "婦人"
+      "家具",
+      "博物館",
+      "正座",
+      "円座"
+     ],
+     "answer": 1,
+     "explain": "博物館（はくぶつかん）",
+     "explain_id": "museum"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿チャンス＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "捕まる",
+      "銀行口座",
+      "混ぜる",
+      "機会"
      ],
      "answer": 3,
-     "explain": "婦人（ふじん）",
-     "explain_id": "wanita, perempuan"
+     "explain": "チャンス",
+     "explain_id": "機会（kesempatan, peluang）"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿降＿る",
+     "q": "＿具＿体",
      "choices": [
-      "よ",
-      "ふ",
-      "や",
-      "そ"
+      "ざ",
+      "じ",
+      "ぐ",
+      "わ"
      ],
-     "answer": 1,
-     "explain": "降る（ふる）",
-     "explain_id": "turun (hujan, salju)　／　降：turun, jatuh, turun (kendaraan)"
+     "answer": 2,
+     "explain": "具体（ぐたい）",
+     "explain_id": "konkret, nyata　／　具：alat, perkakas, sarana"
     }
    ]
   },

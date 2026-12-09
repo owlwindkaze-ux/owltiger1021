@@ -78,81 +78,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿狭い＿ の読み方は？",
-     "choices": [
-      "さいしょ",
-      "りようしつ",
-      "ぜまい",
-      "せまい"
-     ],
-     "answer": 3,
-     "explain": "狭い（せまい）",
-     "explain_id": "sempit"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "すな ／　pasir",
-     "choices": [
-      "砂",
-      "硬",
-      "確",
-      "査"
-     ],
-     "answer": 0,
-     "explain": "砂（すな）",
-     "explain_id": "pasir"
-    }
-   ]
-  },
-  "問題3": {
-   "label": "問題3",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「sebentar lagi, sudah waktunya」の意味の言葉は、どれですか。",
+     "q": "「manis, baik hati」の意味の言葉は、どれですか。",
      "choices": [
-      "そろそろ",
-      "いたす",
-      "ケーキ",
-      "濡れる"
+      "選ぶ",
+      "忙しい",
+      "娘",
+      "甘い"
      ],
-     "answer": 0,
-     "explain": "そろそろ（そろそろ）",
-     "explain_id": "sebentar lagi, sudah waktunya"
+     "answer": 3,
+     "explain": "甘い（あまい）",
+     "explain_id": "manis, baik hati"
+    }
+   ]
+  },
+  "問題2": {
+   "label": "問題2",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
+   "items": [
+    {
+     "q": "＿沸かす＿ とだいたい同じ意味の言葉は？",
+     "choices": [
+      "競争",
+      "歴史",
+      "茹でる",
+      "狭い"
+     ],
+     "answer": 2,
+     "explain": "沸かす",
+     "explain_id": "茹でる（merebus, memanaskan air）"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
+   "items": [
+    {
+     "q": "姉",
+     "choices": [
+      "いぬ",
+      "あね",
+      "けん",
+      "あく"
+     ],
+     "answer": 1,
+     "explain": "姉（あね）",
+     "explain_id": "kakak perempuan"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "訪《ほう》＿室＿",
+     "q": "＿緑＿ の読み方は？",
      "choices": [
-      "じつ",
-      "しづ",
-      "しっつ",
-      "しつ"
+      "てら",
+      "みとり",
+      "みどうり",
+      "みどり"
      ],
      "answer": 3,
-     "explain": "訪室（ほうしつ）",
-     "explain_id": "mengunjungi kamar　／　室：kamar, ruangan, apartemen"
+     "explain": "緑（みどり）",
+     "explain_id": "hijau"
     }
    ]
   },

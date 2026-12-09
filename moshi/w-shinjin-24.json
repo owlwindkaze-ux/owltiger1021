@@ -73,216 +73,216 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿衛星＿ の読み方は？",
+     "q": "＿お喋り＿ の読み方は？",
      "choices": [
-      "えいぜい",
-      "えいっせい",
-      "しんちょう",
-      "えいせい"
+      "おしゃべり",
+      "おしゃへり",
+      "おっしゃべり",
+      "おしべり"
      ],
-     "answer": 3,
-     "explain": "衛星（えいせい）",
-     "explain_id": "satelit"
+     "answer": 0,
+     "explain": "お喋り（おしゃべり）",
+     "explain_id": "mengobrol, mengoceh"
     }
    ]
   },
   "問題2": {
    "label": "問題2",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "「obat sesuai kebutuhan」の意味の言葉は、どれですか。",
+     "q": "ちょうたりょう ／　jumlah sangat banyak",
      "choices": [
-      "基本",
-      "建築",
-      "股関節",
-      "屯用"
+      "超多量",
+      "超多療",
+      "超他量",
+      "超夢量"
      ],
-     "answer": 3,
-     "explain": "屯用（とんよう）",
-     "explain_id": "obat sesuai kebutuhan"
+     "answer": 0,
+     "explain": "超多量（ちょうたりょう）",
+     "explain_id": "jumlah sangat banyak"
     }
    ]
   },
   "問題3": {
    "label": "問題3",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "＿遅＿れ",
+     "q": "「video」の意味の言葉は、どれですか。",
      "choices": [
-      "おく",
-      "おぐ",
-      "おっく",
-      "おうく"
+      "眼脂",
+      "歩行器",
+      "お喋り",
+      "ビデオ"
      ],
-     "answer": 0,
-     "explain": "遅れ（おくれ）",
-     "explain_id": "keterlambatan　／　遅：lambat, terlambat, kemudian"
+     "answer": 3,
+     "explain": "ビデオ（ビデオ）",
+     "explain_id": "video"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿底＿ の読み方は？",
+     "q": "息",
      "choices": [
-      "そご",
-      "そこ",
-      "そこう",
-      "そうこ"
+      "いぎ",
+      "いき",
+      "いっき",
+      "がん"
      ],
      "answer": 1,
-     "explain": "底（そこ）",
-     "explain_id": "dasar, bawah"
+     "explain": "息（いき）",
+     "explain_id": "napas, pernapasan, anak laki-laki"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
-   "items": [
-    {
-     "q": "こっきょう ／　perbatasan negara",
-     "choices": [
-      "国坂",
-      "国境",
-      "国塩",
-      "国埋"
-     ],
-     "answer": 1,
-     "explain": "国境（こっきょう）",
-     "explain_id": "perbatasan negara"
-    }
-   ]
-  },
-  "問題6": {
-   "label": "問題6",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「kemacetan」の意味の言葉は、どれですか。",
-     "choices": [
-      "膝",
-      "渋滞",
-      "鉄道",
-      "溶く"
-     ],
-     "answer": 1,
-     "explain": "渋滞（じゅうたい）",
-     "explain_id": "kemacetan"
-    }
-   ]
-  },
-  "問題7": {
-   "label": "問題7",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿賛＿成",
-     "choices": [
-      "ざん",
-      "いそ",
-      "きざ",
-      "さん"
-     ],
-     "answer": 3,
-     "explain": "賛成（さんせい）",
-     "explain_id": "persetujuan, setuju　／　賛：memuji, persetujuan, menyetujui"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿欠員＿ の読み方は？",
+     "q": "＿軽度＿ の読み方は？",
      "choices": [
-      "けつい",
-      "けついん",
-      "けづいん",
-      "げついん"
+      "げいど",
+      "けいど",
+      "けいと",
+      "けいどう"
      ],
      "answer": 1,
-     "explain": "欠員（けついん）",
-     "explain_id": "kekurangan staf"
+     "explain": "軽度（けいど）",
+     "explain_id": "ringan"
     }
    ]
   },
-  "問題9": {
-   "label": "問題9",
+  "問題6": {
+   "label": "問題6",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ひかく ／　perbandingan",
+     "q": "きんにく ／　otot",
      "choices": [
-      "彼較",
-      "避較",
-      "比較",
-      "悲較"
+      "筆肉",
+      "等肉",
+      "禁肉",
+      "筋肉"
      ],
-     "answer": 2,
-     "explain": "比較（ひかく）",
-     "explain_id": "perbandingan"
+     "answer": 3,
+     "explain": "筋肉（きんにく）",
+     "explain_id": "otot"
     }
    ]
   },
-  "問題10": {
-   "label": "問題10",
+  "問題7": {
+   "label": "問題7",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「setiap negara」の意味の言葉は、どれですか。",
+     "q": "「perpanjangan」の意味の言葉は、どれですか。",
      "choices": [
-      "脇腹",
-      "誘う",
+      "貧しい",
+      "更新",
       "各国",
-      "お互い"
+      "国籍"
      ],
-     "answer": 2,
-     "explain": "各国（かっこく）",
-     "explain_id": "setiap negara"
+     "answer": 1,
+     "explain": "更新（こうしん）",
+     "explain_id": "perpanjangan"
+    }
+   ]
+  },
+  "問題8": {
+   "label": "問題8",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "防《ぼう》＿犯＿",
+     "choices": [
+      "ぱん",
+      "ばん",
+      "ぞう",
+      "はん"
+     ],
+     "answer": 3,
+     "explain": "防犯（ぼうはん）",
+     "explain_id": "pencegahan kejahatan　／　犯：pelanggaran, melakukan (kejahatan), melanggar"
+    }
+   ]
+  },
+  "問題9": {
+   "label": "問題9",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿抱える＿ の読み方は？",
+     "choices": [
+      "かっかえる",
+      "がかえる",
+      "かがえる",
+      "かかえる"
+     ],
+     "answer": 3,
+     "explain": "抱える（かかえる）",
+     "explain_id": "memeluk, memikul (masalah)"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "ゆかい ／　menyenangkan, gembira",
+     "choices": [
+      "愉快",
+      "愉掛",
+      "愉皆",
+      "愉開"
+     ],
+     "answer": 0,
+     "explain": "愉快（ゆかい）",
+     "explain_id": "menyenangkan, gembira"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "意味がいちばん近い言葉は？",
-   "inst": "だいたい同じ意味の言葉は、どれですか。",
-   "inst_id": "Kata yang paling dekat artinya",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "＿お互い＿ とだいたい同じ意味の言葉は？",
+     "q": "「putih susu」の意味の言葉は、どれですか。",
      "choices": [
-      "拡大する",
-      "更新する",
-      "比較",
-      "互い"
+      "恐怖",
+      "乳白色",
+      "考慮",
+      "脚立"
      ],
-     "answer": 3,
-     "explain": "お互い",
-     "explain_id": "互い（saling, satu sama lain）"
+     "answer": 1,
+     "explain": "乳白色（にゅうはくしょく）",
+     "explain_id": "putih susu"
     }
    ]
   },
@@ -293,16 +293,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿願＿う",
+     "q": "＿遠＿慮《りょ》",
      "choices": [
-      "ごん",
-      "たた",
-      "ねが",
-      "ねか"
+      "えん",
+      "つと",
+      "けん",
+      "れい"
      ],
-     "answer": 2,
-     "explain": "願う（ねがう）",
-     "explain_id": "menginginkan, memohon　／　願：berharap, meminta tolong, permintaan"
+     "answer": 0,
+     "explain": "遠慮（えんりょ）",
+     "explain_id": "sungkan, menahan diri　／　遠：jauh"
     }
    ]
   },

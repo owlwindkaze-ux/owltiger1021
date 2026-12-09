@@ -417,6 +417,37 @@ for key, nm in (('dokkai', '読解'), ('choukai', '聴解')):
         bad.append('%s：第1〜28週のうち %d週が 空です（第%s週）'
                    % (nm, len(kara), '・'.join(map(str, kara[:6]))))
 
+# ── 介護の語が 復習期に 混ざっていないか（2026-12-09・SPEC 2.6-z103）──
+# 持ち主から「介護、記録、現場の語彙は、N5N4のおさらいが終わるまでは
+# 上げなくていいです」。第1〜6週は **N5・N4を 思い出す**期なので、
+# そこへ 新しい 介護の語を 重ねると **おさらいが おさらいに ならない**。
+print()
+print('■ 第1〜6週に 介護・記録・現場の語が 無いか')
+_vb = {}
+for _f in sorted(glob.glob(R + 'vocab-*.json')):
+    if _f.endswith('/vocab.json'):
+        continue
+    for _w in json.load(io.open(_f, encoding='utf-8')).get('words', []):
+        _vb.setdefault(_w['word'], _w.get('level'))
+_kwj = json.load(io.open(R + 'kanji-weeks.json', encoding='utf-8'))['courses']['shinjin']
+_mix = []
+for _w in range(1, 7):
+    for _x in _kwj['vocab'].get(str(_w), []):
+        if _vb.get(_x) in ('介護', '記録', '現場'):
+            _mix.append('第%d週 %s' % (_w, _x))
+print('   混ざっている語 %d' % len(_mix))
+if _mix:
+    bad.append('第1〜6週（N5・N4のおさらい）に 介護・記録・現場の語が %d語 あります（%s…）'
+               % (len(_mix), '・'.join(_mix[:4])))
+# 第7〜28週に 1,448語 ぜんぶ 入っているか
+_g = sum(1 for _w in range(7, 29) for _x in _kwj['vocab'].get(str(_w), [])
+         if _vb.get(_x) in ('介護', '記録', '現場'))
+_all = sum(1 for _v in _vb.values() if _v in ('介護', '記録', '現場'))
+print('   第7〜28週に %d／%d語' % (_g, _all))
+if _g != _all:
+    bad.append('介護・記録・現場の語が 第7〜28週に %d語しか ありません（ぜんぶで %d語）'
+               % (_g, _all))
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)

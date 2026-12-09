@@ -73,16 +73,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿とてもお似合いですよ＿ の読み方は？",
+     "q": "＿作業療法士＿ の読み方は？",
      "choices": [
-      "とてもおにあいでっすよ",
-      "とでもおにあいですよ",
-      "とてもおうにあいですよ",
-      "とてもおにあいですよ"
+      "さぎょうりょううほうし",
+      "さぎょうりょうほううし",
+      "さぎょううりょうほうし",
+      "さぎょうりょうほうし"
      ],
      "answer": 3,
-     "explain": "とてもお似合いですよ（とてもおにあいですよ）",
-     "explain_id": "Sangat cocok untuk Anda."
+     "explain": "作業療法士（さぎょうりょうほうし）",
+     "explain_id": "terapis okupasi"
     }
    ]
   },
@@ -93,16 +93,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "うわさ ／　gosip, desas-desus",
+     "q": "ねんちゅうど ／　tingkat kekentalan",
      "choices": [
-      "噂",
-      "輸液",
-      "缶",
-      "灰"
+      "粘稠度",
+      "粘注度",
+      "粘積度",
+      "粘秒度"
      ],
      "answer": 0,
-     "explain": "噂（うわさ）",
-     "explain_id": "gosip, desas-desus"
+     "explain": "粘稠度（ねんちゅうど）",
+     "explain_id": "tingkat kekentalan"
     }
    ]
   },
@@ -113,36 +113,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「bulat, lingkaran」の意味の言葉は、どれですか。",
+     "q": "「kelopak mata」の意味の言葉は、どれですか。",
      "choices": [
-      "岸",
-      "餌",
-      "丸",
-      "勘"
+      "渦",
+      "眼瞼",
+      "灰",
+      "恩"
      ],
-     "answer": 2,
-     "explain": "丸（まる）",
-     "explain_id": "bulat, lingkaran"
+     "answer": 1,
+     "explain": "眼瞼（がんけん）",
+     "explain_id": "kelopak mata"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿笑＿い",
+     "q": "逃",
      "choices": [
-      "へい",
-      "わら",
-      "えつ",
-      "たば"
+      "あそ",
+      "どう",
+      "とう",
+      "とうう"
      ],
-     "answer": 1,
-     "explain": "笑い（わらい）",
-     "explain_id": "tawa, senyum　／　笑：tertawa"
+     "answer": 2,
+     "explain": "逃",
+     "explain_id": "melarikan diri, kabur, membebaskan"
     }
    ]
   },
@@ -153,16 +153,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿勘＿ の読み方は？",
+     "q": "＿傷周囲＿ の読み方は？",
      "choices": [
-      "がん",
-      "うず",
-      "かん",
-      "か"
+      "きずしうい",
+      "きずしゅうい",
+      "きずしゆうい",
+      "きずっしゅうい"
      ],
-     "answer": 2,
-     "explain": "勘（かん）",
-     "explain_id": "firasat, intuisi"
+     "answer": 1,
+     "explain": "傷周囲（きずしゅうい）",
+     "explain_id": "area sekitar luka"
     }
    ]
   },
@@ -173,16 +173,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "あくしゅう ／　bau tidak sedap",
+     "q": "へいそく ／　penyumbatan",
      "choices": [
-      "悪臭",
-      "怒臭",
-      "念臭",
-      "息臭"
+      "閉塞",
+      "閉側",
+      "閉則",
+      "閉促"
      ],
      "answer": 0,
-     "explain": "悪臭（あくしゅう）",
-     "explain_id": "bau tidak sedap"
+     "explain": "閉塞（へいそく）",
+     "explain_id": "penyumbatan"
     }
    ]
   },
@@ -193,16 +193,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「jodoh, hubungan, ikatan」の意味の言葉は、どれですか。",
+     "q": "「sungai」の意味の言葉は、どれですか。",
      "choices": [
-      "縁",
+      "河",
+      "偶",
       "芽",
-      "列",
-      "街"
+      "ふと"
      ],
      "answer": 0,
-     "explain": "縁（えん）",
-     "explain_id": "jodoh, hubungan, ikatan"
+     "explain": "河（かわ）",
+     "explain_id": "sungai"
     }
    ]
   },
@@ -213,16 +213,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "列",
+     "q": "夢",
      "choices": [
+      "よく",
+      "きみ",
       "ゆめ",
-      "れづ",
-      "れつ",
-      "れっつ"
+      "めい"
      ],
      "answer": 2,
-     "explain": "列（れつ）",
-     "explain_id": "baris, deret, peringkat"
+     "explain": "夢（ゆめ）",
+     "explain_id": "mimpi, visi, khayalan"
     }
    ]
   },
@@ -233,36 +233,36 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿稲＿ の読み方は？",
+     "q": "＿羽根＿ の読み方は？",
      "choices": [
-      "ちょうおん",
-      "わずか",
-      "いね",
-      "さる"
+      "ばね",
+      "はね",
+      "ボーイ",
+      "ぱね"
      ],
-     "answer": 2,
-     "explain": "稲（いね）",
-     "explain_id": "tanaman padi"
+     "answer": 1,
+     "explain": "羽根（はね）",
+     "explain_id": "bulu (burung)"
     }
    ]
   },
   "問題10": {
    "label": "問題10",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "わずか ／　hanya sedikit",
+     "q": "「luka garukan」の意味の言葉は、どれですか。",
      "choices": [
-      "脂肪腫",
-      "肺炎像",
-      "課",
-      "僅か"
+      "掻き傷",
+      "越す",
+      "延ばす",
+      "痂皮"
      ],
-     "answer": 3,
-     "explain": "僅か（わずか）",
-     "explain_id": "hanya sedikit"
+     "answer": 0,
+     "explain": "掻き傷（かききず）",
+     "explain_id": "luka garukan"
     }
    ]
   },
@@ -273,16 +273,16 @@
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿迷＿う",
+     "q": "＿笑＿い",
      "choices": [
-      "まよ",
-      "まよう",
       "わら",
-      "たば"
+      "まよ",
+      "そく",
+      "ゆう"
      ],
      "answer": 0,
-     "explain": "迷う（まよう）",
-     "explain_id": "bingung, tersesat　／　迷：bingung, tersesat, ragu-ragu"
+     "explain": "笑い（わらい）",
+     "explain_id": "tawa, senyum　／　笑：tertawa"
     }
    ]
   },
@@ -293,16 +293,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿理学療法士＿ の読み方は？",
+     "q": "＿含む＿ の読み方は？",
      "choices": [
-      "りがくりょうほし",
-      "りがくりょうほうし",
-      "りがくりょうぽうし",
-      "りがくりょううほうし"
+      "ぶくむ",
+      "ふぐむ",
+      "ふっくむ",
+      "ふくむ"
      ],
-     "answer": 1,
-     "explain": "理学療法士（りがくりょうほうし）",
-     "explain_id": "fisioterapis"
+     "answer": 3,
+     "explain": "含む（ふくむ）",
+     "explain_id": "mengandung, termasuk"
     }
    ]
   },

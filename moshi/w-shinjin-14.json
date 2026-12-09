@@ -74,81 +74,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿避難訓練＿ の読み方は？",
-     "choices": [
-      "ひなんくんれ",
-      "ひなんくんれん",
-      "ひなんくれん",
-      "びなんくんれん"
-     ],
-     "answer": 1,
-     "explain": "避難訓練（ひなんくんれん）",
-     "explain_id": "latihan evakuasi"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "かたづく ／　menjadi rapi, terselesaikan",
+     "q": "どうい ／　persetujuan",
      "choices": [
-      "片伸く",
-      "片付く",
-      "片符く",
-      "片使く"
+      "可意",
+      "同意",
+      "召意",
+      "口意"
      ],
      "answer": 1,
-     "explain": "片付く（かたづく）",
-     "explain_id": "menjadi rapi, terselesaikan"
+     "explain": "同意（どうい）",
+     "explain_id": "persetujuan"
     }
    ]
   },
-  "問題3": {
-   "label": "問題3",
+  "問題2": {
+   "label": "問題2",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「petugas」の意味の言葉は、どれですか。",
+     "q": "「gejala subjektif」の意味の言葉は、どれですか。",
      "choices": [
-      "俳優",
-      "付ける",
-      "明らか",
-      "職員"
+      "思い付く",
+      "同室者",
+      "自覚症状",
+      "付き添い"
      ],
-     "answer": 3,
-     "explain": "職員（しょくいん）",
-     "explain_id": "petugas"
+     "answer": 2,
+     "explain": "自覚症状（じかくしょうじょう）",
+     "explain_id": "gejala subjektif"
     }
    ]
   },
-  "問題4": {
-   "label": "問題4",
+  "問題3": {
+   "label": "問題3",
    "name": "漢字の読み（熟語の中で）",
    "inst": "つぎの漢字の読み方は、どれですか。",
    "inst_id": "Baca kanji bergaris",
    "items": [
     {
-     "q": "＿断＿水",
+     "q": "寄＿付＿",
      "choices": [
-      "だん",
-      "たん",
-      "せつ",
-      "すぐ"
+      "ゆ",
+      "わ",
+      "ふ",
+      "よ"
+     ],
+     "answer": 2,
+     "explain": "寄付（きふ）",
+     "explain_id": "sumbangan, donasi　／　付：melekat, menempel, menerapkan"
+    }
+   ]
+  },
+  "問題4": {
+   "label": "問題4",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
+   "items": [
+    {
+     "q": "＿優秀＿ の読み方は？",
+     "choices": [
+      "ゆうしゅう",
+      "ゆうっしゅう",
+      "ゆしゅう",
+      "ゆうじゅう"
      ],
      "answer": 0,
-     "explain": "断水（だんすい）",
-     "explain_id": "air dihentikan; pemutusan air　／　断：memutuskan, menolak, pemutusan"
+     "explain": "優秀（ゆうしゅう）",
+     "explain_id": "unggul, sangat baik"
     }
    ]
   },

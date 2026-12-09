@@ -152,10 +152,21 @@ const vocabPlan = {};
      N3は 第7〜28週の 22週。くわしい理由は 漢字の所に 書いた。 */
   const REVW = [1,2,3,4,5,6];
   const N3WK = Array.from({length:22}, (_,i) => i + 7);     /* 第7〜28週 */
+  /* **介護・記録・現場の語は 第7週から**（2026-12-09・SPEC 2.6-z103）。
+     持ち主から「**介護、記録、現場の語彙は、N5N4のおさらいが
+     終わるまでは上げなくていいです**」。
+
+     z99 では 第1〜28週に ならしていた（仕事では 第1週から 要ると考えて）。
+     しかし 第1〜6週は **N5・N4を 思い出す**期である。そこへ 新しい
+     介護の語を 重ねると、**おさらいが おさらいに ならない。**
+     来日直後は 生活にも 慣れていない。
+
+     第1〜6週 1日1時間40分 → **1時間14分**（軽くなる）
+     第7〜28週 1日1時間38分 → **1時間45分**（7分 増える） */
   const pools = [
     { weeks:REVW, per:null, list: byGenba(vw.filter(w => ['N5','N4'].includes(w.level))) },
     { weeks:N3WK, per:null, list: byGenba(N3W) },
-    { weeks:ALLW, per:null, list: KAIGO }
+    { weeks:N3WK, per:null, list: KAIGO }
   ];
   pools.forEach(pool => {
     const used = new Set();

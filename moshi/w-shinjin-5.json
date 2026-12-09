@@ -74,81 +74,81 @@
  "sections": {
   "問題1": {
    "label": "問題1",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿遅い＿ の読み方は？",
-     "choices": [
-      "おそい",
-      "おっそい",
-      "おうそい",
-      "おぞい"
-     ],
-     "answer": 0,
-     "explain": "遅い（おそい）",
-     "explain_id": "lambat, terlambat"
-    }
-   ]
-  },
-  "問題2": {
-   "label": "問題2",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "おくる ／　mengirim",
+     "q": "こくさい ／　internasional",
      "choices": [
-      "送る",
-      "双る",
-      "造る",
-      "嗽る"
+      "国済",
+      "国際",
+      "国隆",
+      "国採"
      ],
-     "answer": 0,
-     "explain": "送る（おくる）",
-     "explain_id": "mengirim"
+     "answer": 1,
+     "explain": "国際（こくさい）",
+     "explain_id": "internasional"
     }
    ]
   },
-  "問題3": {
-   "label": "問題3",
+  "問題2": {
+   "label": "問題2",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「menyanyi」の意味の言葉は、どれですか。",
+     "q": "「menyampaikan, memberitahukan」の意味の言葉は、どれですか。",
      "choices": [
-      "歌う",
-      "牛乳",
-      "市民",
-      "くれる"
+      "警察",
+      "お礼",
+      "お祝い",
+      "伝える"
      ],
-     "answer": 0,
-     "explain": "歌う（うたう）",
-     "explain_id": "menyanyi"
+     "answer": 3,
+     "explain": "伝える（つたえる）",
+     "explain_id": "menyampaikan, memberitahukan"
+    }
+   ]
+  },
+  "問題3": {
+   "label": "問題3",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "和《わ》＿英＿",
+     "choices": [
+      "おく",
+      "うた",
+      "こう",
+      "えい"
+     ],
+     "answer": 3,
+     "explain": "和英（わえい）",
+     "explain_id": "Jepang-Inggris (kamus)　／　英：terkemuka, Inggris, pahlawan"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji ini",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "注",
+     "q": "やさしい ／　mudah, gampang",
      "choices": [
-      "ちゅ",
-      "ぢゅう",
-      "ちゅう",
-      "ちう"
+      "書しい",
+      "曇しい",
+      "易しい",
+      "最しい"
      ],
      "answer": 2,
-     "explain": "注（ちゅう）",
-     "explain_id": "menuang, memusatkan, catatan"
+     "explain": "易しい（やさしい）",
+     "explain_id": "mudah, gampang"
     }
    ]
   },

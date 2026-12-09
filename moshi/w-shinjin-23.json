@@ -81,16 +81,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿四季＿ の読み方は？",
+     "q": "＿これで着替えは終わりです＿ の読み方は？",
      "choices": [
-      "しぎ",
-      "しき",
-      "しっき",
-      "じき"
+      "これできがえはおわりです",
+      "これできかえはおわりです",
+      "こうれできがえはおわりです",
+      "これでぎがえはおわりです"
      ],
-     "answer": 1,
-     "explain": "四季（しき）",
-     "explain_id": "empat musim"
+     "answer": 0,
+     "explain": "これで着替えは終わりです（これできがえはおわりです）",
+     "explain_id": "Selesai ganti baju."
     }
    ]
   },
@@ -101,16 +101,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "そで ／　lengan baju",
+     "q": "おさえる ／　menahan, menekan",
      "choices": [
-      "袖",
-      "補",
-      "周",
-      "複"
+      "掃える",
+      "押える",
+      "摂える",
+      "奥える"
      ],
-     "answer": 0,
-     "explain": "袖（そで）",
-     "explain_id": "lengan baju"
+     "answer": 1,
+     "explain": "押える（おさえる）",
+     "explain_id": "menahan, menekan"
     }
    ]
   },
@@ -121,196 +121,196 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「bola, bulatan, koin」の意味の言葉は、どれですか。",
+     "q": "「ruam」の意味の言葉は、どれですか。",
      "choices": [
-      "日勤",
-      "効く",
-      "玉",
-      "絶滅"
+      "前腕",
+      "訴える",
+      "〜率",
+      "発疹"
      ],
-     "answer": 2,
-     "explain": "玉（たま）",
-     "explain_id": "bola, bulatan, koin"
+     "answer": 3,
+     "explain": "発疹（ほっしん）",
+     "explain_id": "ruam"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "name": "意味がいちばん近い言葉は？",
+   "inst": "だいたい同じ意味の言葉は、どれですか。",
+   "inst_id": "Kata yang paling dekat artinya",
    "items": [
     {
-     "q": "＿老＿人",
+     "q": "＿皮膚＿ とだいたい同じ意味の言葉は？",
      "choices": [
-      "ろう",
-      "だお",
-      "はら",
-      "ろうう"
+      "一晩",
+      "皮",
+      "幸い",
+      "針"
      ],
-     "answer": 0,
-     "explain": "老人（ろうじん）",
-     "explain_id": "orang tua, lansia　／　老：tua, menjadi tua, orang tua (lanjut usia)"
+     "answer": 1,
+     "explain": "皮膚",
+     "explain_id": "皮（kulit）"
     }
    ]
   },
   "問題5": {
    "label": "問題5",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
+   "name": "漢字の読み",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿補償＿ の読み方は？",
+     "q": "届",
      "choices": [
-      "ほしう",
-      "ぽしょう",
-      "ほしょう",
-      "ほしよう"
+      "どどく",
+      "とうどく",
+      "とどく",
+      "とどぐ"
      ],
      "answer": 2,
-     "explain": "補償（ほしょう）",
-     "explain_id": "kompensasi, ganti rugi"
+     "explain": "届",
+     "explain_id": "sampai, mengantarkan, melaporkan"
     }
    ]
   },
   "問題6": {
    "label": "問題6",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "きゃたつ ／　tangga lipat",
+     "q": "＿抵抗＿ の読み方は？",
      "choices": [
-      "脚章",
-      "脚立",
-      "脚童",
-      "脚律"
+      "ていこうう",
+      "でいこう",
+      "ていっこう",
+      "ていこう"
      ],
-     "answer": 1,
-     "explain": "脚立（きゃたつ）",
-     "explain_id": "tangga lipat"
+     "answer": 3,
+     "explain": "抵抗（ていこう）",
+     "explain_id": "perlawanan"
     }
    ]
   },
   "問題7": {
    "label": "問題7",
-   "name": "意味に合う言葉は？",
-   "inst": "つぎの意味の言葉は、どれですか。",
-   "inst_id": "Kata yang sesuai artinya",
-   "items": [
-    {
-     "q": "「keterlambatan」の意味の言葉は、どれですか。",
-     "choices": [
-      "遅れ",
-      "像",
-      "転倒",
-      "日勤"
-     ],
-     "answer": 0,
-     "explain": "遅れ（おくれ）",
-     "explain_id": "keterlambatan"
-    }
-   ]
-  },
-  "問題8": {
-   "label": "問題8",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "＿散＿る",
-     "choices": [
-      "ま",
-      "ふ",
-      "き",
-      "ち"
-     ],
-     "answer": 3,
-     "explain": "散る（ちる）",
-     "explain_id": "berguguran, tersebar　／　散：berserakan, tersebar, membubarkan"
-    }
-   ]
-  },
-  "問題9": {
-   "label": "問題9",
-   "name": "＿＿の言葉の読み方は？",
-   "inst": "＿＿の言葉の読み方は、どれですか。",
-   "inst_id": "Cara baca kata bergaris",
-   "items": [
-    {
-     "q": "＿排膿＿ の読み方は？",
-     "choices": [
-      "はいの",
-      "はいのうう",
-      "はいのう",
-      "ばいのう"
-     ],
-     "answer": 2,
-     "explain": "排膿（はいのう）",
-     "explain_id": "mengeluarkan nanah"
-    }
-   ]
-  },
-  "問題10": {
-   "label": "問題10",
    "name": "＿＿の言葉を漢字で書くと？",
    "inst": "つぎの言葉を漢字で書くと、どれですか。",
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "がく ／　jumlah uang, bingkai",
+     "q": "そで ／　lengan baju",
      "choices": [
-      "頂",
-      "額",
-      "頻",
-      "願"
+      "袖",
+      "習",
+      "収",
+      "拾"
      ],
-     "answer": 1,
-     "explain": "額（がく）",
-     "explain_id": "jumlah uang, bingkai"
+     "answer": 0,
+     "explain": "袖（そで）",
+     "explain_id": "lengan baju"
     }
    ]
   },
-  "問題11": {
-   "label": "問題11",
+  "問題8": {
+   "label": "問題8",
    "name": "意味に合う言葉は？",
    "inst": "つぎの意味の言葉は、どれですか。",
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「jalan, lintasan; oper (dalam permainan)」の意味の言葉は、どれですか。",
+     "q": "「usia」の意味の言葉は、どれですか。",
      "choices": [
-      "幸い",
-      "パス",
-      "携帯",
-      "群"
+      "年齢",
+      "髪の毛",
+      "前腕",
+      "水疱"
      ],
-     "answer": 1,
-     "explain": "パス（パス）",
-     "explain_id": "jalan, lintasan; oper (dalam permainan)"
+     "answer": 0,
+     "explain": "年齢（ねんれい）",
+     "explain_id": "usia"
     }
    ]
   },
-  "問題12": {
-   "label": "問題12",
+  "問題9": {
+   "label": "問題9",
+   "name": "漢字の読み（熟語の中で）",
+   "inst": "つぎの漢字の読み方は、どれですか。",
+   "inst_id": "Baca kanji bergaris",
+   "items": [
+    {
+     "q": "平＿静＿",
+     "choices": [
+      "せい",
+      "ぜい",
+      "てい",
+      "こん"
+     ],
+     "answer": 0,
+     "explain": "平静（へいせい）",
+     "explain_id": "tenang　／　静：tenang, sunyi"
+    }
+   ]
+  },
+  "問題10": {
+   "label": "問題10",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿順＿ の読み方は？",
+     "q": "＿とろみ剤＿ の読み方は？",
      "choices": [
-      "じゅん",
-      "じん",
-      "しゅん",
-      "じゅ"
+      "どろみざい",
+      "とろみざい",
+      "とろうみざい",
+      "とろみさい"
+     ],
+     "answer": 1,
+     "explain": "とろみ剤（とろみざい）",
+     "explain_id": "bahan pengental"
+    }
+   ]
+  },
+  "問題11": {
+   "label": "問題11",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "さいしゅう ／　pengumpulan",
+     "choices": [
+      "採周",
+      "折集",
+      "採集",
+      "授集"
+     ],
+     "answer": 2,
+     "explain": "採集（さいしゅう）",
+     "explain_id": "pengumpulan"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "意味に合う言葉は？",
+   "inst": "つぎの意味の言葉は、どれですか。",
+   "inst_id": "Kata yang sesuai artinya",
+   "items": [
+    {
+     "q": "「persen」の意味の言葉は、どれですか。",
+     "choices": [
+      "パーセント",
+      "身体拘束",
+      "脱衣行為",
+      "アームレスト"
      ],
      "answer": 0,
-     "explain": "順（じゅん）",
-     "explain_id": "urutan, giliran"
+     "explain": "パーセント（パーセント）",
+     "explain_id": "persen"
     }
    ]
   },

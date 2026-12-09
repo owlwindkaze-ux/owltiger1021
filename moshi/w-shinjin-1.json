@@ -83,16 +83,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿出す＿ の読み方は？",
+     "q": "＿時代＿ の読み方は？",
      "choices": [
-      "だず",
-      "たす",
-      "だっす",
-      "だす"
+      "じだい",
+      "おかね",
+      "じたい",
+      "しだい"
      ],
-     "answer": 3,
-     "explain": "出す（だす）",
-     "explain_id": "mengeluarkan, menyerahkan"
+     "answer": 0,
+     "explain": "時代（じだい）",
+     "explain_id": "zaman, era, periode"
     }
    ]
   },
@@ -103,16 +103,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "ここのか ／　sembilan hari, tanggal sembilan",
+     "q": "いちにち ／　satu hari",
      "choices": [
-      "究日",
-      "九曇",
-      "求日",
-      "九日"
+      "不日",
+      "一易",
+      "一日",
+      "一暮"
      ],
-     "answer": 3,
-     "explain": "九日（ここのか）",
-     "explain_id": "sembilan hari, tanggal sembilan"
+     "answer": 2,
+     "explain": "一日（いちにち）",
+     "explain_id": "satu hari"
     }
    ]
   },
@@ -123,36 +123,36 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「kemarin lusa」の意味の言葉は、どれですか。",
+     "q": "「toilet, kamar kecil」の意味の言葉は、どれですか。",
      "choices": [
-      "二十日",
-      "一昨日",
-      "会話",
-      "意見"
+      "こちら",
+      "お手洗い",
+      "高校生",
+      "ご主人"
      ],
      "answer": 1,
-     "explain": "一昨日（おととい）",
-     "explain_id": "kemarin lusa"
+     "explain": "お手洗い（おてあらい）",
+     "explain_id": "toilet, kamar kecil"
     }
    ]
   },
   "問題4": {
    "label": "問題4",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "船《せん》＿長＿",
+     "q": "金",
      "choices": [
-      "ぢょう",
-      "ちう",
-      "ちょう",
-      "ちょうう"
+      "かね",
+      "たい",
+      "こう",
+      "がね"
      ],
-     "answer": 2,
-     "explain": "船長（せんちょう）",
-     "explain_id": "kapten kapal　／　長：panjang, kepala, pemimpin"
+     "answer": 0,
+     "explain": "金（かね）",
+     "explain_id": "logam, emas, uang"
     }
    ]
   },

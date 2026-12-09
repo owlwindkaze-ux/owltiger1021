@@ -79,16 +79,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿訴え＿ の読み方は？",
+     "q": "＿湾＿ の読み方は？",
      "choices": [
-      "りく",
-      "うったえ",
-      "うたえ",
-      "うっだえ"
+      "ひひょう",
+      "わん",
+      "はか",
+      "ほり"
      ],
      "answer": 1,
-     "explain": "訴え（うったえ）",
-     "explain_id": "keluhan; penyampaian"
+     "explain": "湾（わん）",
+     "explain_id": "teluk"
     }
    ]
   },
@@ -99,16 +99,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "わく ／　muncul, mendidih",
+     "q": "へい ／　tembok, pagar",
      "choices": [
-      "湧く",
-      "版",
-      "腐る",
-      "住民票"
+      "枠",
+      "仏",
+      "塀",
+      "秒"
      ],
-     "answer": 0,
-     "explain": "湧く（わく）",
-     "explain_id": "muncul, mendidih"
+     "answer": 2,
+     "explain": "塀（へい）",
+     "explain_id": "tembok, pagar"
     }
    ]
   },
@@ -119,16 +119,16 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「papan」の意味の言葉は、どれですか。",
+     "q": "「kulit」の意味の言葉は、どれですか。",
      "choices": [
-      "碗",
-      "挿肛",
-      "板",
-      "と"
+      "埃",
+      "印鑑",
+      "肌",
+      "碗"
      ],
      "answer": 2,
-     "explain": "板（いた）",
-     "explain_id": "papan"
+     "explain": "肌（はだ）",
+     "explain_id": "kulit"
     }
    ]
   },
@@ -139,16 +139,16 @@
    "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "恥",
+     "q": "髪",
      "choices": [
-      "か",
-      "ふ",
-      "ほ",
-      "ち"
+      "ねむ",
+      "かみ",
+      "こわ",
+      "がみ"
      ],
-     "answer": 3,
-     "explain": "恥",
-     "explain_id": "malu, aib, pemalu"
+     "answer": 1,
+     "explain": "髪（かみ）",
+     "explain_id": "rambut (kepala), rambut kepala"
     }
    ]
   },
@@ -159,16 +159,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿贅沢＿ の読み方は？",
+     "q": "＿輪＿ の読み方は？",
      "choices": [
-      "ぜいったく",
-      "ぜいたっく",
-      "ぜいたく",
-      "せいたく"
+      "おかゆ",
+      "つゆ",
+      "わ",
+      "じょくそう"
      ],
      "answer": 2,
-     "explain": "贅沢（ぜいたく）",
-     "explain_id": "mewah, kemewahan"
+     "explain": "輪（わ）",
+     "explain_id": "lingkaran, cincin"
     }
    ]
   },
@@ -179,16 +179,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "なみ ／　biasa, sedang",
+     "q": "かみなり ／　petir, guntur",
      "choices": [
-      "閉",
-      "並",
-      "兵",
-      "不"
+      "騙す",
+      "午睡",
+      "濃い",
+      "雷"
      ],
-     "answer": 1,
-     "explain": "並（なみ）",
-     "explain_id": "biasa, sedang"
+     "answer": 3,
+     "explain": "雷（かみなり）",
+     "explain_id": "petir, guntur"
     }
    ]
   },
@@ -199,56 +199,56 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「embun」の意味の言葉は、どれですか。",
+     "q": "「musim hujan」の意味の言葉は、どれですか。",
      "choices": [
-      "描く",
-      "露",
-      "暫く",
-      "午睡"
+      "罰する",
+      "踵",
+      "梅雨",
+      "辺り"
      ],
-     "answer": 1,
-     "explain": "露（つゆ）",
-     "explain_id": "embun"
+     "answer": 2,
+     "explain": "梅雨（つゆ）",
+     "explain_id": "musim hujan"
     }
    ]
   },
   "問題8": {
    "label": "問題8",
-   "name": "漢字の読み（熟語の中で）",
+   "name": "漢字の読み",
    "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
+   "inst_id": "Baca kanji ini",
    "items": [
     {
-     "q": "＿寒＿い",
+     "q": "煙",
      "choices": [
-      "ざむ",
-      "さむ",
-      "しょ",
-      "けむ"
+      "けむり",
+      "いただ",
+      "げむり",
+      "びょう"
      ],
-     "answer": 1,
-     "explain": "寒い（さむい）",
-     "explain_id": "dingin (cuaca)　／　寒：dingin"
+     "answer": 0,
+     "explain": "煙（けむり）",
+     "explain_id": "asap"
     }
    ]
   },
   "問題9": {
    "label": "問題9",
-   "name": "＿＿の言葉を漢字で書くと？",
-   "inst": "つぎの言葉を漢字で書くと、どれですか。",
-   "inst_id": "Penulisan kanji yang benar",
+   "name": "＿＿の言葉の読み方は？",
+   "inst": "＿＿の言葉の読み方は、どれですか。",
+   "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "ゆたか ／　berlimpah, kaya, makmur",
+     "q": "＿濃い＿ の読み方は？",
      "choices": [
-      "飽か",
-      "豊か",
-      "訪か",
-      "放か"
+      "りく",
+      "こい",
+      "こうい",
+      "ごい"
      ],
      "answer": 1,
-     "explain": "豊か（ゆたか）",
-     "explain_id": "berlimpah, kaya, makmur"
+     "explain": "濃い（こい）",
+     "explain_id": "pekat, kental, tebal"
     }
    ]
   },
@@ -259,56 +259,56 @@
    "inst_id": "Kata yang sesuai artinya",
    "items": [
     {
-     "q": "「penjualan」の意味の言葉は、どれですか。",
+     "q": "「mengubur, mengisi (kekosongan)」の意味の言葉は、どれですか。",
      "choices": [
-      "綿",
-      "販売",
-      "髭剃り",
-      "住民票"
+      "埋める",
+      "施設長",
+      "溜める",
+      "湧く"
      ],
-     "answer": 1,
-     "explain": "販売（はんばい）",
-     "explain_id": "penjualan"
+     "answer": 0,
+     "explain": "埋める（うめる）",
+     "explain_id": "mengubur, mengisi (kekosongan)"
     }
    ]
   },
   "問題11": {
    "label": "問題11",
-   "name": "漢字の読み（熟語の中で）",
-   "inst": "つぎの漢字の読み方は、どれですか。",
-   "inst_id": "Baca kanji bergaris",
-   "items": [
-    {
-     "q": "睡《すい》＿眠＿",
-     "choices": [
-      "ばん",
-      "えら",
-      "ぼう",
-      "みん"
-     ],
-     "answer": 3,
-     "explain": "睡眠（すいみん）",
-     "explain_id": "tidur　／　眠：tidur, meninggal, mengantuk"
-    }
-   ]
-  },
-  "問題12": {
-   "label": "問題12",
    "name": "＿＿の言葉の読み方は？",
    "inst": "＿＿の言葉の読み方は、どれですか。",
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿販売＿ の読み方は？",
+     "q": "＿秒＿ の読み方は？",
      "choices": [
-      "はばい",
-      "ばんばい",
-      "はんばい",
-      "ぱんばい"
+      "びょ",
+      "びょう",
+      "ひょう",
+      "びょうう"
      ],
-     "answer": 2,
-     "explain": "販売（はんばい）",
-     "explain_id": "penjualan"
+     "answer": 1,
+     "explain": "秒（びょう）",
+     "explain_id": "detik"
+    }
+   ]
+  },
+  "問題12": {
+   "label": "問題12",
+   "name": "＿＿の言葉を漢字で書くと？",
+   "inst": "つぎの言葉を漢字で書くと、どれですか。",
+   "inst_id": "Penulisan kanji yang benar",
+   "items": [
+    {
+     "q": "ただ ／　hanya, semata, sekadar",
+     "choices": [
+      "批評",
+      "塀",
+      "贅沢",
+      "唯"
+     ],
+     "answer": 3,
+     "explain": "唯（ただ）",
+     "explain_id": "hanya, semata, sekadar"
     }
    ]
   },
