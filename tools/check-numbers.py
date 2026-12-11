@@ -448,6 +448,30 @@ if _g != _all:
     bad.append('介護・記録・現場の語が 第7〜28週に %d語しか ありません（ぜんぶで %d語）'
                % (_g, _all))
 
+# ── 研修の手引きが 数を 手で書いていないか（2026-12-11・SPEC 2.6-z104）──
+# 持ち主に「仕事で聞こえた言葉を1日1つメモ」の 使い方を 聞かれて 開いたら、
+# `tools/howto/kensyu.js`（職員用の 研修の手引き）が **12月8日からの
+# 変更に 追いついていなかった**（第1期1〜4週・1日15分・N3 1,000語を18週で…）。
+# **全部 手で 書いてあった。**数える形に 直したので、戻っていないか 見る。
+print()
+print('■ 研修の手引き（kensyu.js）')
+_ks = io.open(R + 'tools/howto/kensyu.js', encoding='utf-8').read()
+if 'function stat(' not in _ks:
+    bad.append('tools/howto/kensyu.js に stat() が ありません（数を 数える所）')
+for _m in re.finditer(r"min:\s*'1日\s*\d+\s*(?:時間|分)", _ks):
+    bad.append('tools/howto/kensyu.js：期の 時間が 直に 書いてあります「%s」'
+               '── stat() で 数えてください' % _m.group(0))
+# 期の 区切りが gen.js と そろっているか
+_gj = io.open(R + 'tools/hani/gen.js', encoding='utf-8').read()
+_g = re.search(r"const PHASE = w => w<=(\d+) \? '[^']+' : w<=(\d+)", _gj)
+_k = re.findall(r'\{ from:(\d+), to:(\d+),', _ks)
+if _g and len(_k) >= 2:
+    if (_k[0][1], _k[1][1]) != (_g.group(1), _g.group(2)):
+        bad.append('研修の手引きの 期（〜%s週・〜%s週）が 学習範囲表（〜%s週・〜%s週）と ちがいます'
+                   % (_k[0][1], _k[1][1], _g.group(1), _g.group(2)))
+    else:
+        print('   期の区切り 第1〜%s週／〜%s週 … 学習範囲表と 同じ' % (_k[0][1], _k[1][1]))
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)
