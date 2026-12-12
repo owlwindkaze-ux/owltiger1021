@@ -9,6 +9,40 @@ const R = s => withRuby(esc(s))
   .replace(/&lt;br\s*\/?&gt;/g, '<br>');
 const ID = s => `<span class="id">${esc(s)}</span>`;
 
+/* ---- 1日の 時間は **データから 数える**（2026-12-12・SPEC 2.6-z105）----
+   持ち主に「古いまま取り残されている紙がないか」と言われて 点検したところ、
+   この紙にも 古い数が 残っていた ──「日本語は 1日15分だけ」
+   「N4の 語彙648語・文型121項目」「3月末〜 100日コース 第1〜4週」。
+   さらに「12月〜2月は 家で しなくて よいです」「3月〜7月は 寝る前に 15分」も、
+   いまの 量では **収まらない**（家で 34分／66分 かかる）。
+   率は gen.js・kensyu.js と 同じ（SPEC 2.6-z100〜z102）。 */
+const RT = __dirname + '/../../';
+const JJ = f => JSON.parse(fs.readFileSync(RT + f, 'utf8'));
+const _KW = JJ('kanji-weeks.json').courses.shinjin;
+const _GW = JJ('bunpo/weeks.json').courses.shinjin.weeks;
+const _VL = {}; ['n5','n4','n3','kaigo','kiroku','genba'].forEach(f =>
+  JJ('vocab-' + f + '.json').words.forEach(w => { _VL[w.word] = w.level; }));
+const _KL = {}; JJ('kanji-data.json').kanji.forEach(c => { _KL[c.character] = c.level; });
+const _GL = {}; ['n4','n3'].forEach(l =>
+  JJ('bunpo/grammar-' + l + '.json').grammar.forEach(g => { _GL[g.id] = g.level; }));
+const _M = { rev:{w:1.0,k:1.5,g:2.5}, nw:{w:2.5,k:3.0,g:5.0}, dkRev:5, dkNew:8, ch:3 };
+const _rev = lv => lv === 'N5' || lv === 'N4';
+/** 第a〜b週を ならした 1日の 分 */
+function mins(a, b){
+  let m = 0;
+  for (let w = a; w <= b; w++){
+    (_KW.vocab[w]||[]).forEach(x => { m += (_rev(_VL[x]) ? _M.rev : _M.nw).w; });
+    (_KW.kanji[w]||[]).forEach(x => { m += (_rev(_KL[x]) ? _M.rev : _M.nw).k; });
+    (_GW[w]||[]).forEach(x => { m += (_rev(_GL[(x&&x.id)||x]) ? _M.rev : _M.nw).g; });
+    (_KW.dokkai[w]||[]).forEach(x => { m += _rev(x.level) ? _M.dkRev : _M.dkNew; });
+    m += (_KW.choukai[w]||[]).length * _M.ch;
+  }
+  return Math.round(m / (b - a + 1) / 5);
+}
+const BENKYO = 40;                               /* 勉強会の 分 */
+const M1 = mins(1,6), M2 = mins(7,16), M3 = mins(17,28);
+const ie = m => Math.max(0, m - BENKYO);         /* 家で する 分 */
+
 const css = `
 body{margin:0;font-family:"IPAPGothic","IPAGothic","WenQuanYi Zen Hei",sans-serif;color:#1b2733;font-size:10.5pt;line-height:1.95}
 .pg{page-break-before:always}.pg:first-child{page-break-before:auto}
@@ -102,12 +136,15 @@ ${ID('Belajar dipusatkan pada sesi belajar di tempat kerja. Shift siang: 08.45�
 </div>
 <table>
 <tr><th style="width:20%">${R('いつ')}</th><th style="width:18%">${R('勤務')}</th><th style="width:30%">${R('職場の 勉強会')}</th><th>${R('家で する こと')}</th></tr>
-<tr><td>${R('12月〜2月')}</td><td>${R('日勤')}</td>
+<tr><td>${R('12月〜1月なかば')}</td><td>${R('日勤')}</td>
 <td>${R('<b>8時45分〜9時25分</b><br>（出勤の 前、40分）')}</td>
-<td>${R('<b>しなくて よいです</b>。その日の 分は 勉強会で おわります。')}</td></tr>
+<td>${R('寝る前に <b>' + ie(M1) + '分</b>。おさらいの 時期なので いちばん 軽いです。')}</td></tr>
+<tr><td>${R('1月18日〜3月')}</td><td>${R('日勤')}</td>
+<td>${R('<b>8時45分〜9時25分</b><br>（出勤の 前、40分）')}</td>
+<td>${R('寝る前に <b>' + ie(M2) + '分</b>。N3に 入るので ふえます。')}</td></tr>
 <tr><td>${R('3月〜7月')}</td><td>${R('日勤')}</td>
 <td>${R('<b>8時45分〜9時25分</b><br>（出勤の 前、40分）')}</td>
-<td>${R('寝る前に <b>15分</b>。語彙の カードを 回します。')}</td></tr>
+<td>${R('寝る前に <b>' + ie(M3) + '分</b>。語彙の カードを 回します。')}</td></tr>
 <tr><td>${R('3月〜7月')}</td><td>${R('早出（7時30分〜16時30分）')}</td>
 <td>${R('<b>16時45分〜17時30分</b><br>（仕事の あと、45分）')}</td>
 <td>${R('朝は <b>何も しなくて よいです</b>。夜は <b>15分</b>。ねむければ しなくても よいです。')}</td></tr>
@@ -165,11 +202,11 @@ ${ID('Tulis kanji yang tidak terbaca dengan jari untuk mencarinya.')}</td></tr>
 <h2>${R('⑤ 7か月の 流れ')}</h2>
 <table>
 <tr><th style="width:16%">${R('いつ')}</th><th style="width:34%">${R('すること')}</th><th>${R('その月の おわりに')}</th></tr>
-<tr><td>12月</td><td>${R('日本の 生活と 仕事に 慣れる。日本語は 1日15分だけ。')}</td><td>${R('診断テスト（第1回）')}</td></tr>
-<tr><td>1月</td><td>${R('N4の 弱いところを うめる。')}</td><td>${R('N4の 語彙648語・文型121項目')}</td></tr>
-<tr><td>2月</td><td>${R('N4を 仕上げる。ここまでで 土台が できます。')}</td><td>${R('N4を すべて「覚えた」に')}</td></tr>
-<tr><td>3月</td><td>${R('力を 測り直して、N3に 切りかえる。折り返しです。<b>この月から 早出に 入ります。</b>')}</td><td>${R('診断テスト（第2回）')}</td></tr>
-<tr><td>${R('3月末〜')}</td><td>${R('100日コースを 始める。ここから 毎日 やることが 決まります。')}</td><td>${R('100日コース 第1〜4週')}</td></tr>
+<tr><td>12月</td><td>${R('日本の 生活と 仕事に 慣れる。<b>N5・N4の おさらい</b>です。新しく 覚えるのでは なく、思い出します。')}</td><td>${R('診断テスト（第1回）')}</td></tr>
+<tr><td>${R('1月なかば まで')}</td><td>${R('N5・N4の おさらいを 終える（第6週）。<b>介護の 言葉は まだ 出ません。</b>')}</td><td>${R('N5・N4の 漢字246字・語彙1,356語・文型122項目')}</td></tr>
+<tr><td>${R('1月18日〜')}</td><td>${R('<b>N3に 切りかえる（第7週）。</b>ここから 介護・記録・現場の 言葉も 出ます。読解は 時間を 計り始めます。')}</td><td>${R('N3の 漢字・語彙・文型を 始める')}</td></tr>
+<tr><td>${R('2月・3月')}</td><td>${R('N3を 進める。<b>3月から 早出に 入ります。</b>')}</td><td>${R('診断テスト（第2回）')}</td></tr>
+<tr><td>${R('3月末〜')}</td><td>${R('100日コースを 始める（第17週・3月29日から）。ここから 毎日 やることが 決まります。')}</td><td>${R('100日コース 第1〜4週')}</td></tr>
 <tr><td>5月</td><td>${R('読解の 速さを 上げる。落ちる人の ほとんどが 読解です。')}</td><td>${R('100日コース 第5〜9週')}</td></tr>
 <tr><td>6月</td><td>${R('本番の 形に 体を 慣らす。新しい 教材は もう 増やしません。')}</td><td>${R('100日コース 第10〜13週')}</td></tr>
 <tr><td>7月</td><td>${R('直前。増やさず、取り出しやすく する。')}</td><td>${R('100日コース 第14週 → 受験')}</td></tr>
