@@ -472,6 +472,55 @@ if _g and len(_k) >= 2:
     else:
         print('   期の区切り 第1〜%s週／〜%s週 … 学習範囲表と 同じ' % (_k[0][1], _k[1][1]))
 
+# ── 100日コースの 週が 実在するか（2026-12-12・SPEC 2.6-z105）──
+# z101 で 期の区切りを 16→10 に したとき、第11〜30週を 100日コースに して
+# しまい、紙に **100日コース 第15〜20週**と 印刷されていた。
+# `n3.html` の WEEKS は **第1〜14週まで**で、第15週から先は 存在しない。
+print()
+print('■ 100日コースの 週')
+_n3 = io.open(R + 'n3.html', encoding='utf-8').read()
+_i = _n3.find('WEEKS = {')
+_mx = 0
+if _i >= 0:
+    try:
+        _d = json.loads(_n3[_i + len('WEEKS = '):_n3.index('};', _i) + 1])
+        _mx = max(int(k) for k in _d)
+    except Exception:
+        pass
+if not _mx:
+    bad.append('n3.html の WEEKS が 読めません（100日コースの 週数が 分からない）')
+else:
+    _gj2 = io.open(R + 'tools/hani/gen.js', encoding='utf-8').read()
+    _m = re.search(r"'100日コース 第'\s*\+\s*\(w-(\d+)\)", _gj2)
+    if not _m:
+        bad.append('tools/hani/gen.js に 100日コースの 起点が 見あたりません')
+    else:
+        _start = int(_m.group(1))
+        _last = 30 - _start                      # 第30週で 何週目に なるか
+        print('   n3.html に %d週ぶん ／ 紙は 第%d週まで 出る' % (_mx, _last))
+        if _last > _mx:
+            bad.append('100日コースは %d週しか 無いのに、紙には 第%d週まで 出ます'
+                       '（tools/hani/gen.js の 起点 w-%d）' % (_mx, _last, _start))
+
+# ── 使い方の案内（A4 1枚）が 数を 手で書いていないか（2026-12-12・z105）──
+# 持ち主から「古いまま取り残されている紙がないか、一度まとめて点検して
+# ください」。点検したら **この1枚が いちばん 古かった**（2026年9月のまま）。
+#   漢字746字→1,144字 ／ 言葉4,559語→6,667語 ／ 文型376→558項目
+#   読解45本98問→80本224問 ／ 聴解48問→143問
+# **作り手が 無く、手で 書いてあった。**tools/annai.py を 作って 数える形に した。
+print()
+print('■ 使い方の案内（A4 1枚）')
+_ap = R + 'tools/annai.py'
+if not os.path.exists(_ap):
+    bad.append('tools/annai.py が ありません（使い方の案内を 数える道具）')
+else:
+    _a = io.open(_ap, encoding='utf-8').read()
+    if 'overview.gather' not in _a:
+        bad.append('tools/annai.py が overview.gather() を 使っていません（数を 二重に 持たない）')
+    for _m in re.finditer(r"'(漢字|言葉|文型)\s*[0-9,]{3,}", _a):
+        bad.append('tools/annai.py に 数が 直に 書いてあります「%s」' % _m.group(0))
+    print('   overview.gather() から 数えている')
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)
