@@ -521,6 +521,31 @@ else:
         bad.append('tools/annai.py に 数が 直に 書いてあります「%s」' % _m.group(0))
     print('   overview.gather() から 数えている')
 
+# ── なりたち（2026-12-15・SPEC 2.6-z106）──────────────
+# 持ち主から「解り難い語彙や熟語、文型を詳しく説明してくれるメニューを
+# 作りたい」。**データを 1字も 足さずに 出せるもの**から 始めた。
+# 漢字データの 字ごとの意味を つないで 熟語の意味を 見せる。
+# 画面が これを 落としていないか、何語に 出るかを 見る。
+print()
+print('■ なりたち（熟語の 字の意味を つなぐ）')
+_kh = io.open(R + 'kanji.html', encoding='utf-8').read()
+for _need, _what in [('function showNari', 'showNari()'),
+                     ("id=\"vmNari\"", 'vmNari の 入れもの'),
+                     ('showNari(w);', 'カードを 開いたときの 呼び出し')]:
+    if _need not in _kh:
+        bad.append('kanji.html に %s が ありません（なりたちが 出なくなります）' % _what)
+_kch = {c['character'] for c in json.load(io.open(R + 'kanji-data.json', encoding='utf-8'))['kanji']}
+_n = 0
+for _w in json.load(io.open(R + 'vocab-data.json', encoding='utf-8'))['words']:
+    _cs = [c for c in _w['word'] if '\u4e00' <= c <= '\u9fff']
+    if len(_cs) >= 2 and all(c in _kch for c in _cs):
+        _n += 1
+print('   出せる語 %s語' % format(_n, ','))
+# 漢字データが やせると 出なくなるので、下限を 置く
+if _n < 3000:
+    bad.append('なりたちが 出せる語が %d語に 減りました（前は 3,169語）。'
+               '漢字データが やせていないか 見てください' % _n)
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)
