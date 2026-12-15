@@ -51,7 +51,8 @@
    "kanji": [
     "会"
    ],
-   "meaning_id": "bertemu"
+   "meaning_id": "bertemu",
+   "meaning_ja": "人と 顔を 合わせることです。"
   },
   {
    "word": "青",
@@ -81,7 +82,8 @@
    "kanji": [
     "赤"
    ],
-   "meaning_id": "merah"
+   "meaning_id": "merah",
+   "meaning_ja": "血のような 色です。"
   },
   {
    "word": "赤い",
@@ -91,7 +93,8 @@
    "kanji": [
     "赤"
    ],
-   "meaning_id": "merah"
+   "meaning_id": "merah",
+   "meaning_ja": "血のような 色の ことです。"
   },
   {
    "word": "明るい",
@@ -132,7 +135,8 @@
      "sur": "開き",
      "sread": "ひらき"
     }
-   ]
+   ],
+   "meaning_ja": "しまっていた ものが、あくことです。"
   },
   {
    "word": "開ける",
@@ -142,7 +146,8 @@
    "kanji": [
     "開"
    ],
-   "meaning_id": "membuka"
+   "meaning_id": "membuka",
+   "meaning_ja": "しまっている ものを、あけることです。"
   },
   {
    "word": "上げる",
@@ -163,7 +168,8 @@
    "kanji": [
     "朝"
    ],
-   "meaning_id": "pagi"
+   "meaning_id": "pagi",
+   "meaning_ja": "日が のぼる ころから 昼までです。"
   },
   {
    "word": "朝御飯",
@@ -175,7 +181,8 @@
     "御",
     "飯"
    ],
-   "meaning_id": "sarapan"
+   "meaning_id": "sarapan",
+   "meaning_ja": "朝に 食べる ごはんです。"
   },
   {
    "word": "明後日",
@@ -187,7 +194,8 @@
     "後",
     "日"
    ],
-   "meaning_id": "lusa"
+   "meaning_id": "lusa",
+   "meaning_ja": "あしたの つぎの 日です。"
   },
   {
    "word": "足; 脚",
@@ -198,7 +206,8 @@
     "足",
     "脚"
    ],
-   "meaning_id": "kaki"
+   "meaning_id": "kaki",
+   "meaning_ja": "体の、歩くときに つかう ところです。"
   },
   {
    "word": "明日",
@@ -209,7 +218,8 @@
     "明",
     "日"
    ],
-   "meaning_id": "besok"
+   "meaning_id": "besok",
+   "meaning_ja": "きょうの つぎの 日です。"
   },
   {
    "word": "遊ぶ",
@@ -219,7 +229,8 @@
    "kanji": [
     "遊"
    ],
-   "meaning_id": "bermain, menghabiskan waktu"
+   "meaning_id": "bermain, menghabiskan waktu",
+   "meaning_ja": "楽しむために 時間を すごすことです。"
   },
   {
    "word": "暖かい",
@@ -340,7 +351,8 @@
    "kanji": [
     "危"
    ],
-   "meaning_id": "berbahaya"
+   "meaning_id": "berbahaya",
+   "meaning_ja": "けがを しそうで、あぶないことです。"
   },
   {
    "word": "甘い",
@@ -360,7 +372,8 @@
    "kanji": [
     "余"
    ],
-   "meaning_id": "tidak terlalu, sisa"
+   "meaning_id": "tidak terlalu, sisa",
+   "meaning_ja": "あまり、それほど ということです。のこりの ことも 言います。"
   },
   {
    "word": "雨",
@@ -401,7 +414,8 @@
    "kanji": [
     "在"
    ],
-   "meaning_id": "ada, berada (benda mati)"
+   "meaning_id": "ada, berada (benda mati)",
+   "meaning_ja": "ものが そこに あることです。"
   },
   {
    "word": "有る",
@@ -432,7 +446,8 @@
    "kanji": [
     "言"
    ],
-   "meaning_id": "mengatakan, berkata"
+   "meaning_id": "mengatakan, berkata",
+   "meaning_ja": "言葉を 声に 出すことです。"
   },
   {
    "word": "家",
@@ -474,7 +489,8 @@
     "医",
     "者"
    ],
-   "meaning_id": "dokter"
+   "meaning_id": "dokter",
+   "meaning_ja": "病気を 見て なおす 人です。"
   },
   {
    "word": "椅子",
@@ -485,7 +501,8 @@
     "椅",
     "子"
    ],
-   "meaning_id": "kursi"
+   "meaning_id": "kursi",
+   "meaning_ja": "すわる ための どうぐです。"
   },
   {
    "word": "忙しい",
@@ -562,7 +579,8 @@
     "五",
     "日"
    ],
-   "meaning_id": "lima hari, tanggal lima"
+   "meaning_id": "lima hari, tanggal lima",
+   "meaning_ja": "五つの 日や、月の 5日です。"
   },
   {
    "word": "一緒",
@@ -604,7 +622,8 @@
    "kanji": [
     "今"
    ],
-   "meaning_id": "sekarang"
+   "meaning_id": "sekarang",
+   "meaning_ja": "いまの ときです。"
   },
   {
    "word": "意味",
@@ -636,7 +655,8 @@
    "kanji": [
     "嫌"
    ],
-   "meaning_id": "tidak suka, tidak enak"
+   "meaning_id": "tidak suka, tidak enak",
+   "meaning_ja": "したくない ことです。"
   },
   {
    "word": "入口",
@@ -668,7 +688,8 @@
      "sur": "居り",
      "sread": "おり"
     }
-   ]
+   ],
+   "meaning_ja": "人や 動物が そこに いることです。"
   },
   {
    "word": "要る",
@@ -678,7 +699,8 @@
    "kanji": [
     "要"
    ],
-   "meaning_id": "perlu, membutuhkan"
+   "meaning_id": "perlu, membutuhkan",
+   "meaning_ja": "それが 必要だ ということです。"
   },
   {
    "word": "入れる",
@@ -773,7 +795,8 @@
    "kanji": [
     "生"
    ],
-   "meaning_id": "lahir"
+   "meaning_id": "lahir",
+   "meaning_ja": "この世に 出てくることです。"
   },
   {
    "word": "海",
@@ -849,7 +872,8 @@
     "英",
     "語"
    ],
-   "meaning_id": "bahasa Inggris"
+   "meaning_id": "bahasa Inggris",
+   "meaning_ja": "イギリスや アメリカの 言葉です。"
   },
   {
    "word": "駅",
@@ -893,7 +917,8 @@
     "美",
     "味"
    ],
-   "meaning_id": "enak, lezat"
+   "meaning_id": "enak, lezat",
+   "meaning_ja": "食べて おいしいと 感じることです。"
   },
   {
    "word": "多い",
@@ -937,7 +962,8 @@
     "大",
     "勢"
    ],
-   "meaning_id": "banyak orang"
+   "meaning_id": "banyak orang",
+   "meaning_ja": "人が たくさん いることです。"
   },
   {
    "word": "お母さん",
@@ -947,7 +973,8 @@
    "kanji": [
     "母"
    ],
-   "meaning_id": "ibu"
+   "meaning_id": "ibu",
+   "meaning_ja": "ほかの 人の 母を よぶ 言い方です。"
   },
   {
    "word": "お菓子",
@@ -958,7 +985,8 @@
     "菓",
     "子"
    ],
-   "meaning_id": "kue, camilan manis"
+   "meaning_id": "kue, camilan manis",
+   "meaning_ja": "あまい 食べ物です。"
   },
   {
    "word": "お金",
@@ -968,7 +996,8 @@
    "kanji": [
     "金"
    ],
-   "meaning_id": "uang"
+   "meaning_id": "uang",
+   "meaning_ja": "ものを 買う ときに はらう ものです。"
   },
   {
    "word": "起きる",
@@ -989,7 +1018,8 @@
    "kanji": [
     "置"
    ],
-   "meaning_id": "meletakkan, menaruh"
+   "meaning_id": "meletakkan, menaruh",
+   "meaning_ja": "ものを ある ところに すえることです。"
   },
   {
    "word": "奥さん",
@@ -1126,7 +1156,8 @@
     "男",
     "子"
    ],
-   "meaning_id": "anak laki-laki"
+   "meaning_id": "anak laki-laki",
+   "meaning_ja": "おとこの 子どもです。"
   },
   {
    "word": "一昨日",
@@ -1138,7 +1169,8 @@
     "昨",
     "日"
    ],
-   "meaning_id": "kemarin lusa"
+   "meaning_id": "kemarin lusa",
+   "meaning_ja": "きのうの 前の 日です。"
   },
   {
    "word": "大人",
@@ -1171,7 +1203,8 @@
    "kanji": [
     "同"
    ],
-   "meaning_id": "sama, identik"
+   "meaning_id": "sama, identik",
+   "meaning_ja": "ちがいが ないことです。"
   },
   {
    "word": "お兄さん",
@@ -1215,7 +1248,8 @@
     "風",
     "呂"
    ],
-   "meaning_id": "mandi berendam, kamar mandi"
+   "meaning_id": "mandi berendam, kamar mandi",
+   "meaning_ja": "体を あらって あたたまる ところです。"
   },
   {
    "word": "お弁当",
@@ -1226,7 +1260,8 @@
     "弁",
     "当"
    ],
-   "meaning_id": "bekal makan siang"
+   "meaning_id": "bekal makan siang",
+   "meaning_ja": "持って いって 食べる、はこに 入れた ごはんです。"
   },
   {
    "word": "覚える",
@@ -1236,7 +1271,8 @@
    "kanji": [
     "覚"
    ],
-   "meaning_id": "mengingat, mempelajari, menghafal"
+   "meaning_id": "mengingat, mempelajari, menghafal",
+   "meaning_ja": "わすれないように、頭に 入れることです。"
   },
   {
    "word": "重い",
@@ -1258,7 +1294,8 @@
     "面",
     "白"
    ],
-   "meaning_id": "menarik, lucu"
+   "meaning_id": "menarik, lucu",
+   "meaning_ja": "楽しくて、心が ひかれることです。"
   },
   {
    "word": "泳ぐ",
@@ -1288,7 +1325,8 @@
    "kanji": [
     "終"
    ],
-   "meaning_id": "selesai, berakhir"
+   "meaning_id": "selesai, berakhir",
+   "meaning_ja": "そのことが おわることです。"
   },
   {
    "word": "音楽",
@@ -1299,7 +1337,8 @@
     "音",
     "楽"
    ],
-   "meaning_id": "musik"
+   "meaning_id": "musik",
+   "meaning_ja": "音で 気持ちを あらわす ものです。"
   },
   {
    "word": "女",
@@ -1320,7 +1359,8 @@
     "女",
     "子"
    ],
-   "meaning_id": "anak perempuan"
+   "meaning_id": "anak perempuan",
+   "meaning_ja": "おんなの 子どもです。"
   },
   {
    "word": "～回",
@@ -1332,7 +1372,8 @@
    ],
    "meaning_id": "kali (hitungan)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "回数を あらわす 言い方です。"
   },
   {
    "word": "～階",
@@ -1355,7 +1396,8 @@
     "外",
     "国"
    ],
-   "meaning_id": "luar negeri"
+   "meaning_id": "luar negeri",
+   "meaning_ja": "自分の 国では ない 国です。"
   },
   {
    "word": "外国人",
@@ -1367,7 +1409,8 @@
     "国",
     "人"
    ],
-   "meaning_id": "orang asing"
+   "meaning_id": "orang asing",
+   "meaning_ja": "ほかの 国の 人です。"
   },
   {
    "word": "会社",
@@ -1378,7 +1421,8 @@
     "会",
     "社"
    ],
-   "meaning_id": "perusahaan"
+   "meaning_id": "perusahaan",
+   "meaning_ja": "しごとを する ための 集まりです。"
   },
   {
    "word": "階段",
@@ -1400,7 +1444,8 @@
     "買",
     "物"
    ],
-   "meaning_id": "belanja"
+   "meaning_id": "belanja",
+   "meaning_ja": "お金を はらって ものを 買うことです。"
   },
   {
    "word": "買う",
@@ -1420,7 +1465,8 @@
    "kanji": [
     "返"
    ],
-   "meaning_id": "mengembalikan"
+   "meaning_id": "mengembalikan",
+   "meaning_ja": "借りた ものを かえすことです。"
   },
   {
    "word": "帰る",
@@ -1430,7 +1476,8 @@
    "kanji": [
     "帰"
    ],
-   "meaning_id": "pulang"
+   "meaning_id": "pulang",
+   "meaning_ja": "もとの ところへ もどることです。"
   },
   {
    "word": "顔",
@@ -1461,7 +1508,8 @@
    "kanji": [
     "書"
    ],
-   "meaning_id": "menulis"
+   "meaning_id": "menulis",
+   "meaning_ja": "字を しるすことです。"
   },
   {
    "word": "学生",
@@ -1472,7 +1520,8 @@
     "学",
     "生"
    ],
-   "meaning_id": "siswa, mahasiswa"
+   "meaning_id": "siswa, mahasiswa",
+   "meaning_ja": "学校で 学んでいる 人です。"
   },
   {
    "word": "～か月",
@@ -1494,7 +1543,8 @@
    "kanji": [
     "掛"
    ],
-   "meaning_id": "memakai (kacamata), menggantung"
+   "meaning_id": "memakai (kacamata), menggantung",
+   "meaning_ja": "ものを ぶらさげることや、めがねを つけることです。"
   },
   {
    "word": "傘",
@@ -1545,7 +1595,8 @@
    "kanji": [
     "方"
    ],
-   "meaning_id": "orang (bentuk hormat); cara"
+   "meaning_id": "orang (bentuk hormat); cara",
+   "meaning_ja": "人を うやまって よぶ 言い方です。やり方の ことも 言います。"
   },
   {
    "word": "家族",
@@ -1568,7 +1619,8 @@
     "仮",
     "名"
    ],
-   "meaning_id": "katakana"
+   "meaning_id": "katakana",
+   "meaning_ja": "日本の 字の 一つで、角ばった 形の ものです。"
   },
   {
    "word": "～月",
@@ -1633,7 +1685,8 @@
    "kanji": [
     "紙"
    ],
-   "meaning_id": "kertas"
+   "meaning_id": "kertas",
+   "meaning_ja": "字を 書いたり 包んだり する うすい ものです。"
   },
   {
    "word": "火曜日",
@@ -1645,7 +1698,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Selasa"
+   "meaning_id": "hari Selasa",
+   "meaning_ja": "一週間の 二ばんめの 日です。"
   },
   {
    "word": "辛い",
@@ -1710,7 +1764,8 @@
    ],
    "meaning_id": "sisi, pihak",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "どちらの がわか を あらわす 言い方です。"
   },
   {
    "word": "可愛い",
@@ -1732,7 +1787,8 @@
     "漢",
     "字"
    ],
-   "meaning_id": "kanji, aksara Kanji"
+   "meaning_id": "kanji, aksara Kanji",
+   "meaning_ja": "中国から 来た 字です。"
   },
   {
    "word": "木",
@@ -1753,7 +1809,8 @@
     "黄",
     "色"
    ],
-   "meaning_id": "kuning"
+   "meaning_id": "kuning",
+   "meaning_ja": "レモンのような 色です。"
   },
   {
    "word": "黄色い",
@@ -1764,7 +1821,8 @@
     "黄",
     "色"
    ],
-   "meaning_id": "kuning"
+   "meaning_id": "kuning",
+   "meaning_ja": "レモンのような 色の ことです。"
   },
   {
    "word": "消える",
@@ -1774,7 +1832,8 @@
    "kanji": [
     "消"
    ],
-   "meaning_id": "menghilang, padam"
+   "meaning_id": "menghilang, padam",
+   "meaning_ja": "見えなく なることや、火や 光が なくなることです。"
   },
   {
    "word": "聞く",
@@ -1784,7 +1843,8 @@
    "kanji": [
     "聞"
    ],
-   "meaning_id": "mendengar, bertanya"
+   "meaning_id": "mendengar, bertanya",
+   "meaning_ja": "耳で 音を とらえることや、たずねることです。"
   },
   {
    "word": "北",
@@ -1839,7 +1899,8 @@
     "切",
     "符"
    ],
-   "meaning_id": "karcis, tiket"
+   "meaning_id": "karcis, tiket",
+   "meaning_ja": "電車や バスに 乗る ための 紙です。"
   },
   {
    "word": "昨日",
@@ -1850,7 +1911,8 @@
     "昨",
     "日"
    ],
-   "meaning_id": "kemarin"
+   "meaning_id": "kemarin",
+   "meaning_ja": "きょうの 前の 日です。"
   },
   {
    "word": "九",
@@ -1893,7 +1955,8 @@
     "今",
     "日"
    ],
-   "meaning_id": "hari ini"
+   "meaning_id": "hari ini",
+   "meaning_ja": "いまの 日です。"
   },
   {
    "word": "教室",
@@ -1904,7 +1967,8 @@
     "教",
     "室"
    ],
-   "meaning_id": "ruang kelas"
+   "meaning_id": "ruang kelas",
+   "meaning_ja": "学校で 勉強する 部屋です。"
   },
   {
    "word": "兄弟",
@@ -1926,7 +1990,8 @@
     "去",
     "年"
    ],
-   "meaning_id": "tahun lalu"
+   "meaning_id": "tahun lalu",
+   "meaning_ja": "いまの 年の 前の 年です。"
   },
   {
    "word": "嫌い",
@@ -1936,7 +2001,8 @@
    "kanji": [
     "嫌"
    ],
-   "meaning_id": "tidak suka, benci"
+   "meaning_id": "tidak suka, benci",
+   "meaning_ja": "心が すすまないことです。"
   },
   {
    "word": "切る",
@@ -1946,7 +2012,8 @@
    "kanji": [
     "切"
    ],
-   "meaning_id": "memotong, menutup telepon"
+   "meaning_id": "memotong, menutup telepon",
+   "meaning_ja": "刃物で 二つに 分けることです。電話を おわらせることも 言います。"
   },
   {
    "word": "着る",
@@ -1979,7 +2046,8 @@
     "銀",
     "行"
    ],
-   "meaning_id": "bank"
+   "meaning_id": "bank",
+   "meaning_ja": "お金を あずけたり 借りたり する ところです。"
   },
   {
    "word": "金曜日",
@@ -1991,7 +2059,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Jumat"
+   "meaning_id": "hari Jumat",
+   "meaning_ja": "一週間の 六ばんめの 日です。"
   },
   {
    "word": "薬",
@@ -2024,7 +2093,8 @@
     "果",
     "物"
    ],
-   "meaning_id": "buah-buahan"
+   "meaning_id": "buah-buahan",
+   "meaning_ja": "りんごや みかんなどの、あまい 実です。"
   },
   {
    "word": "口",
@@ -2045,7 +2115,8 @@
    "kanji": [
     "靴"
    ],
-   "meaning_id": "sepatu"
+   "meaning_id": "sepatu",
+   "meaning_ja": "足に はく ものです。"
   },
   {
    "word": "靴下",
@@ -2108,7 +2179,8 @@
    "kanji": [
     "来"
    ],
-   "meaning_id": "datang"
+   "meaning_id": "datang",
+   "meaning_ja": "こちらへ 近づくことです。"
   },
   {
    "word": "車",
@@ -2118,7 +2190,8 @@
    "kanji": [
     "車"
    ],
-   "meaning_id": "mobil, kendaraan"
+   "meaning_id": "mobil, kendaraan",
+   "meaning_ja": "エンジンで 走る 乗り物です。"
   },
   {
    "word": "黒",
@@ -2160,7 +2233,8 @@
     "今",
     "朝"
    ],
-   "meaning_id": "pagi ini"
+   "meaning_id": "pagi ini",
+   "meaning_ja": "きょうの 朝です。"
   },
   {
    "word": "消す",
@@ -2170,7 +2244,8 @@
    "kanji": [
     "消"
    ],
-   "meaning_id": "menghapus, mematikan"
+   "meaning_id": "menghapus, mematikan",
+   "meaning_ja": "火や 電気を とめることや、字を なくすことです。"
   },
   {
    "word": "結構",
@@ -2204,7 +2279,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Senin"
+   "meaning_id": "hari Senin",
+   "meaning_ja": "一週間の 二ばんめの 日で、週の はじめです。"
   },
   {
    "word": "玄関",
@@ -2215,7 +2291,8 @@
     "玄",
     "関"
    ],
-   "meaning_id": "pintu masuk (rumah/gedung)"
+   "meaning_id": "pintu masuk (rumah/gedung)",
+   "meaning_ja": "家の 入口の ところです。"
   },
   {
    "word": "元気",
@@ -2261,7 +2338,8 @@
    ],
    "meaning_id": "bahasa",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "その 国の 言葉を あらわす 言い方です。"
   },
   {
    "word": "公園",
@@ -2307,7 +2385,8 @@
     "交",
     "番"
    ],
-   "meaning_id": "pos polisi"
+   "meaning_id": "pos polisi",
+   "meaning_ja": "まちの 中の、小さな 警察です。"
   },
   {
    "word": "声",
@@ -2317,7 +2396,8 @@
    "kanji": [
     "声"
    ],
-   "meaning_id": "suara"
+   "meaning_id": "suara",
+   "meaning_ja": "人の 口から 出る 音です。"
   },
   {
    "word": "午後",
@@ -2328,7 +2408,8 @@
     "午",
     "後"
    ],
-   "meaning_id": "siang, sore (P.M.)"
+   "meaning_id": "siang, sore (P.M.)",
+   "meaning_ja": "昼の 12時から よなかの 12時までです。"
   },
   {
    "word": "九日",
@@ -2339,7 +2420,8 @@
     "九",
     "日"
    ],
-   "meaning_id": "sembilan hari, tanggal sembilan"
+   "meaning_id": "sembilan hari, tanggal sembilan",
+   "meaning_ja": "九つの 日や、月の 9日です。"
   },
   {
    "word": "九つ",
@@ -2360,7 +2442,8 @@
     "午",
     "前"
    ],
-   "meaning_id": "pagi (A.M.)"
+   "meaning_id": "pagi (A.M.)",
+   "meaning_ja": "よなかの 12時から 昼の 12時までです。"
   },
   {
    "word": "答える",
@@ -2370,7 +2453,8 @@
    "kanji": [
     "答"
    ],
-   "meaning_id": "menjawab"
+   "meaning_id": "menjawab",
+   "meaning_ja": "聞かれたことに、こたえを 言うことです。"
   },
   {
    "word": "今年",
@@ -2381,7 +2465,8 @@
     "今",
     "年"
    ],
-   "meaning_id": "tahun ini"
+   "meaning_id": "tahun ini",
+   "meaning_ja": "いまの 年です。"
   },
   {
    "word": "言葉",
@@ -2392,7 +2477,8 @@
     "言",
     "葉"
    ],
-   "meaning_id": "kata, bahasa, ungkapan"
+   "meaning_id": "kata, bahasa, ungkapan",
+   "meaning_ja": "人が 話したり 書いたり する ものです。"
   },
   {
    "word": "子供",
@@ -2403,7 +2489,8 @@
     "子",
     "供"
    ],
-   "meaning_id": "anak"
+   "meaning_id": "anak",
+   "meaning_ja": "小さい 人のことです。"
   },
   {
    "word": "御飯",
@@ -2435,7 +2522,8 @@
     "今",
     "月"
    ],
-   "meaning_id": "bulan ini"
+   "meaning_id": "bulan ini",
+   "meaning_ja": "いまの 月です。"
   },
   {
    "word": "今週",
@@ -2446,7 +2534,8 @@
     "今",
     "週"
    ],
-   "meaning_id": "minggu ini"
+   "meaning_id": "minggu ini",
+   "meaning_ja": "いまの 週です。"
   },
   {
    "word": "今晩",
@@ -2457,7 +2546,8 @@
     "今",
     "晩"
    ],
-   "meaning_id": "malam ini"
+   "meaning_id": "malam ini",
+   "meaning_ja": "きょうの 夜です。"
   },
   {
    "word": "～歳",
@@ -2500,7 +2590,8 @@
    "kanji": [
     "先"
    ],
-   "meaning_id": "masa depan; sebelumnya, ujung"
+   "meaning_id": "masa depan; sebelumnya, ujung",
+   "meaning_ja": "これから あとの ことや、ものの はしです。"
   },
   {
    "word": "咲く",
@@ -2521,7 +2612,8 @@
     "作",
     "文"
    ],
-   "meaning_id": "karangan, esai"
+   "meaning_id": "karangan, esai",
+   "meaning_ja": "考えた ことを 文に 書くことです。"
   },
   {
    "word": "差す",
@@ -2531,7 +2623,8 @@
    "kanji": [
     "差"
    ],
-   "meaning_id": "mengangkat (tangan), memayungi"
+   "meaning_id": "mengangkat (tangan), memayungi",
+   "meaning_ja": "かさを 広げて 持つことや、光が 入ることです。"
   },
   {
    "word": "～冊",
@@ -2554,7 +2647,8 @@
     "雑",
     "誌"
    ],
-   "meaning_id": "majalah"
+   "meaning_id": "majalah",
+   "meaning_ja": "いろいろな 話を あつめた 本です。"
   },
   {
    "word": "砂糖",
@@ -2587,7 +2681,8 @@
     "来",
     "年"
    ],
-   "meaning_id": "dua tahun lagi"
+   "meaning_id": "dua tahun lagi",
+   "meaning_ja": "来年の つぎの 年です。"
   },
   {
    "word": "三",
@@ -2597,7 +2692,8 @@
    "kanji": [
     "三"
    ],
-   "meaning_id": "tiga"
+   "meaning_id": "tiga",
+   "meaning_ja": "数の 3です。"
   },
   {
    "word": "散歩",
@@ -2608,7 +2704,8 @@
     "散",
     "歩"
    ],
-   "meaning_id": "jalan-jalan"
+   "meaning_id": "jalan-jalan",
+   "meaning_ja": "ゆっくり 歩くことです。"
   },
   {
    "word": "四",
@@ -2618,7 +2715,8 @@
    "kanji": [
     "四"
    ],
-   "meaning_id": "empat"
+   "meaning_id": "empat",
+   "meaning_ja": "数の 4です。"
   },
   {
    "word": "～時",
@@ -2678,7 +2776,8 @@
     "仕",
     "事"
    ],
-   "meaning_id": "pekerjaan"
+   "meaning_id": "pekerjaan",
+   "meaning_ja": "お金を もらって する はたらきです。"
   },
   {
    "word": "辞書",
@@ -2699,7 +2798,8 @@
    "kanji": [
     "静"
    ],
-   "meaning_id": "tenang, sunyi"
+   "meaning_id": "tenang, sunyi",
+   "meaning_ja": "音が しないで、おちついていることです。"
   },
   {
    "word": "下",
@@ -2731,7 +2831,8 @@
     "質",
     "問"
    ],
-   "meaning_id": "pertanyaan"
+   "meaning_id": "pertanyaan",
+   "meaning_ja": "分からない ことを たずねることです。"
   },
   {
    "word": "自転車",
@@ -2743,7 +2844,8 @@
     "転",
     "車"
    ],
-   "meaning_id": "sepeda"
+   "meaning_id": "sepeda",
+   "meaning_ja": "足で こいで 進む 二りんの 乗り物です。"
   },
   {
    "word": "自動車",
@@ -2777,7 +2879,8 @@
     "字",
     "引"
    ],
-   "meaning_id": "kamus"
+   "meaning_id": "kamus",
+   "meaning_ja": "言葉の 意味を しらべる 本です。"
   },
   {
    "word": "自分",
@@ -2799,7 +2902,8 @@
    "kanji": [
     "閉"
    ],
-   "meaning_id": "tertutup, menutup"
+   "meaning_id": "tertutup, menutup",
+   "meaning_ja": "開いていた ものが、しまることです。"
   },
   {
    "word": "閉める",
@@ -2809,7 +2913,8 @@
    "kanji": [
     "閉"
    ],
-   "meaning_id": "menutup"
+   "meaning_id": "menutup",
+   "meaning_ja": "開いている ものを、しめることです。"
   },
   {
    "word": "締める",
@@ -2830,7 +2935,8 @@
     "写",
     "真"
    ],
-   "meaning_id": "foto"
+   "meaning_id": "foto",
+   "meaning_ja": "カメラで うつした 絵です。"
   },
   {
    "word": "十",
@@ -2866,7 +2972,8 @@
    ],
    "meaning_id": "~minggu (lamanya)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "週の 数を あらわす 言い方です。"
   },
   {
    "word": "授業",
@@ -2877,7 +2984,8 @@
     "授",
     "業"
    ],
-   "meaning_id": "pelajaran, kelas"
+   "meaning_id": "pelajaran, kelas",
+   "meaning_ja": "学校で 教わる 時間です。"
   },
   {
    "word": "宿題",
@@ -2888,7 +2996,8 @@
     "宿",
     "題"
    ],
-   "meaning_id": "pekerjaan rumah, PR"
+   "meaning_id": "pekerjaan rumah, PR",
+   "meaning_ja": "家で する ように 出された 勉強です。"
   },
   {
    "word": "上手",
@@ -2911,7 +3020,8 @@
     "丈",
     "夫"
    ],
-   "meaning_id": "kuat, kokoh"
+   "meaning_id": "kuat, kokoh",
+   "meaning_ja": "こわれにくく、強いことです。"
   },
   {
    "word": "醤油",
@@ -2947,7 +3057,8 @@
    "kanji": [
     "知"
    ],
-   "meaning_id": "tahu, mengetahui"
+   "meaning_id": "tahu, mengetahui",
+   "meaning_ja": "そのことが 分かるように なることです。"
   },
   {
    "word": "白",
@@ -2957,7 +3068,8 @@
    "kanji": [
     "白"
    ],
-   "meaning_id": "putih"
+   "meaning_id": "putih",
+   "meaning_ja": "雪のような 色です。"
   },
   {
    "word": "白い",
@@ -2967,7 +3079,8 @@
    "kanji": [
     "白"
    ],
-   "meaning_id": "putih"
+   "meaning_id": "putih",
+   "meaning_ja": "雪のような 色の ことです。"
   },
   {
    "word": "～人",
@@ -2979,7 +3092,8 @@
    ],
    "meaning_id": "orang (kebangsaan)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "その 国の 人を あらわす 言い方です。"
   },
   {
    "word": "新聞",
@@ -2990,7 +3104,8 @@
     "新",
     "聞"
    ],
-   "meaning_id": "koran"
+   "meaning_id": "koran",
+   "meaning_ja": "その日の できごとを 知らせる 紙です。"
   },
   {
    "word": "水曜日",
@@ -3002,7 +3117,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Rabu"
+   "meaning_id": "hari Rabu",
+   "meaning_ja": "一週間の 三ばんめの 日です。"
   },
   {
    "word": "吸う",
@@ -3023,7 +3139,8 @@
    "kanji": [
     "好"
    ],
-   "meaning_id": "suka"
+   "meaning_id": "suka",
+   "meaning_ja": "心が ひかれることです。"
   },
   {
    "word": "少ない",
@@ -3087,7 +3204,8 @@
    "kanji": [
     "背"
    ],
-   "meaning_id": "tinggi badan"
+   "meaning_id": "tinggi badan",
+   "meaning_ja": "せなかや、体の 高さのことです。"
   },
   {
    "word": "生徒",
@@ -3098,7 +3216,8 @@
     "生",
     "徒"
    ],
-   "meaning_id": "murid, siswa"
+   "meaning_id": "murid, siswa",
+   "meaning_ja": "学校で 学んでいる 人です。"
   },
   {
    "word": "石鹸",
@@ -3120,7 +3239,8 @@
     "背",
     "広"
    ],
-   "meaning_id": "jas, setelan pria"
+   "meaning_id": "jas, setelan pria",
+   "meaning_ja": "男の 人が 着る、きちんとした 服です。"
   },
   {
    "word": "狭い",
@@ -3152,7 +3272,8 @@
     "先",
     "月"
    ],
-   "meaning_id": "bulan lalu"
+   "meaning_id": "bulan lalu",
+   "meaning_ja": "いまの 月の 前の 月です。"
   },
   {
    "word": "先週",
@@ -3163,7 +3284,8 @@
     "先",
     "週"
    ],
-   "meaning_id": "minggu lalu"
+   "meaning_id": "minggu lalu",
+   "meaning_ja": "いまの 週の 前の 週です。"
   },
   {
    "word": "先生",
@@ -3174,7 +3296,8 @@
     "先",
     "生"
    ],
-   "meaning_id": "guru, dosen"
+   "meaning_id": "guru, dosen",
+   "meaning_ja": "ものを 教える 人です。"
   },
   {
    "word": "洗濯",
@@ -3185,7 +3308,8 @@
     "洗",
     "濯"
    ],
-   "meaning_id": "mencuci, cuci baju"
+   "meaning_id": "mencuci, cuci baju",
+   "meaning_ja": "よごれた 服を あらうことです。"
   },
   {
    "word": "全部",
@@ -3208,7 +3332,8 @@
     "掃",
     "除"
    ],
-   "meaning_id": "membersihkan, menyapu"
+   "meaning_id": "membersihkan, menyapu",
+   "meaning_ja": "よごれを 取って きれいに することです。"
   },
   {
    "word": "外",
@@ -3241,7 +3366,8 @@
    ],
    "meaning_id": "unit (penghitung kendaraan/mesin)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "車や 機械の 数を あらわす 言い方です。"
   },
   {
    "word": "大学",
@@ -3252,7 +3378,8 @@
     "大",
     "学"
    ],
-   "meaning_id": "universitas"
+   "meaning_id": "universitas",
+   "meaning_ja": "高校の つぎに 行く 学校です。"
   },
   {
    "word": "大使館",
@@ -3264,7 +3391,8 @@
     "使",
     "館"
    ],
-   "meaning_id": "kedutaan besar"
+   "meaning_id": "kedutaan besar",
+   "meaning_ja": "外国の 役所が 日本に ある ところです。"
   },
   {
    "word": "大丈夫",
@@ -3276,7 +3404,8 @@
     "丈",
     "夫"
    ],
-   "meaning_id": "tidak apa-apa, aman"
+   "meaning_id": "tidak apa-apa, aman",
+   "meaning_ja": "心配が いらないことです。"
   },
   {
    "word": "大好き",
@@ -3287,7 +3416,8 @@
     "大",
     "好"
    ],
-   "meaning_id": "sangat suka"
+   "meaning_id": "sangat suka",
+   "meaning_ja": "とても すきなことです。"
   },
   {
    "word": "大切",
@@ -3298,7 +3428,8 @@
     "大",
     "切"
    ],
-   "meaning_id": "penting"
+   "meaning_id": "penting",
+   "meaning_ja": "とても たいせつな ことです。"
   },
   {
    "word": "台所",
@@ -3309,7 +3440,8 @@
     "台",
     "所"
    ],
-   "meaning_id": "dapur"
+   "meaning_id": "dapur",
+   "meaning_ja": "食事を 作る 部屋です。"
   },
   {
    "word": "大変",
@@ -3320,7 +3452,8 @@
     "大",
     "変"
    ],
-   "meaning_id": "sangat, berat, susah"
+   "meaning_id": "sangat, berat, susah",
+   "meaning_ja": "とても、ということや、たいへん つらいことです。"
   },
   {
    "word": "高い",
@@ -3375,7 +3508,8 @@
     "建",
     "物"
    ],
-   "meaning_id": "bangunan, gedung"
+   "meaning_id": "bangunan, gedung",
+   "meaning_ja": "人が 中に 入る、建てた ものです。"
   },
   {
    "word": "楽しい",
@@ -3385,7 +3519,8 @@
    "kanji": [
     "楽"
    ],
-   "meaning_id": "menyenangkan"
+   "meaning_id": "menyenangkan",
+   "meaning_ja": "気持ちが よくて、うれしいことです。"
   },
   {
    "word": "頼む",
@@ -3406,7 +3541,8 @@
     "多",
     "分"
    ],
-   "meaning_id": "mungkin, barangkali"
+   "meaning_id": "mungkin, barangkali",
+   "meaning_ja": "たぶん、おそらく ということです。"
   },
   {
    "word": "食べ物",
@@ -3471,7 +3607,8 @@
     "生",
     "日"
    ],
-   "meaning_id": "hari ulang tahun"
+   "meaning_id": "hari ulang tahun",
+   "meaning_ja": "生まれた 日です。"
   },
   {
    "word": "段々",
@@ -3502,7 +3639,8 @@
    "kanji": [
     "小"
    ],
-   "meaning_id": "kecil"
+   "meaning_id": "kecil",
+   "meaning_ja": "形や 数が 小さい ということです。"
   },
   {
    "word": "近い",
@@ -3523,7 +3661,8 @@
    "kanji": [
     "違"
    ],
-   "meaning_id": "berbeda, salah"
+   "meaning_id": "berbeda, salah",
+   "meaning_ja": "同じでは ないことです。"
   },
   {
    "word": "近く",
@@ -3533,7 +3672,8 @@
    "kanji": [
     "近"
    ],
-   "meaning_id": "dekat, sekitar"
+   "meaning_id": "dekat, sekitar",
+   "meaning_ja": "すぐ そばの ところです。"
   },
   {
    "word": "地下鉄",
@@ -3545,7 +3685,8 @@
     "下",
     "鉄"
    ],
-   "meaning_id": "kereta bawah tanah"
+   "meaning_id": "kereta bawah tanah",
+   "meaning_ja": "地面の 下を 走る 電車です。"
   },
   {
    "word": "地図",
@@ -3577,7 +3718,8 @@
     "茶",
     "色"
    ],
-   "meaning_id": "coklat"
+   "meaning_id": "coklat",
+   "meaning_ja": "お茶のような、こい 色です。"
   },
   {
    "word": "茶碗",
@@ -3599,7 +3741,8 @@
     "丁",
     "度"
    ],
-   "meaning_id": "tepat, pas"
+   "meaning_id": "tepat, pas",
+   "meaning_ja": "ぴったり、ちょうど ということです。"
   },
   {
    "word": "使う",
@@ -3609,7 +3752,8 @@
    "kanji": [
     "使"
    ],
-   "meaning_id": "memakai, menggunakan"
+   "meaning_id": "memakai, menggunakan",
+   "meaning_ja": "ものを 役に 立てることです。"
   },
   {
    "word": "疲れる",
@@ -3630,7 +3774,8 @@
    "kanji": [
     "次"
    ],
-   "meaning_id": "berikutnya"
+   "meaning_id": "berikutnya",
+   "meaning_ja": "その あとに つづく ものです。"
   },
   {
    "word": "着く",
@@ -3661,7 +3806,8 @@
    "kanji": [
     "作"
    ],
-   "meaning_id": "membuat"
+   "meaning_id": "membuat",
+   "meaning_ja": "ものを こしらえることです。"
   },
   {
    "word": "勤める",
@@ -3671,7 +3817,8 @@
    "kanji": [
     "勤"
    ],
-   "meaning_id": "bekerja di (perusahaan)"
+   "meaning_id": "bekerja di (perusahaan)",
+   "meaning_ja": "会社などで はたらくことです。"
   },
   {
    "word": "冷たい",
@@ -3761,7 +3908,8 @@
     "天",
     "気"
    ],
-   "meaning_id": "cuaca"
+   "meaning_id": "cuaca",
+   "meaning_ja": "晴れ・雨・くもりなど、空の ようすです。"
   },
   {
    "word": "電気",
@@ -3784,7 +3932,8 @@
     "電",
     "車"
    ],
-   "meaning_id": "kereta listrik"
+   "meaning_id": "kereta listrik",
+   "meaning_ja": "電気で 走る 乗り物です。"
   },
   {
    "word": "電話",
@@ -3795,7 +3944,8 @@
     "電",
     "話"
    ],
-   "meaning_id": "telepon"
+   "meaning_id": "telepon",
+   "meaning_ja": "はなれた 人と 声で 話す しくみです。"
   },
   {
    "word": "戸",
@@ -3852,7 +4002,8 @@
     "十",
     "日"
    ],
-   "meaning_id": "sepuluh hari, tanggal sepuluh"
+   "meaning_id": "sepuluh hari, tanggal sepuluh",
+   "meaning_ja": "十の 日や、月の 10日です。"
   },
   {
    "word": "時々",
@@ -3896,7 +4047,8 @@
    "kanji": [
     "年"
    ],
-   "meaning_id": "tahun, usia"
+   "meaning_id": "tahun, usia",
+   "meaning_ja": "一年の ことや、生きてきた 長さのことです。"
   },
   {
    "word": "図書館",
@@ -3938,7 +4090,8 @@
    "kanji": [
     "止"
    ],
-   "meaning_id": "berhenti"
+   "meaning_id": "berhenti",
+   "meaning_ja": "うごいていた ものが、うごかなく なることです。"
   },
   {
    "word": "友達",
@@ -3961,7 +4114,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Sabtu"
+   "meaning_id": "hari Sabtu",
+   "meaning_ja": "一週間の 七ばんめの 日です。"
   },
   {
    "word": "鳥",
@@ -3992,7 +4146,8 @@
    "kanji": [
     "取"
    ],
-   "meaning_id": "mengambil, mendapat (nilai)"
+   "meaning_id": "mengambil, mendapat (nilai)",
+   "meaning_ja": "手に 持つことや、自分の ものに することです。"
   },
   {
    "word": "撮る",
@@ -4002,7 +4157,8 @@
    "kanji": [
     "撮"
    ],
-   "meaning_id": "memotret"
+   "meaning_id": "memotret",
+   "meaning_ja": "しゃしんを とることです。"
   },
   {
    "word": "中",
@@ -4034,7 +4190,8 @@
    "kanji": [
     "鳴"
    ],
-   "meaning_id": "berbunyi, berkicau (hewan)"
+   "meaning_id": "berbunyi, berkicau (hewan)",
+   "meaning_ja": "鳥や 虫が 声を 出すことです。"
   },
   {
    "word": "無くす",
@@ -4065,7 +4222,8 @@
     "夏",
     "休"
    ],
-   "meaning_id": "libur musim panas"
+   "meaning_id": "libur musim panas",
+   "meaning_ja": "夏の 長い 休みです。"
   },
   {
    "word": "七つ",
@@ -4085,7 +4243,8 @@
    "kanji": [
     "何"
    ],
-   "meaning_id": "apa"
+   "meaning_id": "apa",
+   "meaning_ja": "分からない ものを たずねる 言葉です。"
   },
   {
    "word": "七日",
@@ -4096,7 +4255,8 @@
     "七",
     "日"
    ],
-   "meaning_id": "tujuh hari, tanggal tujuh"
+   "meaning_id": "tujuh hari, tanggal tujuh",
+   "meaning_ja": "七つの 日や、月の 7日です。"
   },
   {
    "word": "名前",
@@ -4107,7 +4267,8 @@
     "名",
     "前"
    ],
-   "meaning_id": "nama"
+   "meaning_id": "nama",
+   "meaning_ja": "人や ものを よぶ ときの 言葉です。"
   },
   {
    "word": "習う",
@@ -4117,7 +4278,8 @@
    "kanji": [
     "習"
    ],
-   "meaning_id": "belajar"
+   "meaning_id": "belajar",
+   "meaning_ja": "人から 教わることです。"
   },
   {
    "word": "並ぶ",
@@ -4149,7 +4311,8 @@
    ],
    "meaning_id": "jenis apa~",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "どんな ものかを たずねる 言い方です。"
   },
   {
    "word": "二",
@@ -4159,7 +4322,8 @@
    "kanji": [
     "二"
    ],
-   "meaning_id": "dua"
+   "meaning_id": "dua",
+   "meaning_ja": "数の 2です。"
   },
   {
    "word": "肉",
@@ -4191,7 +4355,8 @@
    ],
    "meaning_id": "tanggal ~, selama ~ hari",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "日にちや、日数を あらわす 言い方です。"
   },
   {
    "word": "日曜日",
@@ -4203,7 +4368,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Minggu"
+   "meaning_id": "hari Minggu",
+   "meaning_ja": "一週間の はじめの 日で、休みの 日です。"
   },
   {
    "word": "荷物",
@@ -4214,7 +4380,8 @@
     "荷",
     "物"
    ],
-   "meaning_id": "barang bawaan, bagasi"
+   "meaning_id": "barang bawaan, bagasi",
+   "meaning_ja": "持って はこぶ ものです。"
   },
   {
    "word": "庭",
@@ -4245,7 +4412,8 @@
    "kanji": [
     "温"
    ],
-   "meaning_id": "suam-suam kuku"
+   "meaning_id": "suam-suam kuku",
+   "meaning_ja": "少し あたたかい ことです。あつくは ありません。"
   },
   {
    "word": "猫",
@@ -4278,7 +4446,8 @@
    ],
    "meaning_id": "~tahun",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "年を あらわす 言い方です。"
   },
   {
    "word": "登る",
@@ -4310,7 +4479,8 @@
    "kanji": [
     "飲"
    ],
-   "meaning_id": "minum"
+   "meaning_id": "minum",
+   "meaning_ja": "のどを とおして、体の 中へ 入れることです。"
   },
   {
    "word": "乗る",
@@ -4320,7 +4490,8 @@
    "kanji": [
     "乗"
    ],
-   "meaning_id": "naik (kendaraan)"
+   "meaning_id": "naik (kendaraan)",
+   "meaning_ja": "乗り物の 中に 入ることです。"
   },
   {
    "word": "歯",
@@ -4386,7 +4557,8 @@
    "kanji": [
     "箱"
    ],
-   "meaning_id": "kotak"
+   "meaning_id": "kotak",
+   "meaning_ja": "ものを 入れる 四角い いれものです。"
   },
   {
    "word": "橋",
@@ -4416,7 +4588,8 @@
    "kanji": [
     "始"
    ],
-   "meaning_id": "dimulai"
+   "meaning_id": "dimulai",
+   "meaning_ja": "そのことが はじまることです。"
   },
   {
    "word": "初め; 始め",
@@ -4493,7 +4666,8 @@
     "十",
     "日"
    ],
-   "meaning_id": "dua puluh hari, tanggal dua puluh"
+   "meaning_id": "dua puluh hari, tanggal dua puluh",
+   "meaning_ja": "二十の 日や、月の 20日です。"
   },
   {
    "word": "十四日",
@@ -4505,7 +4679,8 @@
     "四",
     "日"
    ],
-   "meaning_id": "empat belas hari, tanggal empat belas"
+   "meaning_id": "empat belas hari, tanggal empat belas",
+   "meaning_ja": "十四の 日や、月の 14日です。"
   },
   {
    "word": "二十四日",
@@ -4518,7 +4693,8 @@
     "四",
     "日"
    ],
-   "meaning_id": "dua puluh empat hari, tanggal dua puluh empat"
+   "meaning_id": "dua puluh empat hari, tanggal dua puluh empat",
+   "meaning_ja": "二十四の 日や、月の 24日です。"
   },
   {
    "word": "花",
@@ -4549,7 +4725,8 @@
    "kanji": [
     "話"
    ],
-   "meaning_id": "cerita, obrolan"
+   "meaning_id": "cerita, obrolan",
+   "meaning_ja": "だれかに つたえる 中身です。"
   },
   {
    "word": "話す",
@@ -4559,7 +4736,8 @@
    "kanji": [
     "話"
    ],
-   "meaning_id": "berbicara"
+   "meaning_id": "berbicara",
+   "meaning_ja": "声に 出して つたえることです。"
   },
   {
    "word": "母",
@@ -4569,7 +4747,8 @@
    "kanji": [
     "母"
    ],
-   "meaning_id": "ibu (saya)"
+   "meaning_id": "ibu (saya)",
+   "meaning_ja": "自分の 母です。"
   },
   {
    "word": "早い",
@@ -4611,7 +4790,8 @@
    "kanji": [
     "貼"
    ],
-   "meaning_id": "menempel, menempelkan"
+   "meaning_id": "menempel, menempelkan",
+   "meaning_ja": "のりなどで くっつけることです。"
   },
   {
    "word": "晴れ",
@@ -4663,7 +4843,8 @@
    ],
    "meaning_id": "urutan ke~, nomor~",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "じゅんばんを あらわす 言い方です。"
   },
   {
    "word": "番号",
@@ -4730,7 +4911,8 @@
    "kanji": [
     "引"
    ],
-   "meaning_id": "menarik, mengurangi"
+   "meaning_id": "menarik, mengurangi",
+   "meaning_ja": "手前に 力を 入れることや、数を へらすことです。"
   },
   {
    "word": "弾く",
@@ -4750,7 +4932,8 @@
    "kanji": [
     "低"
    ],
-   "meaning_id": "pendek, rendah"
+   "meaning_id": "pendek, rendah",
+   "meaning_ja": "下から 上までが 近いことです。"
   },
   {
    "word": "飛行機",
@@ -4762,7 +4945,8 @@
     "行",
     "機"
    ],
-   "meaning_id": "pesawat terbang"
+   "meaning_id": "pesawat terbang",
+   "meaning_ja": "空を とぶ 乗り物です。"
   },
   {
    "word": "左",
@@ -4782,7 +4966,8 @@
    "kanji": [
     "人"
    ],
-   "meaning_id": "orang"
+   "meaning_id": "orang",
+   "meaning_ja": "にんげんの ことです。"
   },
   {
    "word": "一つ",
@@ -4804,7 +4989,8 @@
     "一",
     "月"
    ],
-   "meaning_id": "satu bulan"
+   "meaning_id": "satu bulan",
+   "meaning_ja": "一年の はじめの 月です。"
   },
   {
    "word": "一人",
@@ -4849,7 +5035,8 @@
     "病",
     "院"
    ],
-   "meaning_id": "rumah sakit"
+   "meaning_id": "rumah sakit",
+   "meaning_ja": "病気や けがを なおす ところです。"
   },
   {
    "word": "病気",
@@ -4873,7 +5060,8 @@
     "仮",
     "名"
    ],
-   "meaning_id": "hiragana"
+   "meaning_id": "hiragana",
+   "meaning_ja": "日本の 字の 一つで、まるい 形の ものです。"
   },
   {
    "word": "昼",
@@ -4948,7 +5136,8 @@
    "kanji": [
     "二"
    ],
-   "meaning_id": "dua buah"
+   "meaning_id": "dua buah",
+   "meaning_ja": "ものが 2こ あることです。"
   },
   {
    "word": "豚肉",
@@ -4970,7 +5159,8 @@
     "二",
     "人"
    ],
-   "meaning_id": "dua orang"
+   "meaning_id": "dua orang",
+   "meaning_ja": "人が 二人 いることです。"
   },
   {
    "word": "二日",
@@ -4981,7 +5171,8 @@
     "二",
     "日"
    ],
-   "meaning_id": "dua hari, tanggal dua"
+   "meaning_id": "dua hari, tanggal dua",
+   "meaning_ja": "二つの 日や、月の 2日です。"
   },
   {
    "word": "太い",
@@ -5092,7 +5283,8 @@
     "勉",
     "強"
    ],
-   "meaning_id": "belajar"
+   "meaning_id": "belajar",
+   "meaning_ja": "分かるように なるまで 学ぶことです。"
   },
   {
    "word": "便利",
@@ -5115,7 +5307,8 @@
     "帽",
     "子"
    ],
-   "meaning_id": "topi"
+   "meaning_id": "topi",
+   "meaning_ja": "頭に かぶる ものです。"
   },
   {
    "word": "欲しい",
@@ -5180,7 +5373,8 @@
     "本",
     "当"
    ],
-   "meaning_id": "benar, sungguh"
+   "meaning_id": "benar, sungguh",
+   "meaning_ja": "うそでは ないことです。"
   },
   {
    "word": "～枚",
@@ -5203,7 +5397,8 @@
     "毎",
     "朝"
    ],
-   "meaning_id": "setiap pagi"
+   "meaning_id": "setiap pagi",
+   "meaning_ja": "どの 朝も、ということです。"
   },
   {
    "word": "毎月",
@@ -5236,7 +5431,8 @@
     "毎",
     "日"
    ],
-   "meaning_id": "setiap hari"
+   "meaning_id": "setiap hari",
+   "meaning_ja": "どの 日も、ということです。"
   },
   {
    "word": "毎年",
@@ -5247,7 +5443,8 @@
     "毎",
     "年"
    ],
-   "meaning_id": "setiap tahun"
+   "meaning_id": "setiap tahun",
+   "meaning_ja": "どの 年も、ということです。"
   },
   {
    "word": "毎晩",
@@ -5258,7 +5455,8 @@
     "毎",
     "晩"
    ],
-   "meaning_id": "setiap malam"
+   "meaning_id": "setiap malam",
+   "meaning_ja": "どの 夜も、ということです。"
   },
   {
    "word": "前",
@@ -5312,7 +5510,8 @@
    "kanji": [
     "待"
    ],
-   "meaning_id": "menunggu"
+   "meaning_id": "menunggu",
+   "meaning_ja": "人や ときが 来るまで、そのままで いることです。"
   },
   {
    "word": "窓",
@@ -5355,7 +5554,8 @@
     "年",
     "筆"
    ],
-   "meaning_id": "pena tinta, fountain pen"
+   "meaning_id": "pena tinta, fountain pen",
+   "meaning_ja": "インクで 書く ペンです。"
   },
   {
    "word": "磨く",
@@ -5417,7 +5617,8 @@
    "kanji": [
     "見"
    ],
-   "meaning_id": "menunjukkan, memperlihatkan"
+   "meaning_id": "menunjukkan, memperlihatkan",
+   "meaning_ja": "ほかの 人に 見るように することです。"
   },
   {
    "word": "道",
@@ -5438,7 +5639,8 @@
     "三",
     "日"
    ],
-   "meaning_id": "tiga hari, tanggal tiga"
+   "meaning_id": "tiga hari, tanggal tiga",
+   "meaning_ja": "三つの 日や、月の 3日です。"
   },
   {
    "word": "三つ",
@@ -5448,7 +5650,8 @@
    "kanji": [
     "三"
    ],
-   "meaning_id": "tiga buah"
+   "meaning_id": "tiga buah",
+   "meaning_ja": "ものが 3こ あることです。"
   },
   {
    "word": "緑",
@@ -5499,7 +5702,8 @@
    "kanji": [
     "見"
    ],
-   "meaning_id": "melihat"
+   "meaning_id": "melihat",
+   "meaning_ja": "目で ものを とらえることです。"
   },
   {
    "word": "六日",
@@ -5510,7 +5714,8 @@
     "六",
     "日"
    ],
-   "meaning_id": "enam hari, tanggal enam"
+   "meaning_id": "enam hari, tanggal enam",
+   "meaning_ja": "六つの 日や、月の 6日です。"
   },
   {
    "word": "向こう",
@@ -5520,7 +5725,8 @@
    "kanji": [
     "向"
    ],
-   "meaning_id": "seberang, di sana"
+   "meaning_id": "seberang, di sana",
+   "meaning_ja": "はなれた あちらがわです。"
   },
   {
    "word": "難しい",
@@ -5530,7 +5736,8 @@
    "kanji": [
     "難"
    ],
-   "meaning_id": "sulit"
+   "meaning_id": "sulit",
+   "meaning_ja": "やさしくなくて、分かりにくいことです。"
   },
   {
    "word": "六つ",
@@ -5572,7 +5779,8 @@
     "眼",
     "鏡"
    ],
-   "meaning_id": "kacamata"
+   "meaning_id": "kacamata",
+   "meaning_ja": "目に かけて、よく 見えるように する どうぐです。"
   },
   {
    "word": "木曜日",
@@ -5584,7 +5792,8 @@
     "曜",
     "日"
    ],
-   "meaning_id": "hari Kamis"
+   "meaning_id": "hari Kamis",
+   "meaning_ja": "一週間の 五ばんめの 日です。"
   },
   {
    "word": "持つ",
@@ -5616,7 +5825,8 @@
    "kanji": [
     "門"
    ],
-   "meaning_id": "gerbang, pintu gerbang"
+   "meaning_id": "gerbang, pintu gerbang",
+   "meaning_ja": "家や 学校の 入口に ある とびらです。"
   },
   {
    "word": "問題",
@@ -5627,7 +5837,8 @@
     "問",
     "題"
    ],
-   "meaning_id": "masalah, soal"
+   "meaning_id": "masalah, soal",
+   "meaning_ja": "こまった ことや、テストの 問いです。"
   },
   {
    "word": "～屋",
@@ -5662,7 +5873,8 @@
     "野",
     "菜"
    ],
-   "meaning_id": "sayur, sayuran"
+   "meaning_id": "sayur, sayuran",
+   "meaning_ja": "畑で とれる、食べる 草です。"
   },
   {
    "word": "易しい",
@@ -5693,7 +5905,8 @@
    "kanji": [
     "休"
    ],
-   "meaning_id": "libur, hari libur, cuti"
+   "meaning_id": "libur, hari libur, cuti",
+   "meaning_ja": "仕事や 学校が ない 日です。"
   },
   {
    "word": "休む",
@@ -5735,7 +5948,8 @@
     "夕",
     "方"
    ],
-   "meaning_id": "sore, petang"
+   "meaning_id": "sore, petang",
+   "meaning_ja": "日が しずむ ころです。"
   },
   {
    "word": "夕飯",
@@ -5746,7 +5960,8 @@
     "夕",
     "飯"
    ],
-   "meaning_id": "makan malam"
+   "meaning_id": "makan malam",
+   "meaning_ja": "夕方から 夜に 食べる ごはんです。"
   },
   {
    "word": "郵便局",
@@ -5758,7 +5973,8 @@
     "便",
     "局"
    ],
-   "meaning_id": "kantor pos"
+   "meaning_id": "kantor pos",
+   "meaning_ja": "手紙や 荷物を 出す ところです。"
   },
   {
    "word": "昨夜",
@@ -5769,7 +5985,8 @@
     "昨",
     "夜"
    ],
-   "meaning_id": "tadi malam, semalam"
+   "meaning_id": "tadi malam, semalam",
+   "meaning_ja": "きのうの 夜です。"
   },
   {
    "word": "有名",
@@ -5801,7 +6018,8 @@
     "八",
     "日"
    ],
-   "meaning_id": "delapan hari, tanggal delapan"
+   "meaning_id": "delapan hari, tanggal delapan",
+   "meaning_ja": "八つの 日や、月の 8日です。"
   },
   {
    "word": "洋服",
@@ -5812,7 +6030,8 @@
     "洋",
     "服"
    ],
-   "meaning_id": "pakaian ala barat, baju"
+   "meaning_id": "pakaian ala barat, baju",
+   "meaning_ja": "西よう風の 服です。"
   },
   {
    "word": "横",
@@ -5822,7 +6041,8 @@
    "kanji": [
     "横"
    ],
-   "meaning_id": "samping, sisi"
+   "meaning_id": "samping, sisi",
+   "meaning_ja": "左右の ほうや、よこの ことです。"
   },
   {
    "word": "四日",
@@ -5833,7 +6053,8 @@
     "四",
     "日"
    ],
-   "meaning_id": "empat hari, tanggal empat"
+   "meaning_id": "empat hari, tanggal empat",
+   "meaning_ja": "四つの 日や、月の 4日です。"
   },
   {
    "word": "四つ",
@@ -5843,7 +6064,8 @@
    "kanji": [
     "四"
    ],
-   "meaning_id": "empat (buah)"
+   "meaning_id": "empat (buah)",
+   "meaning_ja": "ものが 4こ あることです。"
   },
   {
    "word": "呼ぶ",
@@ -5874,7 +6096,8 @@
    "kanji": [
     "夜"
    ],
-   "meaning_id": "malam"
+   "meaning_id": "malam",
+   "meaning_ja": "日が しずんでから 朝までです。"
   },
   {
    "word": "弱い",
@@ -5896,7 +6119,8 @@
     "来",
     "月"
    ],
-   "meaning_id": "bulan depan"
+   "meaning_id": "bulan depan",
+   "meaning_ja": "いまの 月の つぎの 月です。"
   },
   {
    "word": "来週",
@@ -5907,7 +6131,8 @@
     "来",
     "週"
    ],
-   "meaning_id": "minggu depan"
+   "meaning_id": "minggu depan",
+   "meaning_ja": "いまの 週の つぎの 週です。"
   },
   {
    "word": "来年",
@@ -5918,7 +6143,8 @@
     "来",
     "年"
    ],
-   "meaning_id": "tahun depan"
+   "meaning_id": "tahun depan",
+   "meaning_ja": "いまの 年の つぎの 年です。"
   },
   {
    "word": "留学生",
@@ -5930,7 +6156,8 @@
     "学",
     "生"
    ],
-   "meaning_id": "mahasiswa asing, pelajar internasional"
+   "meaning_id": "mahasiswa asing, pelajar internasional",
+   "meaning_ja": "外国から 来て 学んでいる 人です。"
   },
   {
    "word": "両親",
@@ -5941,7 +6168,8 @@
     "両",
     "親"
    ],
-   "meaning_id": "orang tua (kedua-duanya)"
+   "meaning_id": "orang tua (kedua-duanya)",
+   "meaning_ja": "父と 母の ことです。"
   },
   {
    "word": "料理",
@@ -5952,7 +6180,8 @@
     "料",
     "理"
    ],
-   "meaning_id": "masakan, memasak"
+   "meaning_id": "masakan, memasak",
+   "meaning_ja": "食べ物を 作ることや、作った ものです。"
   },
   {
    "word": "旅行",
@@ -5963,7 +6192,8 @@
     "旅",
     "行"
    ],
-   "meaning_id": "perjalanan, wisata"
+   "meaning_id": "perjalanan, wisata",
+   "meaning_ja": "遠い ところへ 出かけることです。"
   },
   {
    "word": "零",
@@ -5985,7 +6215,8 @@
     "蔵",
     "庫"
    ],
-   "meaning_id": "lemari es, kulkas"
+   "meaning_id": "lemari es, kulkas",
+   "meaning_ja": "食べ物を ひやして しまう はこです。"
   },
   {
    "word": "練習",
@@ -5996,7 +6227,8 @@
     "練",
     "習"
    ],
-   "meaning_id": "berlatih, latihan"
+   "meaning_id": "berlatih, latihan",
+   "meaning_ja": "できるように なるまで くりかえすことです。"
   },
   {
    "word": "廊下",
@@ -6049,7 +6281,8 @@
    "kanji": [
     "忘"
    ],
-   "meaning_id": "lupa"
+   "meaning_id": "lupa",
+   "meaning_ja": "おぼえていた ことが、頭から 消えることです。"
   },
   {
    "word": "私",
@@ -6089,7 +6322,8 @@
    "kanji": [
     "悪"
    ],
-   "meaning_id": "buruk, jahat, jelek"
+   "meaning_id": "buruk, jahat, jelek",
+   "meaning_ja": "よくないことです。"
   },
   {
    "word": "踏む",
@@ -6132,7 +6366,8 @@
     "大",
     "抵"
    ],
-   "meaning_id": "umumnya, biasanya"
+   "meaning_id": "umumnya, biasanya",
+   "meaning_ja": "ふつうは、たいてい ということです。"
   },
   {
    "word": "鳴る",
@@ -6142,7 +6377,8 @@
    "kanji": [
     "鳴"
    ],
-   "meaning_id": "berbunyi, berdering"
+   "meaning_id": "berbunyi, berdering",
+   "meaning_ja": "音が 出ることです。"
   },
   {
    "word": "生きる",
@@ -6152,7 +6388,8 @@
    "kanji": [
     "生"
    ],
-   "meaning_id": "hidup"
+   "meaning_id": "hidup",
+   "meaning_ja": "いのちが ある ことです。"
   },
   {
    "word": "苦い",
@@ -6162,7 +6399,8 @@
    "kanji": [
     "苦"
    ],
-   "meaning_id": "pahit"
+   "meaning_id": "pahit",
+   "meaning_ja": "薬のような、いやな 味です。"
   },
   {
    "word": "沸く",
@@ -6206,7 +6444,8 @@
     "医",
     "学"
    ],
-   "meaning_id": "ilmu kedokteran"
+   "meaning_id": "ilmu kedokteran",
+   "meaning_ja": "病気を なおす ことを 調べる 学問です。"
   },
   {
    "word": "折る",
@@ -6216,7 +6455,8 @@
    "kanji": [
     "折"
    ],
-   "meaning_id": "mematahkan, melipat"
+   "meaning_id": "mematahkan, melipat",
+   "meaning_ja": "曲げて、二つに することです。"
   },
   {
    "word": "～会",
@@ -6228,7 +6468,8 @@
    ],
    "meaning_id": "pertemuan, rapat (akhiran)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "人が あつまる 集まりです。"
   },
   {
    "word": "聞こえる",
@@ -6238,7 +6479,8 @@
    "kanji": [
     "聞"
    ],
-   "meaning_id": "terdengar"
+   "meaning_id": "terdengar",
+   "meaning_ja": "音が 耳に 入ってくることです。"
   },
   {
    "word": "僕",
@@ -6289,7 +6531,8 @@
     "床",
     "屋"
    ],
-   "meaning_id": "tukang cukur, salon potong rambut"
+   "meaning_id": "tukang cukur, salon potong rambut",
+   "meaning_ja": "かみを 切る 店です。"
   },
   {
    "word": "運動",
@@ -6300,7 +6543,8 @@
     "運",
     "動"
    ],
-   "meaning_id": "olahraga, berolahraga"
+   "meaning_id": "olahraga, berolahraga",
+   "meaning_ja": "体を うごかすことです。"
   },
   {
    "word": "止む",
@@ -6310,7 +6554,8 @@
    "kanji": [
     "止"
    ],
-   "meaning_id": "berhenti, reda"
+   "meaning_id": "berhenti, reda",
+   "meaning_ja": "雨や 風が おさまることです。"
   },
   {
    "word": "表",
@@ -6320,7 +6565,8 @@
    "kanji": [
     "表"
    ],
-   "meaning_id": "permukaan, bagian depan, luar"
+   "meaning_id": "permukaan, bagian depan, luar",
+   "meaning_ja": "ものの おもてがわです。"
   },
   {
    "word": "大学生",
@@ -6332,7 +6578,8 @@
     "学",
     "生"
    ],
-   "meaning_id": "mahasiswa"
+   "meaning_id": "mahasiswa",
+   "meaning_ja": "大学で 学んでいる 人です。"
   },
   {
    "word": "運転手",
@@ -6356,7 +6603,8 @@
     "予",
     "習"
    ],
-   "meaning_id": "persiapan pelajaran (sebelum kelas)"
+   "meaning_id": "persiapan pelajaran (sebelum kelas)",
+   "meaning_ja": "ならう 前に、先に 勉強することです。"
   },
   {
    "word": "心配",
@@ -6367,7 +6615,8 @@
     "心",
     "配"
    ],
-   "meaning_id": "khawatir, cemas"
+   "meaning_id": "khawatir, cemas",
+   "meaning_ja": "わるいことが おきないかと、気に なることです。"
   },
   {
    "word": "別",
@@ -6377,7 +6626,8 @@
    "kanji": [
     "別"
    ],
-   "meaning_id": "lain, berbeda, terpisah"
+   "meaning_id": "lain, berbeda, terpisah",
+   "meaning_ja": "ほかの ものや、分けることです。"
   },
   {
    "word": "非常に",
@@ -6388,7 +6638,8 @@
     "非",
     "常"
    ],
-   "meaning_id": "sangat, luar biasa"
+   "meaning_id": "sangat, luar biasa",
+   "meaning_ja": "とても、ということです。"
   },
   {
    "word": "お宅",
@@ -6398,7 +6649,8 @@
    "kanji": [
     "宅"
    ],
-   "meaning_id": "rumah (Anda), kediaman"
+   "meaning_id": "rumah (Anda), kediaman",
+   "meaning_ja": "ほかの 人の 家を うやまう 言い方です。"
   },
   {
    "word": "柔らかい",
@@ -6450,7 +6702,8 @@
     "郊",
     "外"
    ],
-   "meaning_id": "pinggiran kota"
+   "meaning_id": "pinggiran kota",
+   "meaning_ja": "町の はずれの ところです。"
   },
   {
    "word": "売り場",
@@ -6472,7 +6725,8 @@
     "正",
     "月"
    ],
-   "meaning_id": "tahun baru"
+   "meaning_id": "tahun baru",
+   "meaning_ja": "年の はじめの お祝いの ときです。"
   },
   {
    "word": "規則",
@@ -6528,7 +6782,8 @@
     "失",
     "礼"
    ],
-   "meaning_id": "tidak sopan, permisi, maaf"
+   "meaning_id": "tidak sopan, permisi, maaf",
+   "meaning_ja": "れいぎに 合わないことです。あやまる ときにも 言います。"
   },
   {
    "word": "点",
@@ -6552,7 +6807,8 @@
     "懸",
     "命"
    ],
-   "meaning_id": "sekuat tenaga, dengan sungguh-sungguh"
+   "meaning_id": "sekuat tenaga, dengan sungguh-sungguh",
+   "meaning_ja": "力を 出しきって、がんばることです。"
   },
   {
    "word": "今度",
@@ -6563,7 +6819,8 @@
     "今",
     "度"
    ],
-   "meaning_id": "kali ini, lain kali, nanti"
+   "meaning_id": "kali ini, lain kali, nanti",
+   "meaning_ja": "こんどの ことや、つぎの ことです。"
   },
   {
    "word": "機会",
@@ -6574,7 +6831,8 @@
     "機",
     "会"
    ],
-   "meaning_id": "kesempatan, peluang"
+   "meaning_id": "kesempatan, peluang",
+   "meaning_ja": "ちょうど よい ときです。"
   },
   {
    "word": "建てる",
@@ -6595,7 +6853,8 @@
     "複",
     "雑"
    ],
-   "meaning_id": "rumit, kompleks"
+   "meaning_id": "rumit, kompleks",
+   "meaning_ja": "いろいろ 入りくんで、むずかしいことです。"
   },
   {
    "word": "彼",
@@ -6616,7 +6875,8 @@
     "布",
     "団"
    ],
-   "meaning_id": "futon, kasur lipat"
+   "meaning_id": "futon, kasur lipat",
+   "meaning_ja": "ねる ときに つかう、しくものと かけるものです。"
   },
   {
    "word": "大事",
@@ -6639,7 +6899,8 @@
     "贈",
     "物"
    ],
-   "meaning_id": "hadiah, kado"
+   "meaning_id": "hadiah, kado",
+   "meaning_ja": "気持ちを こめて、人に あげる ものです。"
   },
   {
    "word": "泥棒",
@@ -6687,7 +6948,8 @@
     "台",
     "風"
    ],
-   "meaning_id": "topan"
+   "meaning_id": "topan",
+   "meaning_ja": "強い 風と 雨を 運んでくる ものです。"
   },
   {
    "word": "日",
@@ -6731,7 +6993,8 @@
    "kanji": [
     "過"
    ],
-   "meaning_id": "melebihi, berlalu"
+   "meaning_id": "melebihi, berlalu",
+   "meaning_ja": "時が たつことや、決めた 分を こえることです。"
   },
   {
    "word": "葉",
@@ -6752,7 +7015,8 @@
     "必",
     "要"
    ],
-   "meaning_id": "perlu, penting, dibutuhkan"
+   "meaning_id": "perlu, penting, dibutuhkan",
+   "meaning_ja": "どうしても いることです。"
   },
   {
    "word": "課長",
@@ -6794,7 +7058,8 @@
      "sur": "止める",
      "sread": "とめる"
     }
-   ]
+   ],
+   "meaning_ja": "うごいている ものを、うごかなく することです。"
   },
   {
    "word": "～学部",
@@ -6891,7 +7156,8 @@
    "kanji": [
     "落"
    ],
-   "meaning_id": "jatuh"
+   "meaning_id": "jatuh",
+   "meaning_ja": "高い ところから 下へ おちることです。"
   },
   {
    "word": "悲しい",
@@ -6913,7 +7179,8 @@
     "学",
     "校"
    ],
-   "meaning_id": "sekolah menengah pertama (SMP)"
+   "meaning_id": "sekolah menengah pertama (SMP)",
+   "meaning_ja": "小学校の つぎに 行く 学校です。"
   },
   {
    "word": "祈る",
@@ -6943,7 +7210,8 @@
    "kanji": [
     "起"
    ],
-   "meaning_id": "membangunkan"
+   "meaning_id": "membangunkan",
+   "meaning_ja": "ねている 人を おこすことです。"
   },
   {
    "word": "致す",
@@ -6973,7 +7241,8 @@
    "kanji": [
     "赤"
    ],
-   "meaning_id": "bayi"
+   "meaning_id": "bayi",
+   "meaning_ja": "生まれて まもない 子どもです。"
   },
   {
    "word": "浅い",
@@ -7036,7 +7305,8 @@
    "kanji": [
     "思"
    ],
-   "meaning_id": "berpikir, merasa"
+   "meaning_id": "berpikir, merasa",
+   "meaning_ja": "心の 中で 考えることです。"
   },
   {
    "word": "時代",
@@ -7047,7 +7317,8 @@
     "時",
     "代"
    ],
-   "meaning_id": "zaman, era, periode"
+   "meaning_id": "zaman, era, periode",
+   "meaning_ja": "ある ながい 時の ひとまとまりです。"
   },
   {
    "word": "申し上げる",
@@ -7115,7 +7386,8 @@
    "kanji": [
     "触"
    ],
-   "meaning_id": "menyentuh, meraba"
+   "meaning_id": "menyentuh, meraba",
+   "meaning_ja": "手で そっと ふれることです。"
   },
   {
    "word": "建て",
@@ -7170,7 +7442,8 @@
     "季",
     "節"
    ],
-   "meaning_id": "musim"
+   "meaning_id": "musim",
+   "meaning_ja": "春・夏・秋・冬の ことです。"
   },
   {
    "word": "寄る",
@@ -7211,7 +7484,8 @@
     "残",
     "念"
    ],
-   "meaning_id": "sayang sekali, menyesal"
+   "meaning_id": "sayang sekali, menyesal",
+   "meaning_ja": "思いどおりに ならなくて、ざんねんな ことです。"
   },
   {
    "word": "畳",
@@ -7232,7 +7506,8 @@
     "丁",
     "寧"
    ],
-   "meaning_id": "sopan, teliti, hati-hati"
+   "meaning_id": "sopan, teliti, hati-hati",
+   "meaning_ja": "ていねいで、気を くばっていることです。"
   },
   {
    "word": "地理",
@@ -7243,7 +7518,8 @@
     "地",
     "理"
    ],
-   "meaning_id": "geografi"
+   "meaning_id": "geografi",
+   "meaning_ja": "土地の ようすを 調べる 学問です。"
   },
   {
    "word": "怖い",
@@ -7263,7 +7539,8 @@
    "kanji": [
     "包"
    ],
-   "meaning_id": "membungkus"
+   "meaning_id": "membungkus",
+   "meaning_ja": "ものの まわりを おおうことです。"
   },
   {
    "word": "無理",
@@ -7274,7 +7551,8 @@
     "無",
     "理"
    ],
-   "meaning_id": "tidak mungkin, mustahil, memaksakan diri"
+   "meaning_id": "tidak mungkin, mustahil, memaksakan diri",
+   "meaning_ja": "できないことや、むりやり することです。"
   },
   {
    "word": "会議室",
@@ -7286,7 +7564,8 @@
     "議",
     "室"
    ],
-   "meaning_id": "ruang rapat"
+   "meaning_id": "ruang rapat",
+   "meaning_ja": "話し合いを する 部屋です。"
   },
   {
    "word": "品物",
@@ -7309,7 +7588,8 @@
     "人",
     "形"
    ],
-   "meaning_id": "boneka"
+   "meaning_id": "boneka",
+   "meaning_ja": "人の 形を した おもちゃや かざりです。"
   },
   {
    "word": "利用",
@@ -7320,7 +7600,8 @@
     "利",
     "用"
    ],
-   "meaning_id": "penggunaan, pemanfaatan"
+   "meaning_id": "penggunaan, pemanfaatan",
+   "meaning_ja": "ものや しくみを つかうことです。"
   },
   {
    "word": "飾る",
@@ -7373,7 +7654,8 @@
    "kanji": [
     "投"
    ],
-   "meaning_id": "melempar"
+   "meaning_id": "melempar",
+   "meaning_ja": "手で ものを とおくへ 出すことです。"
   },
   {
    "word": "故障",
@@ -7386,7 +7668,8 @@
     "故",
     "障"
    ],
-   "meaning_id": "rusak, kerusakan (mesin)"
+   "meaning_id": "rusak, kerusakan (mesin)",
+   "meaning_ja": "機械が こわれて うごかないことです。"
   },
   {
    "word": "力",
@@ -7396,7 +7679,8 @@
    "kanji": [
     "力"
    ],
-   "meaning_id": "kekuatan, tenaga"
+   "meaning_id": "kekuatan, tenaga",
+   "meaning_ja": "ものを うごかす はたらきです。"
   },
   {
    "word": "受ける",
@@ -7406,7 +7690,8 @@
    "kanji": [
     "受"
    ],
-   "meaning_id": "menerima, mengikuti (ujian)"
+   "meaning_id": "menerima, mengikuti (ujian)",
+   "meaning_ja": "わたされた ものを 取ることや、テストを することです。"
   },
   {
    "word": "気分",
@@ -7429,7 +7714,8 @@
     "間",
     "違"
    ],
-   "meaning_id": "salah, keliru"
+   "meaning_id": "salah, keliru",
+   "meaning_ja": "正しくない ことを して しまうことです。"
   },
   {
    "word": "星",
@@ -7450,7 +7736,8 @@
     "場",
     "合"
    ],
-   "meaning_id": "keadaan, kasus, situasi"
+   "meaning_id": "keadaan, kasus, situasi",
+   "meaning_ja": "そういう ときの ことです。"
   },
   {
    "word": "足りる",
@@ -7495,7 +7782,8 @@
     "準",
     "備"
    ],
-   "meaning_id": "persiapan, bersiap-siap"
+   "meaning_id": "persiapan, bersiap-siap",
+   "meaning_ja": "あとで つかう ものを、先に そろえることです。"
   },
   {
    "word": "世界",
@@ -7517,7 +7805,8 @@
     "住",
     "所"
    ],
-   "meaning_id": "alamat"
+   "meaning_id": "alamat",
+   "meaning_ja": "すんでいる ところを あらわす 字です。"
   },
   {
    "word": "再来月",
@@ -7529,7 +7818,8 @@
     "来",
     "月"
    ],
-   "meaning_id": "bulan depannya lagi (dua bulan lagi)"
+   "meaning_id": "bulan depannya lagi (dua bulan lagi)",
+   "meaning_ja": "来月の つぎの 月です。"
   },
   {
    "word": "林",
@@ -7569,7 +7859,8 @@
    "kanji": [
     "線"
    ],
-   "meaning_id": "garis, kabel"
+   "meaning_id": "garis, kabel",
+   "meaning_ja": "細く 長い すじです。"
   },
   {
    "word": "戦争",
@@ -7580,7 +7871,8 @@
     "戦",
     "争"
    ],
-   "meaning_id": "perang"
+   "meaning_id": "perang",
+   "meaning_ja": "国と 国が たたかうことです。"
   },
   {
    "word": "決める",
@@ -7600,7 +7892,8 @@
    "kanji": [
     "調"
    ],
-   "meaning_id": "memeriksa, mencari tahu"
+   "meaning_id": "memeriksa, mencari tahu",
+   "meaning_ja": "分からない ことを、見て たしかめることです。"
   },
   {
    "word": "寝坊",
@@ -7611,7 +7904,8 @@
     "寝",
     "坊"
    ],
-   "meaning_id": "bangun kesiangan"
+   "meaning_id": "bangun kesiangan",
+   "meaning_ja": "朝 おそくまで ねて しまうことです。"
   },
   {
    "word": "光る",
@@ -7631,7 +7925,8 @@
    "kanji": [
     "夫"
    ],
-   "meaning_id": "suami"
+   "meaning_id": "suami",
+   "meaning_ja": "けっこんした 男の 人です。"
   },
   {
    "word": "雲",
@@ -7663,7 +7958,8 @@
     "行",
     "場"
    ],
-   "meaning_id": "bandara, lapangan terbang"
+   "meaning_id": "bandara, lapangan terbang",
+   "meaning_ja": "飛行機が 出たり 着いたり する ところです。"
   },
   {
    "word": "柔道",
@@ -7696,7 +7992,8 @@
     "務",
     "所"
    ],
-   "meaning_id": "kantor"
+   "meaning_id": "kantor",
+   "meaning_ja": "書類の しごとを する 部屋です。"
   },
   {
    "word": "連絡",
@@ -7751,7 +8048,8 @@
    "kanji": [
     "美"
    ],
-   "meaning_id": "indah, cantik"
+   "meaning_id": "indah, cantik",
+   "meaning_ja": "見て きれいだと 感じることです。"
   },
   {
    "word": "捨てる",
@@ -7783,7 +8081,8 @@
     "試",
     "合"
    ],
-   "meaning_id": "pertandingan"
+   "meaning_id": "pertandingan",
+   "meaning_ja": "どちらが 強いかを くらべることです。"
   },
   {
    "word": "適当",
@@ -7794,7 +8093,8 @@
     "適",
     "当"
    ],
-   "meaning_id": "cocok, pantas, sembarangan"
+   "meaning_id": "cocok, pantas, sembarangan",
+   "meaning_ja": "ちょうど よいことです。いいかげんな ことも 言います。"
   },
   {
    "word": "素晴らしい",
@@ -7805,7 +8105,8 @@
     "素",
     "晴"
    ],
-   "meaning_id": "hebat, luar biasa"
+   "meaning_id": "hebat, luar biasa",
+   "meaning_ja": "とても よくて、心を うたれることです。"
   },
   {
    "word": "美術館",
@@ -7828,7 +8129,8 @@
     "文",
     "法"
    ],
-   "meaning_id": "tata bahasa"
+   "meaning_id": "tata bahasa",
+   "meaning_ja": "言葉の ならべ方の きまりです。"
   },
   {
    "word": "終わり",
@@ -7838,7 +8140,8 @@
    "kanji": [
     "終"
    ],
-   "meaning_id": "akhir"
+   "meaning_id": "akhir",
+   "meaning_ja": "いちばん あとの ところです。"
   },
   {
    "word": "壁",
@@ -7870,7 +8173,8 @@
    "kanji": [
     "礼"
    ],
-   "meaning_id": "ucapan terima kasih, tanda terima kasih"
+   "meaning_id": "ucapan terima kasih, tanda terima kasih",
+   "meaning_ja": "ありがとうの 気持ちを あらわすことです。"
   },
   {
    "word": "親切",
@@ -7881,7 +8185,8 @@
     "親",
     "切"
    ],
-   "meaning_id": "baik hati, ramah"
+   "meaning_id": "baik hati, ramah",
+   "meaning_ja": "人に やさしく することです。"
   },
   {
    "word": "知らせる",
@@ -7891,7 +8196,8 @@
    "kanji": [
     "知"
    ],
-   "meaning_id": "memberitahu"
+   "meaning_id": "memberitahu",
+   "meaning_ja": "相手に つたえることです。"
   },
   {
    "word": "歯医者",
@@ -7903,7 +8209,8 @@
     "医",
     "者"
    ],
-   "meaning_id": "dokter gigi"
+   "meaning_id": "dokter gigi",
+   "meaning_ja": "歯を 見て なおす 人や その 病院です。"
   },
   {
    "word": "熱心",
@@ -7925,7 +8232,8 @@
    "kanji": [
     "始"
    ],
-   "meaning_id": "memulai"
+   "meaning_id": "memulai",
+   "meaning_ja": "そのことを はじめることです。"
   },
   {
    "word": "泣く",
@@ -7945,7 +8253,8 @@
    "kanji": [
     "治"
    ],
-   "meaning_id": "sembuh"
+   "meaning_id": "sembuh",
+   "meaning_ja": "病気や けがが よくなることです。"
   },
   {
    "word": "熱",
@@ -7977,7 +8286,8 @@
     "水",
     "道"
    ],
-   "meaning_id": "saluran air, air ledeng"
+   "meaning_id": "saluran air, air ledeng",
+   "meaning_ja": "水が とおる くだや、その しくみです。"
   },
   {
    "word": "匂い",
@@ -7998,7 +8308,8 @@
     "赤",
     "坊"
    ],
-   "meaning_id": "bayi"
+   "meaning_id": "bayi",
+   "meaning_ja": "生まれて まもない 子どもです。"
   },
   {
    "word": "事故",
@@ -8009,7 +8320,8 @@
     "事",
     "故"
    ],
-   "meaning_id": "kecelakaan"
+   "meaning_id": "kecelakaan",
+   "meaning_ja": "思いがけない、わるい できごとです。"
   },
   {
    "word": "変",
@@ -8019,7 +8331,8 @@
    "kanji": [
     "変"
    ],
-   "meaning_id": "aneh"
+   "meaning_id": "aneh",
+   "meaning_ja": "ふつうと ちがって、おかしいことです。"
   },
   {
    "word": "辞典",
@@ -8040,7 +8353,8 @@
    "kanji": [
     "残"
    ],
-   "meaning_id": "tersisa, tinggal"
+   "meaning_id": "tersisa, tinggal",
+   "meaning_ja": "あとに のこることです。"
   },
   {
    "word": "立てる",
@@ -8063,7 +8377,8 @@
    ],
    "meaning_id": "anggota (akhiran)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "その 仕事を する 人を あらわす 言い方です。"
   },
   {
    "word": "原因",
@@ -8076,7 +8391,8 @@
     "原",
     "因"
    ],
-   "meaning_id": "penyebab, sebab"
+   "meaning_id": "penyebab, sebab",
+   "meaning_ja": "そうなった もとです。"
   },
   {
    "word": "驚く",
@@ -8108,7 +8424,8 @@
     "場",
     "所"
    ],
-   "meaning_id": "tempat, lokasi"
+   "meaning_id": "tempat, lokasi",
+   "meaning_ja": "ものや 人が ある ところです。"
   },
   {
    "word": "答",
@@ -8118,7 +8435,8 @@
    "kanji": [
     "答"
    ],
-   "meaning_id": "jawaban"
+   "meaning_id": "jawaban",
+   "meaning_ja": "聞かれたことに 対する こたえです。"
   },
   {
    "word": "漬ける",
@@ -8139,7 +8457,8 @@
     "受",
     "付"
    ],
-   "meaning_id": "resepsionis, meja penerima tamu"
+   "meaning_id": "resepsionis, meja penerima tamu",
+   "meaning_ja": "さいしょに 用を 聞く ところです。"
   },
   {
    "word": "内",
@@ -8160,7 +8479,8 @@
    "kanji": [
     "増"
    ],
-   "meaning_id": "bertambah, meningkat"
+   "meaning_id": "bertambah, meningkat",
+   "meaning_ja": "数や 量が 多く なることです。"
   },
   {
    "word": "以下",
@@ -8192,7 +8512,8 @@
    "kanji": [
     "心"
    ],
-   "meaning_id": "hati, batin, pikiran"
+   "meaning_id": "hati, batin, pikiran",
+   "meaning_ja": "気持ちが うまれる ところです。"
   },
   {
    "word": "届ける",
@@ -8224,7 +8545,8 @@
     "景",
     "色"
    ],
-   "meaning_id": "pemandangan"
+   "meaning_id": "pemandangan",
+   "meaning_ja": "目に 見える、まわりの ようすです。"
   },
   {
    "word": "確か",
@@ -8234,7 +8556,8 @@
    "kanji": [
     "確"
    ],
-   "meaning_id": "pasti, yakin (kalau tidak salah)"
+   "meaning_id": "pasti, yakin (kalau tidak salah)",
+   "meaning_ja": "まちがいが ないことです。"
   },
   {
    "word": "食料品",
@@ -8268,7 +8591,8 @@
     "以",
     "内"
    ],
-   "meaning_id": "dalam batas, tidak lebih dari"
+   "meaning_id": "dalam batas, tidak lebih dari",
+   "meaning_ja": "その はんいを こえないことです。"
   },
   {
    "word": "予定",
@@ -8279,7 +8603,8 @@
     "予",
     "定"
    ],
-   "meaning_id": "rencana, jadwal"
+   "meaning_id": "rencana, jadwal",
+   "meaning_ja": "先に 決めてある ことです。"
   },
   {
    "word": "乾く",
@@ -8331,7 +8656,8 @@
    "kanji": [
     "細"
    ],
-   "meaning_id": "kecil, halus, terperinci"
+   "meaning_id": "kecil, halus, terperinci",
+   "meaning_ja": "一つ一つが とても 小さいことです。"
   },
   {
    "word": "塗る",
@@ -8341,7 +8667,8 @@
    "kanji": [
     "塗"
    ],
-   "meaning_id": "mengecat, mengoles"
+   "meaning_id": "mengecat, mengoles",
+   "meaning_ja": "薬や 色を、うすく ひろげることです。"
   },
   {
    "word": "ご主人",
@@ -8352,7 +8679,8 @@
     "主",
     "人"
    ],
-   "meaning_id": "suami (orang lain)"
+   "meaning_id": "suami (orang lain)",
+   "meaning_ja": "ほかの 人の 夫を よぶ 言い方です。"
   },
   {
    "word": "珍しい",
@@ -8385,7 +8713,8 @@
     "務",
     "員"
    ],
-   "meaning_id": "pegawai negeri"
+   "meaning_id": "pegawai negeri",
+   "meaning_ja": "国や 市の ために はたらく 人です。"
   },
   {
    "word": "お嬢さん",
@@ -8427,7 +8756,8 @@
    "kanji": [
     "形"
    ],
-   "meaning_id": "bentuk"
+   "meaning_id": "bentuk",
+   "meaning_ja": "見た目の かたちです。"
   },
   {
    "word": "運転",
@@ -8438,7 +8768,8 @@
     "運",
     "転"
    ],
-   "meaning_id": "mengemudi, mengendarai"
+   "meaning_id": "mengemudi, mengendarai",
+   "meaning_ja": "車や 機械を うごかすことです。"
   },
   {
    "word": "お土産",
@@ -8459,7 +8790,8 @@
    "kanji": [
     "消"
    ],
-   "meaning_id": "penghapus"
+   "meaning_id": "penghapus",
+   "meaning_ja": "えんぴつの 字を けす どうぐです。"
   },
   {
    "word": "旅館",
@@ -8501,7 +8833,8 @@
    "kanji": [
     "火"
    ],
-   "meaning_id": "api"
+   "meaning_id": "api",
+   "meaning_ja": "ものが もえて 出る、あつい 光です。"
   },
   {
    "word": "育てる",
@@ -8543,7 +8876,8 @@
     "乗",
     "物"
    ],
-   "meaning_id": "kendaraan"
+   "meaning_id": "kendaraan",
+   "meaning_ja": "人を はこぶ もののことです。"
   },
   {
    "word": "案内",
@@ -8554,7 +8888,8 @@
     "案",
     "内"
    ],
-   "meaning_id": "pemanduan, informasi"
+   "meaning_id": "pemanduan, informasi",
+   "meaning_ja": "行き方や ようすを 教えることです。"
   },
   {
    "word": "通う",
@@ -8620,7 +8955,8 @@
     "招",
     "待"
    ],
-   "meaning_id": "undangan"
+   "meaning_id": "undangan",
+   "meaning_ja": "人を よんで、もてなすことです。"
   },
   {
    "word": "鏡",
@@ -8641,7 +8977,8 @@
     "法",
     "律"
    ],
-   "meaning_id": "hukum, undang-undang"
+   "meaning_id": "hukum, undang-undang",
+   "meaning_ja": "国の きまりです。"
   },
   {
    "word": "進む",
@@ -8661,7 +8998,8 @@
    "kanji": [
     "楽"
    ],
-   "meaning_id": "menikmati"
+   "meaning_id": "menikmati",
+   "meaning_ja": "そのことを 楽しく 感じることです。"
   },
   {
    "word": "貿易",
@@ -8683,7 +9021,8 @@
     "反",
     "対"
    ],
-   "meaning_id": "menentang, oposisi, kebalikan"
+   "meaning_id": "menentang, oposisi, kebalikan",
+   "meaning_ja": "ぎゃくの ことや、さんせい しないことです。"
   },
   {
    "word": "申す",
@@ -8693,7 +9032,8 @@
    "kanji": [
     "申"
    ],
-   "meaning_id": "berkata (bentuk merendah dari 言う)"
+   "meaning_id": "berkata (bentuk merendah dari 言う)",
+   "meaning_ja": "「言う」の、へりくだった 言い方です。"
   },
   {
    "word": "試験",
@@ -8716,7 +9056,8 @@
     "面",
     "目"
    ],
-   "meaning_id": "rajin, serius, sungguh-sungguh"
+   "meaning_id": "rajin, serius, sungguh-sungguh",
+   "meaning_ja": "まじめで、ふざけないことです。"
   },
   {
    "word": "店員",
@@ -8727,7 +9068,8 @@
     "店",
     "員"
    ],
-   "meaning_id": "pegawai toko, pramuniaga"
+   "meaning_id": "pegawai toko, pramuniaga",
+   "meaning_ja": "店で はたらく 人です。"
   },
   {
    "word": "泊まる",
@@ -8748,7 +9090,8 @@
     "今",
     "夜"
    ],
-   "meaning_id": "malam ini"
+   "meaning_id": "malam ini",
+   "meaning_ja": "きょうの 夜です。"
   },
   {
    "word": "会話",
@@ -8759,7 +9102,8 @@
     "会",
     "話"
    ],
-   "meaning_id": "percakapan"
+   "meaning_id": "percakapan",
+   "meaning_ja": "人と 人が 話し合うことです。"
   },
   {
    "word": "空気",
@@ -8825,7 +9169,8 @@
    "kanji": [
     "味"
    ],
-   "meaning_id": "rasa"
+   "meaning_id": "rasa",
+   "meaning_ja": "口で 感じる あじです。"
   },
   {
    "word": "空港",
@@ -8882,7 +9227,8 @@
     "興",
     "味"
    ],
-   "meaning_id": "minat, ketertarikan"
+   "meaning_id": "minat, ketertarikan",
+   "meaning_ja": "もっと 知りたいと 思う 気持ちです。"
   },
   {
    "word": "引っ越す",
@@ -8904,7 +9250,8 @@
     "冷",
     "房"
    ],
-   "meaning_id": "pendingin udara, AC"
+   "meaning_id": "pendingin udara, AC",
+   "meaning_ja": "部屋を すずしく する しくみです。"
   },
   {
    "word": "都合",
@@ -8915,7 +9262,8 @@
     "都",
     "合"
    ],
-   "meaning_id": "keadaan, kenyamanan waktu"
+   "meaning_id": "keadaan, kenyamanan waktu",
+   "meaning_ja": "その ときの ようすや、できるかどうかです。"
   },
   {
    "word": "遠慮",
@@ -8947,7 +9295,8 @@
     "科",
     "学"
    ],
-   "meaning_id": "sains, ilmu pengetahuan"
+   "meaning_id": "sains, ilmu pengetahuan",
+   "meaning_ja": "ものごとを きちんと 調べる 学問です。"
   },
   {
    "word": "差し上げる",
@@ -9003,7 +9352,8 @@
     "予",
     "約"
    ],
-   "meaning_id": "pemesanan, reservasi"
+   "meaning_id": "pemesanan, reservasi",
+   "meaning_ja": "先に 場所や 時間を 取っておくことです。"
   },
   {
    "word": "凄い",
@@ -9036,7 +9386,8 @@
     "片",
     "付"
    ],
-   "meaning_id": "membereskan, merapikan"
+   "meaning_id": "membereskan, merapikan",
+   "meaning_ja": "ちらかった ものを きれいに することです。"
   },
   {
    "word": "写す",
@@ -9046,7 +9397,8 @@
    "kanji": [
     "写"
    ],
-   "meaning_id": "menyalin, memfoto"
+   "meaning_id": "menyalin, memfoto",
+   "meaning_ja": "同じように 書きうつすことです。"
   },
   {
    "word": "部長",
@@ -9069,7 +9421,8 @@
     "火",
     "事"
    ],
-   "meaning_id": "kebakaran"
+   "meaning_id": "kebakaran",
+   "meaning_ja": "建物などが もえる ことです。"
   },
   {
    "word": "足す",
@@ -9091,7 +9444,8 @@
     "教",
     "会"
    ],
-   "meaning_id": "gereja"
+   "meaning_id": "gereja",
+   "meaning_ja": "キリスト教の 人が あつまる 建物です。"
   },
   {
    "word": "彼ら",
@@ -9112,7 +9466,8 @@
     "一",
     "杯"
    ],
-   "meaning_id": "penuh, sepenuhnya"
+   "meaning_id": "penuh, sepenuhnya",
+   "meaning_ja": "いっぱいに なることや、コップ 一つ分の ことです。"
   },
   {
    "word": "男性",
@@ -9135,7 +9490,8 @@
     "理",
     "由"
    ],
-   "meaning_id": "alasan"
+   "meaning_id": "alasan",
+   "meaning_ja": "そうなった わけです。"
   },
   {
    "word": "生産",
@@ -9148,7 +9504,8 @@
     "生",
     "産"
    ],
-   "meaning_id": "produksi, memproduksi"
+   "meaning_id": "produksi, memproduksi",
+   "meaning_ja": "ものを 作り出すことです。"
   },
   {
    "word": "着物",
@@ -9190,7 +9547,8 @@
    "kanji": [
     "打"
    ],
-   "meaning_id": "memukul"
+   "meaning_id": "memukul",
+   "meaning_ja": "強く たたくことです。"
   },
   {
    "word": "謝る",
@@ -9211,7 +9569,8 @@
     "昼",
     "間"
    ],
-   "meaning_id": "siang hari"
+   "meaning_id": "siang hari",
+   "meaning_ja": "朝から 夕方までの、明るい 時間です。"
   },
   {
    "word": "教育",
@@ -9298,7 +9657,8 @@
     "来",
     "週"
    ],
-   "meaning_id": "dua minggu lagi"
+   "meaning_id": "dua minggu lagi",
+   "meaning_ja": "来週の つぎの 週です。"
   },
   {
    "word": "夢",
@@ -9339,7 +9699,8 @@
    "kanji": [
     "周"
    ],
-   "meaning_id": "sekeliling, sekitar"
+   "meaning_id": "sekeliling, sekitar",
+   "meaning_ja": "そのものの まわりです。"
   },
   {
    "word": "歴史",
@@ -9415,7 +9776,8 @@
     "随",
     "分"
    ],
-   "meaning_id": "sangat, luar biasa"
+   "meaning_id": "sangat, luar biasa",
+   "meaning_ja": "ずいぶん、とても ということです。"
   },
   {
    "word": "押し入れ",
@@ -9438,7 +9800,8 @@
     "電",
     "灯"
    ],
-   "meaning_id": "lampu listrik"
+   "meaning_id": "lampu listrik",
+   "meaning_ja": "電気で つく あかりです。"
   },
   {
    "word": "叱る",
@@ -9458,7 +9821,8 @@
    "kanji": [
     "変"
    ],
-   "meaning_id": "mengubah"
+   "meaning_id": "mengubah",
+   "meaning_ja": "前と ちがう ようすに することです。"
   },
   {
    "word": "講堂",
@@ -9479,7 +9843,8 @@
    "kanji": [
     "子"
    ],
-   "meaning_id": "anak"
+   "meaning_id": "anak",
+   "meaning_ja": "小さい 人のことです。"
   },
   {
    "word": "沸かす",
@@ -9499,7 +9864,8 @@
    "kanji": [
     "特"
    ],
-   "meaning_id": "khususnya, terutama"
+   "meaning_id": "khususnya, terutama",
+   "meaning_ja": "とりわけ、ということです。"
   },
   {
    "word": "空く",
@@ -9520,7 +9886,8 @@
     "計",
     "画"
    ],
-   "meaning_id": "rencana"
+   "meaning_id": "rencana",
+   "meaning_ja": "先に どう するかを 決めることです。"
   },
   {
    "word": "通り",
@@ -9554,7 +9921,8 @@
     "経",
     "済"
    ],
-   "meaning_id": "ekonomi"
+   "meaning_id": "ekonomi",
+   "meaning_ja": "お金や ものが うごく しくみです。"
   },
   {
    "word": "是非",
@@ -9585,7 +9953,8 @@
    "kanji": [
     "為"
    ],
-   "meaning_id": "demi, untuk kebaikan"
+   "meaning_id": "demi, untuk kebaikan",
+   "meaning_ja": "そのための、という 意味です。"
   },
   {
    "word": "変わる",
@@ -9595,7 +9964,8 @@
    "kanji": [
     "変"
    ],
-   "meaning_id": "berubah"
+   "meaning_id": "berubah",
+   "meaning_ja": "前と ちがう ようすに なることです。"
   },
   {
    "word": "以外",
@@ -9606,7 +9976,8 @@
     "以",
     "外"
    ],
-   "meaning_id": "selain, kecuali"
+   "meaning_id": "selain, kecuali",
+   "meaning_ja": "それを のぞいた、ほかの ものです。"
   },
   {
    "word": "済む",
@@ -9616,7 +9987,8 @@
    "kanji": [
     "済"
    ],
-   "meaning_id": "selesai, berakhir"
+   "meaning_id": "selesai, berakhir",
+   "meaning_ja": "そのことが おわることです。"
   },
   {
    "word": "市",
@@ -9648,7 +10020,8 @@
    "kanji": [
     "遊"
    ],
-   "meaning_id": "bermain"
+   "meaning_id": "bermain",
+   "meaning_ja": "楽しむために することです。"
   },
   {
    "word": "支度",
@@ -9659,7 +10032,8 @@
     "支",
     "度"
    ],
-   "meaning_id": "persiapan"
+   "meaning_id": "persiapan",
+   "meaning_ja": "あとで つかう ものを、先に そろえることです。"
   },
   {
    "word": "見える",
@@ -9669,7 +10043,8 @@
    "kanji": [
     "見"
    ],
-   "meaning_id": "terlihat, tampak"
+   "meaning_id": "terlihat, tampak",
+   "meaning_ja": "目に 入ってくることです。"
   },
   {
    "word": "十分",
@@ -9680,7 +10055,8 @@
     "十",
     "分"
    ],
-   "meaning_id": "cukup"
+   "meaning_id": "cukup",
+   "meaning_ja": "足りないところが ないことです。"
   },
   {
    "word": "音",
@@ -9690,7 +10066,8 @@
    "kanji": [
     "音"
    ],
-   "meaning_id": "suara, bunyi"
+   "meaning_id": "suara, bunyi",
+   "meaning_ja": "耳に 聞こえる ものです。"
   },
   {
    "word": "遠く",
@@ -9722,7 +10099,8 @@
    "kanji": [
     "折"
    ],
-   "meaning_id": "patah, menekuk, mengalah"
+   "meaning_id": "patah, menekuk, mengalah",
+   "meaning_ja": "曲がって、二つに なることです。"
   },
   {
    "word": "正しい",
@@ -9732,7 +10110,8 @@
    "kanji": [
     "正"
    ],
-   "meaning_id": "benar"
+   "meaning_id": "benar",
+   "meaning_ja": "まちがいが ないことです。"
   },
   {
    "word": "輸入",
@@ -9755,7 +10134,8 @@
     "返",
     "事"
    ],
-   "meaning_id": "balasan, jawaban"
+   "meaning_id": "balasan, jawaban",
+   "meaning_ja": "聞かれたことに、こたえることです。"
   },
   {
    "word": "都",
@@ -9776,7 +10156,8 @@
     "産",
     "業"
    ],
-   "meaning_id": "industri"
+   "meaning_id": "industri",
+   "meaning_ja": "ものを 作ったり 売ったり する しごとです。"
   },
   {
    "word": "伝える",
@@ -9797,7 +10178,8 @@
     "金",
     "持"
    ],
-   "meaning_id": "orang kaya"
+   "meaning_id": "orang kaya",
+   "meaning_ja": "お金を たくさん 持っている 人です。"
   },
   {
    "word": "説明",
@@ -9808,7 +10190,8 @@
     "説",
     "明"
    ],
-   "meaning_id": "penjelasan"
+   "meaning_id": "penjelasan",
+   "meaning_ja": "よく 分かるように 話すことです。"
   },
   {
    "word": "島",
@@ -9829,7 +10212,8 @@
     "道",
     "具"
    ],
-   "meaning_id": "alat, perkakas"
+   "meaning_id": "alat, perkakas",
+   "meaning_ja": "仕事に つかう ものです。"
   },
   {
    "word": "滑る",
@@ -9839,7 +10223,8 @@
    "kanji": [
     "滑"
    ],
-   "meaning_id": "tergelincir, licin"
+   "meaning_id": "tergelincir, licin",
+   "meaning_ja": "つるっと すべることです。"
   },
   {
    "word": "以上",
@@ -9862,7 +10247,8 @@
     "特",
     "急"
    ],
-   "meaning_id": "kereta ekspres terbatas (lebih cepat)"
+   "meaning_id": "kereta ekspres terbatas (lebih cepat)",
+   "meaning_ja": "とまる えきが とても 少ない、速い 電車です。"
   },
   {
    "word": "妻",
@@ -9882,7 +10268,8 @@
    "kanji": [
     "帰"
    ],
-   "meaning_id": "kepulangan"
+   "meaning_id": "kepulangan",
+   "meaning_ja": "かえる ことや、その みちのりです。"
   },
   {
    "word": "具合",
@@ -9895,7 +10282,8 @@
     "具",
     "合"
    ],
-   "meaning_id": "kondisi, keadaan (kesehatan)"
+   "meaning_id": "kondisi, keadaan (kesehatan)",
+   "meaning_ja": "体や 機械の ようすです。"
   },
   {
    "word": "堅; 硬; 固い",
@@ -9907,7 +10295,8 @@
     "硬",
     "固"
    ],
-   "meaning_id": "keras, kokoh"
+   "meaning_id": "keras, kokoh",
+   "meaning_ja": "かたくて、形が かわりにくいことです。"
   },
   {
    "word": "駐車場",
@@ -9919,7 +10308,8 @@
     "車",
     "場"
    ],
-   "meaning_id": "tempat parkir"
+   "meaning_id": "tempat parkir",
+   "meaning_ja": "車を とめる ところです。"
   },
   {
    "word": "危険",
@@ -9932,7 +10322,8 @@
     "危",
     "険"
    ],
-   "meaning_id": "bahaya, risiko"
+   "meaning_id": "bahaya, risiko",
+   "meaning_ja": "あぶないことです。"
   },
   {
    "word": "髪",
@@ -9942,7 +10333,8 @@
    "kanji": [
     "髪"
    ],
-   "meaning_id": "rambut"
+   "meaning_id": "rambut",
+   "meaning_ja": "頭に はえている 毛です。"
   },
   {
    "word": "天気予報",
@@ -9955,7 +10347,8 @@
     "予",
     "報"
    ],
-   "meaning_id": "ramalan cuaca"
+   "meaning_id": "ramalan cuaca",
+   "meaning_ja": "あしたの 天気を 先に 知らせる ものです。"
   },
   {
    "word": "彼女",
@@ -9988,7 +10381,8 @@
     "卒",
     "業"
    ],
-   "meaning_id": "kelulusan"
+   "meaning_id": "kelulusan",
+   "meaning_ja": "学校の 勉強を おえることです。"
   },
   {
    "word": "枝",
@@ -10009,7 +10403,8 @@
     "専",
     "門"
    ],
-   "meaning_id": "jurusan, keahlian khusus"
+   "meaning_id": "jurusan, keahlian khusus",
+   "meaning_ja": "とくに くわしく 学んだ 分野です。"
   },
   {
    "word": "送る",
@@ -10019,7 +10414,8 @@
    "kanji": [
     "送"
    ],
-   "meaning_id": "mengirim"
+   "meaning_id": "mengirim",
+   "meaning_ja": "ものや 人を、むこうへ とどけることです。"
   },
   {
    "word": "騒ぐ",
@@ -10050,7 +10446,8 @@
     "放",
     "送"
    ],
-   "meaning_id": "siaran, menyiarkan"
+   "meaning_id": "siaran, menyiarkan",
+   "meaning_ja": "テレビや ラジオで 広く つたえることです。"
   },
   {
    "word": "政治",
@@ -10061,7 +10458,8 @@
     "政",
     "治"
    ],
-   "meaning_id": "politik"
+   "meaning_id": "politik",
+   "meaning_ja": "国や 町を おさめる しごとです。"
   },
   {
    "word": "市民",
@@ -10093,7 +10491,8 @@
     "指",
     "輪"
    ],
-   "meaning_id": "cincin"
+   "meaning_id": "cincin",
+   "meaning_ja": "ゆびに はめる かざりです。"
   },
   {
    "word": "田舎",
@@ -10114,7 +10513,8 @@
    "kanji": [
     "見"
    ],
-   "meaning_id": "menemukan"
+   "meaning_id": "menemukan",
+   "meaning_ja": "さがして、そのものを 目に することです。"
   },
   {
    "word": "高校生",
@@ -10126,7 +10526,8 @@
     "校",
     "生"
    ],
-   "meaning_id": "siswa SMA"
+   "meaning_id": "siswa SMA",
+   "meaning_ja": "高校で 学んでいる 人です。"
   },
   {
    "word": "講義",
@@ -10137,7 +10538,8 @@
     "講",
     "義"
    ],
-   "meaning_id": "kuliah, ceramah"
+   "meaning_id": "kuliah, ceramah",
+   "meaning_ja": "大学などで 話して 教えることです。"
   },
   {
    "word": "昼休み",
@@ -10148,7 +10550,8 @@
     "昼",
     "休"
    ],
-   "meaning_id": "istirahat siang"
+   "meaning_id": "istirahat siang",
+   "meaning_ja": "昼の 食事と 休けいの 時間です。"
   },
   {
    "word": "忘れ物",
@@ -10184,7 +10587,8 @@
    "meaning_id": "lengan",
    "category": "身体",
    "care": true,
-   "sub": "上半身"
+   "sub": "上半身",
+   "meaning_ja": "かたから 手までの ところです。"
   },
   {
    "word": "訳",
@@ -10205,7 +10609,8 @@
     "承",
     "知"
    ],
-   "meaning_id": "persetujuan, menyanggupi"
+   "meaning_id": "persetujuan, menyanggupi",
+   "meaning_ja": "わかって、みとめることです。"
   },
   {
    "word": "日記",
@@ -10216,7 +10621,8 @@
     "日",
     "記"
    ],
-   "meaning_id": "buku harian"
+   "meaning_id": "buku harian",
+   "meaning_ja": "その日の ことを 書いておく 紙や 本です。"
   },
   {
    "word": "高校; 高等学校",
@@ -10231,7 +10637,8 @@
     "学",
     "校"
    ],
-   "meaning_id": "SMA, sekolah menengah atas"
+   "meaning_id": "SMA, sekolah menengah atas",
+   "meaning_ja": "中学校の つぎに 行く 学校です。"
   },
   {
    "word": "似る",
@@ -10263,7 +10670,8 @@
     "留",
     "守"
    ],
-   "meaning_id": "tidak ada di rumah, sedang keluar"
+   "meaning_id": "tidak ada di rumah, sedang keluar",
+   "meaning_ja": "家に いないことです。"
   },
   {
    "word": "割合",
@@ -10274,7 +10682,8 @@
     "割",
     "合"
    ],
-   "meaning_id": "rasio, persentase"
+   "meaning_id": "rasio, persentase",
+   "meaning_ja": "ぜんたいの 中で どれだけかを あらわす 数です。"
   },
   {
    "word": "寺",
@@ -10305,7 +10714,8 @@
     "普",
     "通"
    ],
-   "meaning_id": "biasa, umum"
+   "meaning_id": "biasa, umum",
+   "meaning_ja": "とくべつでは ない、いつもの ことです。"
   },
   {
    "word": "手伝う",
@@ -10328,7 +10738,8 @@
     "息",
     "子"
    ],
-   "meaning_id": "anak laki-laki (sebutan merendah)"
+   "meaning_id": "anak laki-laki (sebutan merendah)",
+   "meaning_ja": "自分の 男の 子どもです。"
   },
   {
    "word": "お子さん",
@@ -10338,7 +10749,8 @@
    "kanji": [
     "子"
    ],
-   "meaning_id": "anak (orang lain, sopan)"
+   "meaning_id": "anak (orang lain, sopan)",
+   "meaning_ja": "ほかの 人の 子どもを よぶ 言い方です。"
   },
   {
    "word": "会場",
@@ -10349,7 +10761,8 @@
     "会",
     "場"
    ],
-   "meaning_id": "tempat acara, lokasi pertemuan"
+   "meaning_id": "tempat acara, lokasi pertemuan",
+   "meaning_ja": "会を する ところです。"
   },
   {
    "word": "笑う",
@@ -10359,7 +10772,8 @@
    "kanji": [
     "笑"
    ],
-   "meaning_id": "tertawa, tersenyum"
+   "meaning_id": "tertawa, tersenyum",
+   "meaning_ja": "うれしくて 声や 顔に 出すことです。"
   },
   {
    "word": "運ぶ",
@@ -10401,7 +10815,8 @@
     "見",
     "舞"
    ],
-   "meaning_id": "menjenguk orang sakit"
+   "meaning_id": "menjenguk orang sakit",
+   "meaning_ja": "病気の 人を たずねることです。"
   },
   {
    "word": "席",
@@ -10411,7 +10826,8 @@
    "kanji": [
     "席"
    ],
-   "meaning_id": "kursi, tempat duduk"
+   "meaning_id": "kursi, tempat duduk",
+   "meaning_ja": "すわる ところです。"
   },
   {
    "word": "～様",
@@ -10423,7 +10839,8 @@
    ],
    "meaning_id": "Bapak/Ibu/Saudara (sebutan hormat)",
    "category": "語形成",
-   "sub": "接頭語・接尾語"
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "人の 名前に つけて、うやまう 言い方です。"
   },
   {
    "word": "ご存じ",
@@ -10433,7 +10850,8 @@
    "kanji": [
     "存"
    ],
-   "meaning_id": "mengetahui, kenal (bentuk hormat)"
+   "meaning_id": "mengetahui, kenal (bentuk hormat)",
+   "meaning_ja": "「知っている」の、うやまう 言い方です。"
   },
   {
    "word": "下がる",
@@ -10454,7 +10872,8 @@
    "kanji": [
     "字"
    ],
-   "meaning_id": "huruf, karakter tulisan"
+   "meaning_id": "huruf, karakter tulisan",
+   "meaning_ja": "書きあらわす しるしです。"
   },
   {
    "word": "褒める",
@@ -10484,7 +10903,8 @@
    "kanji": [
     "合"
    ],
-   "meaning_id": "cocok, pas"
+   "meaning_id": "cocok, pas",
+   "meaning_ja": "ぴったり 同じに なることです。"
   },
   {
    "word": "～代",
@@ -10507,7 +10927,8 @@
     "最",
     "後"
    ],
-   "meaning_id": "terakhir, akhir"
+   "meaning_id": "terakhir, akhir",
+   "meaning_ja": "いちばん おわりの ことです。"
   },
   {
    "word": "値段",
@@ -10518,7 +10939,8 @@
     "値",
     "段"
    ],
-   "meaning_id": "harga"
+   "meaning_id": "harga",
+   "meaning_ja": "ものを 買う ときの お金の 高さです。"
   },
   {
    "word": "退院",
@@ -10542,7 +10964,8 @@
     "覧",
     "会"
    ],
-   "meaning_id": "pameran"
+   "meaning_id": "pameran",
+   "meaning_ja": "作品を ならべて 見せる 会です。"
   },
   {
    "word": "久しぶり",
@@ -10563,7 +10986,8 @@
     "汽",
     "車"
    ],
-   "meaning_id": "kereta api (uap)"
+   "meaning_id": "kereta api (uap)",
+   "meaning_ja": "けむりを 出して 走る 電車です。"
   },
   {
    "word": "遅れる",
@@ -10583,7 +11007,8 @@
    "kanji": [
     "見"
    ],
-   "meaning_id": "ditemukan"
+   "meaning_id": "ditemukan",
+   "meaning_ja": "さがして いた ものが 出てくることです。"
   },
   {
    "word": "召し上がる",
@@ -10619,7 +11044,8 @@
    "meaning_id": "suntikan",
    "category": "医療",
    "care": true,
-   "sub": "薬・処置"
+   "sub": "薬・処置",
+   "meaning_ja": "はりで 薬を 体に 入れることです。"
   },
   {
    "word": "様",
@@ -10629,7 +11055,8 @@
    "kanji": [
     "様"
    ],
-   "meaning_id": "cara, bentuk"
+   "meaning_id": "cara, bentuk",
+   "meaning_ja": "やり方や ようすのことです。"
   },
   {
    "word": "最初",
@@ -10663,7 +11090,8 @@
     "安",
     "心"
    ],
-   "meaning_id": "tenang, lega, rasa aman"
+   "meaning_id": "tenang, lega, rasa aman",
+   "meaning_ja": "心配が なくなって、心が おちつくことです。"
   },
   {
    "word": "直る",
@@ -10673,7 +11101,8 @@
    "kanji": [
     "直"
    ],
-   "meaning_id": "menjadi baik/sembuh/terperbaiki"
+   "meaning_id": "menjadi baik/sembuh/terperbaiki",
+   "meaning_ja": "わるい ところが よく なることです。"
   },
   {
    "word": "集める",
@@ -10693,7 +11122,8 @@
    "kanji": [
     "直"
    ],
-   "meaning_id": "memperbaiki, membetulkan"
+   "meaning_id": "memperbaiki, membetulkan",
+   "meaning_ja": "わるい ところを よく することです。"
   },
   {
    "word": "続く",
@@ -10703,7 +11133,8 @@
    "kanji": [
     "続"
    ],
-   "meaning_id": "berlanjut, berlangsung terus"
+   "meaning_id": "berlanjut, berlangsung terus",
+   "meaning_ja": "そのままの 状たいが つづくことです。"
   },
   {
    "word": "先輩",
@@ -10714,7 +11145,8 @@
     "先",
     "輩"
    ],
-   "meaning_id": "senior"
+   "meaning_id": "senior",
+   "meaning_ja": "自分より 前から いる 人です。"
   },
   {
    "word": "約束",
@@ -10725,7 +11157,8 @@
     "約",
     "束"
    ],
-   "meaning_id": "janji, kesepakatan"
+   "meaning_id": "janji, kesepakatan",
+   "meaning_ja": "あとで そうすると 決めることです。"
   },
   {
    "word": "世話",
@@ -10736,7 +11169,8 @@
     "世",
     "話"
    ],
-   "meaning_id": "mengurus, merawat"
+   "meaning_id": "mengurus, merawat",
+   "meaning_ja": "人の めんどうを みることです。"
   },
   {
    "word": "近所",
@@ -10747,7 +11181,8 @@
     "近",
     "所"
    ],
-   "meaning_id": "lingkungan sekitar, tetangga"
+   "meaning_id": "lingkungan sekitar, tetangga",
+   "meaning_ja": "家の 近くの ところや、そこに すむ 人です。"
   },
   {
    "word": "将来",
@@ -10758,7 +11193,8 @@
     "将",
     "来"
    ],
-   "meaning_id": "masa depan"
+   "meaning_id": "masa depan",
+   "meaning_ja": "これから 先の ことです。"
   },
   {
    "word": "億",
@@ -10779,7 +11215,8 @@
     "数",
     "学"
    ],
-   "meaning_id": "matematika"
+   "meaning_id": "matematika",
+   "meaning_ja": "数や 形を 考える 学問です。"
   },
   {
    "word": "文化",
@@ -10790,7 +11227,8 @@
     "文",
     "化"
    ],
-   "meaning_id": "budaya"
+   "meaning_id": "budaya",
+   "meaning_ja": "その 土地の 暮らし方や 考え方です。"
   },
   {
    "word": "払う",
@@ -10811,7 +11249,8 @@
     "習",
     "慣"
    ],
-   "meaning_id": "kebiasaan, adat"
+   "meaning_id": "kebiasaan, adat",
+   "meaning_ja": "いつも して いることです。"
   },
   {
    "word": "焼ける",
@@ -10841,7 +11280,8 @@
    "kanji": [
     "冷"
    ],
-   "meaning_id": "menjadi dingin"
+   "meaning_id": "menjadi dingin",
+   "meaning_ja": "温どが 下がって、つめたく なることです。"
   },
   {
    "word": "点く",
@@ -10874,7 +11314,8 @@
     "格",
     "好"
    ],
-   "meaning_id": "penampilan, bentuk, gaya"
+   "meaning_id": "penampilan, bentuk, gaya",
+   "meaning_ja": "見た目の ようすです。"
   },
   {
    "word": "続ける",
@@ -10884,7 +11325,8 @@
    "kanji": [
     "続"
    ],
-   "meaning_id": "melanjutkan, meneruskan"
+   "meaning_id": "melanjutkan, meneruskan",
+   "meaning_ja": "止めないで、そのまま することです。"
   },
   {
    "word": "落とす",
@@ -10894,7 +11336,8 @@
    "kanji": [
     "落"
    ],
-   "meaning_id": "menjatuhkan, kehilangan"
+   "meaning_id": "menjatuhkan, kehilangan",
+   "meaning_ja": "ものを 下に おとすことや、なくすことです。"
   },
   {
    "word": "出発",
@@ -10917,7 +11360,8 @@
     "拝",
     "見"
    ],
-   "meaning_id": "melihat (bentuk merendah)"
+   "meaning_id": "melihat (bentuk merendah)",
+   "meaning_ja": "「見る」の、へりくだった 言い方です。"
   },
   {
    "word": "割れる",
@@ -10954,7 +11398,8 @@
     "聞",
     "社"
    ],
-   "meaning_id": "perusahaan surat kabar"
+   "meaning_id": "perusahaan surat kabar",
+   "meaning_ja": "新聞を 作る 会社です。"
   },
   {
    "word": "回る、回す",
@@ -11009,7 +11454,8 @@
    "kanji": [
     "倒"
    ],
-   "meaning_id": "roboh, jatuh, tumbang"
+   "meaning_id": "roboh, jatuh, tumbang",
+   "meaning_ja": "立っていた ものが、たおれることです。"
   },
   {
    "word": "考える",
@@ -11029,7 +11475,8 @@
    "kanji": [
     "向"
    ],
-   "meaning_id": "menghadap, menuju"
+   "meaning_id": "menghadap, menuju",
+   "meaning_ja": "その ほうへ 進むことです。"
   },
   {
    "word": "自由",
@@ -11040,7 +11487,8 @@
     "自",
     "由"
    ],
-   "meaning_id": "kebebasan"
+   "meaning_id": "kebebasan",
+   "meaning_ja": "したいように できることです。"
   },
   {
    "word": "仕方",
@@ -11051,7 +11499,8 @@
     "仕",
     "方"
    ],
-   "meaning_id": "cara (melakukan sesuatu)"
+   "meaning_id": "cara (melakukan sesuatu)",
+   "meaning_ja": "やり方の ことです。"
   },
   {
    "word": "首",
@@ -11075,7 +11524,8 @@
    "kanji": [
     "程"
    ],
-   "meaning_id": "tingkat, kadar"
+   "meaning_id": "tingkat, kadar",
+   "meaning_ja": "どのくらいかを あらわす 言い方です。"
   },
   {
    "word": "代わり",
@@ -11096,7 +11546,8 @@
     "失",
     "敗"
    ],
-   "meaning_id": "kegagalan, kesalahan"
+   "meaning_id": "kegagalan, kesalahan",
+   "meaning_ja": "うまく いかないことです。"
   },
   {
    "word": "工業",
@@ -11107,7 +11558,8 @@
     "工",
     "業"
    ],
-   "meaning_id": "industri (manufaktur)"
+   "meaning_id": "industri (manufaktur)",
+   "meaning_ja": "ものを 作る しごとです。"
   },
   {
    "word": "移る",
@@ -11117,7 +11569,8 @@
    "kanji": [
     "移"
    ],
-   "meaning_id": "pindah, berpindah"
+   "meaning_id": "pindah, berpindah",
+   "meaning_ja": "ほかの ところへ うつることです。"
   },
   {
    "word": "研究室",
@@ -11129,7 +11582,8 @@
     "究",
     "室"
    ],
-   "meaning_id": "ruang penelitian, laboratorium"
+   "meaning_id": "ruang penelitian, laboratorium",
+   "meaning_ja": "くわしく 調べる ための 部屋です。"
   },
   {
    "word": "工場",
@@ -11140,7 +11594,8 @@
     "工",
     "場"
    ],
-   "meaning_id": "pabrik"
+   "meaning_id": "pabrik",
+   "meaning_ja": "ものを 作る 建物です。"
   },
   {
    "word": "紹介",
@@ -11214,7 +11669,8 @@
     "両",
     "方"
    ],
-   "meaning_id": "kedua-duanya, keduanya"
+   "meaning_id": "kedua-duanya, keduanya",
+   "meaning_ja": "二つとも、ということです。"
   },
   {
    "word": "汚れる",
@@ -11235,7 +11691,8 @@
     "水",
     "泳"
    ],
-   "meaning_id": "renang"
+   "meaning_id": "renang",
+   "meaning_ja": "水の 中を およぐことです。"
   },
   {
    "word": "経験",
@@ -11246,7 +11703,8 @@
     "経",
     "験"
    ],
-   "meaning_id": "pengalaman"
+   "meaning_id": "pengalaman",
+   "meaning_ja": "じっさいに して みた ことです。"
   },
   {
    "word": "勝つ",
@@ -11277,7 +11735,8 @@
     "警",
     "察"
    ],
-   "meaning_id": "polisi"
+   "meaning_id": "polisi",
+   "meaning_ja": "町の 安全を まもる ところです。"
   },
   {
    "word": "取り替える",
@@ -11288,7 +11747,8 @@
     "取",
     "替"
    ],
-   "meaning_id": "menukar, mengganti"
+   "meaning_id": "menukar, mengganti",
+   "meaning_ja": "古い ものを、新しい ものに かえることです。"
   },
   {
    "word": "急ぐ",
@@ -11298,7 +11758,8 @@
    "kanji": [
     "急"
    ],
-   "meaning_id": "bergegas, terburu-buru"
+   "meaning_id": "bergegas, terburu-buru",
+   "meaning_ja": "はやく しようと することです。"
   },
   {
    "word": "簡単",
@@ -11319,7 +11780,8 @@
    "kanji": [
     "参"
    ],
-   "meaning_id": "pergi/datang (bentuk merendah)"
+   "meaning_id": "pergi/datang (bentuk merendah)",
+   "meaning_ja": "「行く・来る」の、へりくだった 言い方です。"
   },
   {
    "word": "全然",
@@ -11330,7 +11792,8 @@
     "全",
     "然"
    ],
-   "meaning_id": "sama sekali (tidak)"
+   "meaning_id": "sama sekali (tidak)",
+   "meaning_ja": "まったく、ぜんぜん ということです。"
   },
   {
    "word": "特別",
@@ -11341,7 +11804,8 @@
     "特",
     "別"
    ],
-   "meaning_id": "khusus, istimewa"
+   "meaning_id": "khusus, istimewa",
+   "meaning_ja": "ほかとは ちがう、とくべつな ことです。"
   },
   {
    "word": "復習",
@@ -11363,7 +11827,8 @@
     "間",
     "合"
    ],
-   "meaning_id": "sempat, tepat waktu"
+   "meaning_id": "sempat, tepat waktu",
+   "meaning_ja": "決めた 時こくに おくれないことです。"
   },
   {
    "word": "役に立つ",
@@ -11374,7 +11839,8 @@
     "役",
     "立"
    ],
-   "meaning_id": "berguna, bermanfaat"
+   "meaning_id": "berguna, bermanfaat",
+   "meaning_ja": "つかうと たすかることです。"
   },
   {
    "word": "真中",
@@ -11385,7 +11851,8 @@
     "真",
     "中"
    ],
-   "meaning_id": "tengah, pusat"
+   "meaning_id": "tengah, pusat",
+   "meaning_ja": "まんなかの ところです。"
   },
   {
    "word": "戻る",
@@ -11395,7 +11862,8 @@
    "kanji": [
     "戻"
    ],
-   "meaning_id": "kembali"
+   "meaning_id": "kembali",
+   "meaning_ja": "もとの ところへ かえることです。"
   },
   {
    "word": "研究",
@@ -11426,7 +11894,8 @@
    "kanji": [
     "込"
    ],
-   "meaning_id": "ramai, penuh sesak"
+   "meaning_id": "ramai, penuh sesak",
+   "meaning_ja": "人や ものが 多くて、いっぱいに なることです。"
   },
   {
    "word": "この頃",
@@ -11436,7 +11905,8 @@
    "kanji": [
     "頃"
    ],
-   "meaning_id": "akhir-akhir ini"
+   "meaning_id": "akhir-akhir ini",
+   "meaning_ja": "さいきんの ことです。"
   },
   {
    "word": "訪ねる",
@@ -11446,7 +11916,8 @@
    "kanji": [
     "訪"
    ],
-   "meaning_id": "mengunjungi"
+   "meaning_id": "mengunjungi",
+   "meaning_ja": "人の ところへ 行くことです。"
   },
   {
    "word": "下げる",
@@ -11468,7 +11939,8 @@
     "花",
     "見"
    ],
-   "meaning_id": "melihat bunga sakura"
+   "meaning_id": "melihat bunga sakura",
+   "meaning_ja": "さくらの 花を 見に 行くことです。"
   },
   {
    "word": "途中",
@@ -11479,7 +11951,8 @@
     "途",
     "中"
    ],
-   "meaning_id": "di tengah jalan, dalam perjalanan"
+   "meaning_id": "di tengah jalan, dalam perjalanan",
+   "meaning_ja": "まだ おわって いない ところです。"
   },
   {
    "word": "入院",
@@ -11502,7 +11975,8 @@
     "乗",
     "換"
    ],
-   "meaning_id": "pindah kereta/bus, transit"
+   "meaning_id": "pindah kereta/bus, transit",
+   "meaning_ja": "ほかの 電車や バスに 乗りかえることです。"
   },
   {
    "word": "別れる",
@@ -11512,7 +11986,8 @@
    "kanji": [
     "別"
    ],
-   "meaning_id": "berpisah"
+   "meaning_id": "berpisah",
+   "meaning_ja": "いっしょに いた 人と はなれることです。"
   },
   {
    "word": "～町",
@@ -11574,7 +12049,8 @@
     "相",
     "談"
    ],
-   "meaning_id": "konsultasi, berunding"
+   "meaning_id": "konsultasi, berunding",
+   "meaning_ja": "こまった ことを 人に 話して、いっしょに 考えることです。"
   },
   {
    "word": "眠る",
@@ -11629,7 +12105,8 @@
    "kanji": [
     "陰"
    ],
-   "meaning_id": "berkat"
+   "meaning_id": "berkat",
+   "meaning_ja": "ほかの 人の たすけの ことです。"
   },
   {
    "word": "娘",
@@ -11649,7 +12126,8 @@
    "kanji": [
     "湯"
    ],
-   "meaning_id": "air panas"
+   "meaning_id": "air panas",
+   "meaning_ja": "あたためた 水です。"
   },
   {
    "word": "競争",
@@ -11671,7 +12149,8 @@
     "会",
     "議"
    ],
-   "meaning_id": "rapat, pertemuan"
+   "meaning_id": "rapat, pertemuan",
+   "meaning_ja": "人が あつまって 話し合うことです。"
   },
   {
    "word": "湖",
@@ -11702,7 +12181,8 @@
     "生",
     "活"
    ],
-   "meaning_id": "kehidupan, hidup"
+   "meaning_id": "kehidupan, hidup",
+   "meaning_ja": "毎日を すごすことです。"
   },
   {
    "word": "糸",
@@ -11723,7 +12203,8 @@
     "関",
     "係"
    ],
-   "meaning_id": "hubungan"
+   "meaning_id": "hubungan",
+   "meaning_ja": "ものと ものの つながりです。"
   },
   {
    "word": "～目",
@@ -11746,7 +12227,8 @@
     "番",
     "組"
    ],
-   "meaning_id": "acara (siaran)"
+   "meaning_id": "acara (siaran)",
+   "meaning_ja": "テレビや ラジオで 流す もののことです。"
   },
   {
    "word": "急",
@@ -11756,7 +12238,8 @@
    "kanji": [
     "急"
    ],
-   "meaning_id": "mendadak, mendesak, curam"
+   "meaning_id": "mendadak, mendesak, curam",
+   "meaning_ja": "きゅうに、ということです。"
   },
   {
    "word": "棚",
@@ -11788,7 +12271,8 @@
     "輸",
     "出"
    ],
-   "meaning_id": "ekspor"
+   "meaning_id": "ekspor",
+   "meaning_ja": "外国へ ものを 売って 出すことです。"
   },
   {
    "word": "嬉しい",
@@ -11809,7 +12293,8 @@
     "神",
     "社"
    ],
-   "meaning_id": "kuil Shinto"
+   "meaning_id": "kuil Shinto",
+   "meaning_ja": "日本の 神を まつる ところです。"
   },
   {
    "word": "大分",
@@ -11831,7 +12316,8 @@
    "kanji": [
     "楽"
    ],
-   "meaning_id": "kesenangan, hal yang dinantikan"
+   "meaning_id": "kesenangan, hal yang dinantikan",
+   "meaning_ja": "あとで 来るのが うれしい ことです。"
   },
   {
    "word": "趣味",
@@ -11853,7 +12339,8 @@
     "電",
     "報"
    ],
-   "meaning_id": "telegram"
+   "meaning_id": "telegram",
+   "meaning_ja": "みじかい 知らせを 送る しくみです。"
   },
   {
    "word": "家内",
@@ -11864,7 +12351,8 @@
     "家",
     "内"
    ],
-   "meaning_id": "istri (saya)"
+   "meaning_id": "istri (saya)",
+   "meaning_ja": "自分の 妻を よぶ 言い方です。"
   },
   {
    "word": "指",
@@ -11886,7 +12374,8 @@
     "社",
     "会"
    ],
-   "meaning_id": "masyarakat"
+   "meaning_id": "masyarakat",
+   "meaning_ja": "人が いっしょに くらす 世の中です。"
   },
   {
    "word": "作法",
@@ -79858,7 +80347,8 @@
     "知"
    ],
    "meaning_id": "tahu, mengetahui",
-   "category": "基本語"
+   "category": "基本語",
+   "meaning_ja": "そのことを 頭の 中に 持っていることです。"
   },
   {
    "word": "いたす",
