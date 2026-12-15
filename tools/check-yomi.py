@@ -124,8 +124,17 @@ def kumitate(word, read):
     return False
 
 # ── 読む ────────────────────────────────────────────────
-files = sorted(f for f in glob.glob(R + 'vocab-*.json')
-               if not f.endswith('/vocab.json'))
+# **名前で 決め打ちに しない**（2026-12-15・z108）。
+# `vocab-kanren.json`（反対語）を 足したら、語彙ファイルと まちがえて
+# `KeyError: 'words'` で 落ちた。**`words` を 持つ ファイルだけ**を 見る。
+def _isvocab(f):
+    if f.endswith('/vocab.json'):
+        return False
+    try:
+        return isinstance(json.load(io.open(f, encoding='utf-8')).get('words'), list)
+    except Exception:
+        return False
+files = sorted(f for f in glob.glob(R + 'vocab-*.json') if _isvocab(f))
 big = {w['word']: w for w in
        json.load(io.open(R + 'vocab-data.json', encoding='utf-8'))['words']}
 
