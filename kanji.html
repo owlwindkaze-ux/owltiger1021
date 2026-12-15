@@ -621,6 +621,8 @@ footer a{color:var(--blue)}
            熟語の意味に つながることを 見せる。データは 足していない。 -->
       <div id="vmNari" style="display:none;font-size:.92rem;line-height:1.85;
         background:var(--blue-l);border-radius:8px;padding:.5rem .7rem;margin-bottom:.6rem"></div>
+      <!-- **反対語と、似ていて まぎれる 言葉**（2026-12-15・SPEC 2.6-z108） -->
+      <div id="vmKanren" style="display:none;margin-bottom:.6rem"></div>
       <div class="grid" id="vmKanji" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div>
     </div>
     <div class="sec" style="text-align:center;margin-bottom:.6rem">
@@ -729,7 +731,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-15c';   // 更新日（版）
+const VERSION = '2026-12-15d';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1354,6 +1356,9 @@ let vModalWord = null;
 function openVocab(word) {
   const w = VBYW[word]; if (!w) return;
   vModalWord = word;
+  /* 反対語・まぎれる言葉（z108）。読めていなければ 読み、あとで 出し直す。
+     **無くても こわれない。** */
+  if (!KANREN) loadKanren().then(() => { if (vModalWord === word) showKanren(w); });
   $('#vmTags').innerHTML = `<span class="t lv">${w.level}</span>` + (w.category ? `<span class="t kun">${w.category}</span>` : '')
     + (w.sub ? `<span class="t on-">${w.sub}</span>` : '');
   $('#vmWord').textContent = w.word;
@@ -1385,6 +1390,7 @@ function openVocab(word) {
     : `<div class="kcard" style="opacity:.55"><div class="ch">${c}</div><div class="body"><div class="mean">（未収録 / belum ada）</div></div></div>`);
   $('#vmKanji').innerHTML = cards.join('') || '<p class="hint">—</p>';
   showNari(w);
+  showKanren(w);
   paintState($('#vmState'), vprogress[word], $('#vmOk'), $('#vmNg'), $('#vmClr'));
   $('#vov').classList.add('on'); document.body.style.overflow = 'hidden';
 }
@@ -1794,6 +1800,70 @@ function buildSyn() {
     if (!SYN[a].length) delete SYN[a];
   });
 }
+
+/* ---------- 反対語・まぎれる言葉（2026-12-15・SPEC 2.6-z108）----------
+   持ち主から「解り難い語彙や熟語、文型を詳しく説明してくれるメニュー」。
+   A（なりたち）・B（やさしい日本語100%）・C（文型の使い分け）に つづく **D**。
+
+   語彙データには **反対語の 欄が 1つも 無かった。**
+   意味の 文字列で 類義語を 作る 手は、z98 で **同じ語の 別の書き方を
+   66組 拾って しまう**ことが 分かっている。so 手で 選ぶ。
+
+   **2種類 ある。**
+     反対語（67組）   … 暑い⇔寒い。N5・N4の 基本語が ほとんど。
+     まぎれる言葉（11組）… 誤嚥／誤飲 のように **取りちがえると あぶない** もの。
+                        こちらは **ちがいを 一行** 付ける。
+
+   **もとの vocab-*.json は さわらない。**別ファイルに 分け、
+   **あれば 出す／無ければ 出さない**に した。 */
+let KANREN = null, kanrenPromise = null;
+function loadKanren() {
+  return kanrenPromise || (kanrenPromise = fetch('vocab-kanren.json', { cache: 'no-cache' })
+    .then(r => r.json()).then(j => (KANREN = j)).catch(() => (KANREN = { hantai: [], magire: [] })));
+}
+/* 反対語の 札を 押したら、その語の カードへ 行く（z108）。
+   もどれるように、いまの語を navStack に 積む。 */
+document.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('.kw[data-kw]');
+  if (!b || !b.closest('#vmKanren')) return;
+  const to = b.getAttribute('data-kw');
+  if (!VBYW[to]) return;
+  navStack.push({ type: 'vocab', key: vModalWord });
+  openVocab(to);
+});
+function showKanren(w) {
+  const box = $('#vmKanren');
+  if (!KANREN) { box.style.display = 'none'; return; }
+  const word = w.word;
+  const han = (KANREN.hantai || []).filter(p => p[0] === word || p[1] === word)
+    .map(p => (p[0] === word ? p[1] : p[0]));
+  const mag = (KANREN.magire || []).filter(m => m.a === word || m.b === word);
+  if (!han.length && !mag.length) { box.style.display = 'none'; return; }
+  const chip = x => {
+    const o = VBYW[x];
+    return `<button class="kw" data-kw="${h(x)}" style="border:1.5px solid var(--line);
+      background:var(--card);border-radius:999px;padding:.22rem .6rem;margin:.15rem .25rem .15rem 0;
+      font-size:.9rem;cursor:pointer"><b>${h(x)}</b>${o ? `<span style="color:var(--muted);
+      font-size:.8rem"> ${h(o.meaning_id || '')}</span>` : ''}</button>`;
+  };
+  let s = '';
+  if (han.length) s += `<div style="font-size:.8rem;color:var(--muted);font-weight:700">` +
+    `LAWAN KATA ／ 反対の 言葉</div><div>${han.map(chip).join('')}</div>`;
+  mag.forEach(m => {
+    const other = m.a === word ? m.b : m.a;
+    s += `<div style="margin-top:.45rem;border-left:3px solid ${m['危'] ? 'var(--red)' : 'var(--blue)'};
+      background:${m['危'] ? '#fef2f2' : 'var(--blue-l)'};border-radius:0 8px 8px 0;padding:.45rem .7rem">
+      <div style="font-size:.8rem;color:var(--muted);font-weight:700">` +
+      (m['危'] ? '⚠️ HATI-HATI ／ 取りちがえ に 注意' : 'MIRIP ／ 似ていて まぎれる') +
+      `</div>${chip(other)}<div style="font-size:.88rem;line-height:1.8;margin-top:.2rem">` +
+      mdb(m.d) + `</div><div style="font-size:.84rem;font-style:italic;color:var(--muted);
+      line-height:1.7">${h(m.d_id || '')}</div></div>`;
+  });
+  box.innerHTML = s;
+  box.style.display = 'block';
+}
+/** **太字だけ** 通す（h() したあとに 戻す）。 */
+function mdb(s) { return h(s || '').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>'); }
 
 /* ---------- なりたち（2026-12-15・SPEC 2.6-z106）----------
    持ち主から「**解り難い語彙や熟語、文型を詳しく説明してくれるメニューを
