@@ -208,6 +208,16 @@ footer a{color:var(--green)}
   .qtext{font-size:1.08rem}
   .setup .fld>span{min-width:100%}
 }
+
+/* 使い分けの 表（2026-12-15・z107） */
+.tw .twt{font-weight:800;margin-bottom:.25rem}
+.tw .twh{font-size:.86rem;color:#55606c;margin-bottom:.45rem;line-height:1.7}
+.twtb{border-collapse:collapse;width:100%;font-size:.88rem}
+.twtb td{border-top:1px solid #dde5ec;padding:.4rem .2rem;vertical-align:top;line-height:1.7}
+.twtb tr:first-child td{border-top:0}
+.twtb td.p{white-space:nowrap;padding-right:.7rem;color:#0e7a52;font-weight:700}
+.twtb tr.me td{background:#f2fbf7}
+.twtb tr.me td.p{color:#0b5c3e}
 </style>
 </head>
 <body>
@@ -415,7 +425,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-grammar-progress-v1', LANGKEY = 'jlpt-kanji-lang';
 /* 版（更新日）。grammar.json の "app_version" と必ず同じ値にすること。
    ずれていると、アプリが「古いHTMLを表示している」と判断して自動で読み込み直します。 */
-const VERSION = '2026-12-15b';
+const VERSION = '2026-12-15c';
 
 let DATA = [], BYID = {}, LEVELS = [], CATS = [];
 /* レベルごとの読み込み用。IDXFILES=目次、LOADED=読み込みずみのレベル、
@@ -474,6 +484,28 @@ function ensureLevel(lv) {
 }
 /** すべてのレベルを読み込む（「すべて」「横断検索」「学習状況」で必要） */
 function ensureAll() { return Promise.all(LEVELS.map(lv => ensureLevel(lv))).then(() => {}); }
+
+/* ---- 使い分け（2026-12-15・SPEC 2.6-z107）----
+   持ち主から「**解り難い語彙や熟語、文型を詳しく説明してくれるメニューを
+   作りたい**」。語彙は なりたちと やさしい日本語で 埋めた（z106）。
+   **文型に のこっていたのが「似た文型の 使い分け」**である。
+
+   `also` は「N2でも 出る」という 印で、**似た文型の データでは なかった。**
+   同じ分類に 17〜24項目 ある組も あるので、**ぜんぶ ならべても 読めない。**
+   そこで **まぎれる 組だけ**を 手で 選び、ちがいを 一行で 書いた（11組31項目）。
+
+   **もとの grammar-*.json は さわらない。**別ファイルに 分け、
+   **あれば 出す／無ければ 出さない**に した（こわれない）。 */
+let TW = null, twPromise = null;
+function loadTsukaiwake() {
+  return twPromise || (twPromise = fetch('tsukaiwake.json', { cache: 'no-cache' })
+    .then(r => r.json()).then(j => (TW = j)).catch(() => (TW = { groups: [] })));
+}
+/** その文型が 入っている 組を かえす（無ければ null） */
+function twOf(id) {
+  if (!TW) return null;
+  return (TW.groups || []).find(g => (g.items || []).some(x => x.id === id)) || null;
+}
 /** 読み込み中の表示。長い待ちのときだけ出す（一瞬で終わるときは何も出さない） */
 async function withBusy(fn) {
   const grid = $('#grid');
@@ -776,9 +808,32 @@ function paintState() {
   $('#mNg').classList.toggle('active', p === 'review');
   $('#mClr').disabled = !p;          /* 記録がないときは押せない */
 }
+/** 使い分けの 表（2026-12-15・z107）。いま 見ている 文型を 太字に する。 */
+function twHTML(id) {
+  const g = twOf(id);
+  if (!g) return '';
+  const rows = g.items.map(x => {
+    const p = BYID[x.id];
+    if (!p) return '';
+    const me = x.id === id;
+    return `<tr${me ? ' class="me"' : ''}>` +
+      `<td class="p">${me ? '<b>' + esc(p.pattern) + '</b>' : esc(p.pattern)}</td>` +
+      `<td>${md(LANG === 'id' && x.d_id ? x.d_id : x.d)}</td></tr>`;
+  }).join('');
+  if (!rows) return '';
+  const hint = LANG === 'id' && g.hint_id ? g.hint_id : g.hint;
+  return `<div class="sec"><div class="lb">BEDANYA ／ 似た文型との ちがい</div>
+    <div class="box tw"><div class="twt">${esc(LANG === 'id' && g.title_id ? g.title_id : g.title)}</div>
+    ${hint ? `<div class="twh">${md(hint)}</div>` : ''}
+    <table class="twtb">${rows}</table></div></div>`;
+}
+/** **太字だけ** 通す（esc したあとに 戻す）。説明に 印を 付けたいため。 */
+function md(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>'); }
+
 async function openModal(id) {
   /* 直リンクなどで、まだ読み込んでいないレベルの項目が指定されることがある */
   if (!BYID[id]) await ensureAll();
+  if (!TW) await loadTsukaiwake();      /* 使い分け（z107）。無くても こわれない */
   const g = BYID[id]; if (!g) return;
   modalId = id;
   $('#mPt').textContent = g.pattern;
@@ -789,6 +844,7 @@ async function openModal(id) {
     <div class="sec"><div class="lb">ARTI ／ 意味</div><div class="box"><b>${esc(tx(g, 'meaning'))}</b></div></div>
     ${(note || g.note_ja) ? `<div class="sec"><div class="lb">CATATAN ／ ポイント</div><div class="box note">${esc(note)}${
       g.note_ja ? `<div class="ja">${esc(g.note_ja)}</div>` : ''}</div></div>` : ''}
+    ${twHTML(id)}
     <div class="sec"><div class="lb">CONTOH DI TEMPAT KERJA ／ 介護現場の例文</div>
       <ul class="ex">${g.examples.map(e => `<li>
         ${e.scene ? `<span class="sc">${esc(e.scene)}</span>` : ''}

@@ -1,0 +1,256 @@
+{
+ "name": "文型の 使い分け",
+ "note": "似ていて まぎれる 文型を 組に して、**ちがいを 一行で** 出す。持ち主から「解り難い語彙や熟語、文型を詳しく説明してくれるメニュー」（SPEC 2.6-z107）。もとの grammar-*.json は さわらない。id は そちらの id と 同じ。",
+ "app_version": "2026-12-15c",
+ "count": 32,
+ "groups": [
+  {
+   "title": "どれくらい 確かか（推量）",
+   "title_id": "Seberapa yakin (dugaan)",
+   "hint": "下へ いくほど 確かです。記録には **確かな ものだけ** 書きます。",
+   "hint_id": "Makin ke bawah makin yakin. Dalam catatan, tulis hanya yang pasti.",
+   "items": [
+    {
+     "id": "n4-kamoshiremasen",
+     "d": "50%くらい。そうかも しれないし、ちがうかも しれない。",
+     "d_id": "Sekitar 50%. Bisa ya, bisa tidak."
+    },
+    {
+     "id": "n4-deshou",
+     "d": "70%くらい。たぶん そうだと 思う。",
+     "d_id": "Sekitar 70%. Mungkin begitu."
+    },
+    {
+     "id": "n3-049",
+     "d": "90%くらい。**そうなる はずだ**と、りくつから 考える。",
+     "d_id": "Sekitar 90%. Seharusnya begitu, berdasarkan logika."
+    },
+    {
+     "id": "n3-ni-chigainai",
+     "d": "95%くらい。**見た ことから**、きっと そうだと 思う。",
+     "d_id": "Sekitar 95%. Hampir pasti, berdasarkan bukti yang dilihat."
+    }
+   ]
+  },
+  {
+   "title": "「そんな はずは ない」の 言い方",
+   "title_id": "Cara mengatakan \"tidak mungkin\"",
+   "hint": "意味は 近いですが、**かたさ**が ちがいます。",
+   "hint_id": "Artinya mirip, tetapi tingkat formalnya berbeda.",
+   "items": [
+    {
+     "id": "n3-hazu-ga-nai",
+     "d": "ふつうの 言い方。りくつから 考えて ありえない。",
+     "d_id": "Cara biasa. Tidak mungkin secara logika."
+    },
+    {
+     "id": "n3-wake-ga-nai",
+     "d": "「はずがない」より **強い**。理由が はっきり ある。",
+     "d_id": "Lebih kuat daripada はずがない. Alasannya jelas."
+    },
+    {
+     "id": "n3-kkonai",
+     "d": "**くだけた 言い方**。仕事の 記録には 書きません。",
+     "d_id": "Bahasa santai. Jangan dipakai dalam catatan kerja."
+    }
+   ]
+  },
+  {
+   "title": "「〜のようだ」の 使い分け",
+   "title_id": "Membedakan \"sepertinya\"",
+   "hint": "**どこから 知ったか**が ちがいます。",
+   "hint_id": "Bedanya pada dari mana informasinya didapat.",
+   "items": [
+    {
+     "id": "n3-045",
+     "d": "**人から 聞いた**こと。そのまま つたえる。",
+     "d_id": "Yang didengar dari orang lain. Disampaikan apa adanya."
+    },
+    {
+     "id": "n3-046",
+     "d": "**聞いた話から**、そうらしいと 思う。少し はなれた 言い方。",
+     "d_id": "Dari yang didengar, sepertinya begitu. Agak menjaga jarak."
+    },
+    {
+     "id": "n3-047",
+     "d": "**自分が 見て**、そう 思う。かたい 言い方。",
+     "d_id": "Dari apa yang dilihat sendiri. Bahasa formal."
+    },
+    {
+     "id": "n3-048",
+     "d": "「ようだ」と 同じ 意味。**話し言葉**。",
+     "d_id": "Sama dengan ようだ, tetapi bahasa lisan."
+    }
+   ]
+  },
+  {
+   "title": "わるいことが 起こりそうな とき",
+   "title_id": "Saat ada kemungkinan hal buruk",
+   "hint": "**どちらも わるいこと**にだけ 使います。よいことには 使いません。",
+   "hint_id": "Keduanya hanya untuk hal buruk, bukan hal baik.",
+   "items": [
+    {
+     "id": "n3-osore-ga-aru",
+     "d": "**これから 起こるかも しれない**心配。記録・申し送りで よく 使います。",
+     "d_id": "Kekhawatiran akan terjadi. Sering dipakai dalam catatan."
+    },
+    {
+     "id": "n3-kanenai",
+     "d": "**そのままだと そうなって しまう**という 心配。より 強い。",
+     "d_id": "Kalau dibiarkan bisa jadi begitu. Lebih kuat."
+    }
+   ]
+  },
+  {
+   "title": "「〜のために」と「〜ように」",
+   "title_id": "ために dan ように",
+   "hint": "**前の 動詞の 形**で 見分けます。（**理由**の「〜ために」は 別の 組に あります）",
+   "hint_id": "Dibedakan dari bentuk kata kerja sebelumnya. (ために yang menyatakan sebab ada di kelompok lain.)",
+   "items": [
+    {
+     "id": "n3-062",
+     "d": "**自分が する**ことに。辞書形＋ために。「歩くために 練習する」",
+     "d_id": "Untuk hal yang kita lakukan sendiri. Bentuk kamus + ために."
+    },
+    {
+     "id": "n3-061",
+     "d": "**自分では できない**ことに。可能形・ない形＋ように。「歩けるように 練習する」",
+     "d_id": "Untuk hal di luar kendali kita. Bentuk potensial/negatif + ように."
+    }
+   ]
+  },
+  {
+   "title": "「〜のに」と「〜ても」",
+   "title_id": "のに dan ても",
+   "hint": "どちらも 逆接ですが、**気持ち**が ちがいます。",
+   "hint_id": "Keduanya kontras, tetapi nuansanya berbeda.",
+   "items": [
+    {
+     "id": "n4-noni",
+     "d": "**不まんや ざんねん**な 気持ちが 入ります。",
+     "d_id": "Mengandung rasa kecewa atau tidak puas."
+    },
+    {
+     "id": "n3-067",
+     "d": "気持ちは 入りません。「もし そうでも」と 言うだけ。",
+     "d_id": "Tanpa emosi. Hanya menyatakan \"meskipun begitu\"."
+    }
+   ]
+  },
+  {
+   "title": "「〜ながら」と「〜まま」",
+   "title_id": "ながら dan まま",
+   "hint": "**うごいているか、止まっているか**で 分けます。",
+   "hint_id": "Dibedakan dari bergerak atau diam.",
+   "items": [
+    {
+     "id": "n5-nagara",
+     "d": "**二つを 同時に する**。「話しながら 歩く」",
+     "d_id": "Melakukan dua hal bersamaan."
+    },
+    {
+     "id": "n4-mama",
+     "d": "**その ようすの まま 変わらない**。「すわったまま」",
+     "d_id": "Keadaan dibiarkan tidak berubah."
+    }
+   ]
+  },
+  {
+   "title": "「しなければ ならない」の 強さ",
+   "title_id": "Tingkat keharusan",
+   "hint": "下へ いくほど、**にげられない**感じに なります。",
+   "hint_id": "Makin ke bawah makin tidak bisa dihindari.",
+   "items": [
+    {
+     "id": "n4-ta-hou-ga-ii",
+     "d": "**すすめる**だけ。しなくても よい。",
+     "d_id": "Hanya saran. Boleh tidak dilakukan."
+    },
+    {
+     "id": "n5-nakereba-narimasen",
+     "d": "**きまりだから しなければ ならない**。",
+     "d_id": "Harus, karena aturan."
+    },
+    {
+     "id": "n3-beki-da",
+     "d": "**そうするのが 正しい**という 考え。人に 言うと きつく 聞こえます。",
+     "d_id": "Secara moral seharusnya begitu. Terdengar keras bila ditujukan ke orang."
+    },
+    {
+     "id": "n3-zaru-wo-enai",
+     "d": "**したくないが、ほかに 方法が ない**。",
+     "d_id": "Tidak mau, tetapi tidak ada pilihan lain."
+    }
+   ]
+  },
+  {
+   "title": "「〜あいだ」と「〜あいだに」",
+   "title_id": "あいだ dan あいだに",
+   "hint": "**に**が 付くかどうかで、まったく ちがいます。",
+   "hint_id": "Ada tidaknya に membuat artinya berbeda.",
+   "items": [
+    {
+     "id": "n4-aida",
+     "d": "その あいだ **ずっと** つづく。「ねている あいだ 見守る」",
+     "d_id": "Berlangsung terus selama itu."
+    },
+    {
+     "id": "n4-aida-ni",
+     "d": "その あいだの **ある 一点**で する。「ねている あいだに 片づける」",
+     "d_id": "Dilakukan pada satu titik dalam rentang itu."
+    }
+   ]
+  },
+  {
+   "title": "「〜ておく」「〜てある」「〜てしまう」",
+   "title_id": "ておく, てある, てしまう",
+   "hint": "**だれが したか・いつ するか**が ちがいます。",
+   "hint_id": "Bedanya pada siapa yang melakukan dan kapan.",
+   "items": [
+    {
+     "id": "n3-095",
+     "d": "**これから**、先に やっておく。「お湯を わかしておく」",
+     "d_id": "Melakukan lebih dulu untuk persiapan."
+    },
+    {
+     "id": "n3-094",
+     "d": "**もう して ある**状態。だれかが した あと。「書いてある」",
+     "d_id": "Sudah dalam keadaan dilakukan oleh seseorang."
+    },
+    {
+     "id": "n3-096",
+     "d": "**おわってしまった**こと。ざんねんな 気持ちが 入ることが 多い。",
+     "d_id": "Sudah terlanjur selesai. Sering mengandung rasa menyesal."
+    }
+   ]
+  },
+  {
+   "title": "理由の 言い方（記録で 気をつける）",
+   "title_id": "Cara menyatakan alasan (hati-hati dalam catatan)",
+   "hint": "**「せいで」は 人の せいに する 言い方**です。記録には 書きません。",
+   "hint_id": "せいで menyalahkan orang/sesuatu. Jangan dipakai dalam catatan.",
+   "items": [
+    {
+     "id": "n4-node",
+     "d": "**やわらかい**理由。だれに 言っても 失礼に なりません。記録には これを 使います。",
+     "d_id": "Alasan yang halus. Aman untuk siapa pun. Pakai ini dalam catatan."
+    },
+    {
+     "id": "n3-040",
+     "d": "**かたい**理由。書き言葉むき。「雨の ために 中止」",
+     "d_id": "Alasan formal. Cocok untuk bahasa tulis."
+    },
+    {
+     "id": "n3-038",
+     "d": "**よい けっか**の ときだけ。「お薬の おかげで 熱が 下がった」",
+     "d_id": "Hanya untuk hasil yang baik."
+    },
+    {
+     "id": "n3-039",
+     "d": "**わるい けっか**で、だれかの せいに する。**記録には 書きません。**",
+     "d_id": "Untuk hasil buruk, menyalahkan pihak lain. Jangan dipakai dalam catatan."
+    }
+   ]
+  }
+ ]
+}
