@@ -164,6 +164,17 @@ for f in files:
             elif b.get('reading') != read:
                 bad('%s %s：vocab-data.json と 読みが ちがいます（%s ／ %s）'
                     % (nm, word, read, b.get('reading')))
+            else:
+                # **読みだけでは 足りなかった**（2026-12-15）。
+                # やさしい日本語の説明を 足したとき、1行の ファイルには 入って
+                # vocab-data.json（多行）には 入らず、**79語 ずれたのに
+                # どの検査も 鳴らなかった。**意味の欄も 突き合わせる。
+                for key, nm2 in (('meaning_ja', 'やさしい日本語の説明'),
+                                 ('meaning_id', '尼語の意味'),
+                                 ('caution', '⚠️の注意')):
+                    if (w.get(key) or '') != (b.get(key) or ''):
+                        bad('%s %s：vocab-data.json と %s が ちがいます'
+                            % (nm, word, nm2))
 
 # ⑦ 組み立てられない語の 数
 nokori = [w for w in big.values() if not kumitate(w['word'], w['reading'])]
