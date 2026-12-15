@@ -617,6 +617,10 @@ footer a{color:var(--blue)}
     </div>
     <div class="sec">
       <div class="lb">KANJI PENYUSUN ／ 使われている漢字（タップで書き順）</div>
+      <!-- **なりたち**（2026-12-15・SPEC 2.6-z106）。字の意味を つないで
+           熟語の意味に つながることを 見せる。データは 足していない。 -->
+      <div id="vmNari" style="display:none;font-size:.92rem;line-height:1.85;
+        background:var(--blue-l);border-radius:8px;padding:.5rem .7rem;margin-bottom:.6rem"></div>
       <div class="grid" id="vmKanji" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div>
     </div>
     <div class="sec" style="text-align:center;margin-bottom:.6rem">
@@ -725,7 +729,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-12a';   // 更新日（版）
+const VERSION = '2026-12-15a';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1380,6 +1384,7 @@ function openVocab(word) {
   const cards = (w.kanji || []).map(c => BYCH[c] ? cardHTML(BYCH[c], wants)
     : `<div class="kcard" style="opacity:.55"><div class="ch">${c}</div><div class="body"><div class="mean">（未収録 / belum ada）</div></div></div>`);
   $('#vmKanji').innerHTML = cards.join('') || '<p class="hint">—</p>';
+  showNari(w);
   paintState($('#vmState'), vprogress[word], $('#vmOk'), $('#vmNg'), $('#vmClr'));
   $('#vov').classList.add('on'); document.body.style.overflow = 'hidden';
 }
@@ -1788,6 +1793,48 @@ function buildSyn() {
     SYN[a] = SYN[a].filter(b => !ra || (VBYW[b] || {}).reading !== ra);
     if (!SYN[a].length) delete SYN[a];
   });
+}
+
+/* ---------- なりたち（2026-12-15・SPEC 2.6-z106）----------
+   持ち主から「**解り難い語彙や熟語、文型を詳しく説明してくれるメニューを
+   作りたいのですが、どんな方法がありますか？**」。
+
+   **データを 1字も 足さずに 出せるもの**から 始めた。
+   漢字データは 字ごとの 意味（尼語・英語）を 持っているので、
+   それを つなぐだけで「なぜ その意味に なるか」が 見える。
+
+     褥（bantal, alas）＋ 瘡（luka）→ dekubitus（luka baring）
+     誤（kesalahan）  ＋ 嚥（menelan）→ aspirasi
+     拘（menahan）    ＋ 縮（menyusut）→ kontraktur
+
+   **漢字2字以上で、全部の字が 漢字データに ある語**に 出す（3,169語）。
+   札（下の KANJI PENYUSUN）にも 同じ意味は 出ているが、
+   **読みも 画数も 混じって 読みにくい。**1行に すると つながりが 見える。
+
+   送りがなの語（申し送り）も 漢字の所だけ つなぐ。
+   申（melapor）＋ 送（mengantar）→ serah terima。これも 役に立つ。
+
+   **字の意味は 1つだけ 出す。**全部 出すと また 読みにくくなる。 */
+function showNari(w) {
+  const box = $('#vmNari');
+  const cs = [...(w.word || '')].filter(c => KANJI_RE.test(c));
+  /* 1字の語は「なりたち」に ならない。知らない字が 1つでも あれば 出さない
+     （虫食いの 式は かえって 分かりにくい）。 */
+  if (cs.length < 2 || !cs.every(c => BYCH[c])) { box.style.display = 'none'; return; }
+  const one = k => {
+    const m = (k.meanings_id && k.meanings_id.length ? k.meanings_id : k.meanings) || [];
+    return m[0] || '';
+  };
+  const parts = cs.map(c => {
+    const k = BYCH[c];
+    return `<b style="font-family:var(--kfont);font-size:1.15rem">${h(c)}</b>` +
+           `<span style="color:var(--muted)">（${h(one(k))}）</span>`;
+  });
+  box.innerHTML = '<span style="font-size:.8rem;color:var(--muted);font-weight:700">' +
+    'ASAL KATA ／ なりたち</span><br>' + parts.join('<span style="color:var(--muted)"> ＋ </span>') +
+    '<span style="color:var(--muted)"> → </span>' +
+    `<b style="color:var(--blue)">${h(w.meaning_id || w.meaning || '')}</b>`;
+  box.style.display = 'block';
 }
 
 /* ---------- 漢字1字の読み：熟語の中で出すための補助 ---------- */
