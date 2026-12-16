@@ -546,6 +546,27 @@ if _n < 3000:
     bad.append('なりたちが 出せる語が %d語に 減りました（前は 3,169語）。'
                '漢字データが やせていないか 見てください' % _n)
 
+# ── 文から 難しい言葉を ひろう（2026-12-16・SPEC 2.6-z109）────
+# 申し送りや 貼り紙の 文を そのまま 検索の箱に 入れると、
+# 中の 言葉を 難しい順に 出す。語彙の タブの 中に 入れてある
+# （タブは 増やさない。まとまり10・ボタン25は 別の検査が 見張っている）。
+print()
+print('■ 文から 難しい言葉を ひろう')
+for _need, _what in [('function bunHiroi', 'bunHiroi()（文から 語を ひろう）'),
+                     ('function looksBun', 'looksBun()（文かどうかを 見る）'),
+                     ('function renderBun', 'renderBun()（出すところ）'),
+                     ('id="vBun"', 'vBun の 入れもの'),
+                     ("renderBun($('#vq').value.trim());", 'renderVocab() からの 呼び出し'),
+                     ('BUNSORT_N !== VOCAB.length', '語が 増えたら 並べ直すところ')]:
+    if _need not in _kh:
+        bad.append('kanji.html に %s が ありません（文を 貼っても 何も 出ません）' % _what)
+# 入れものは 検索の箱の すぐ下。絞りこみの 下に 落ちると 見えなくなる。
+_iq, _ib, _ic = (_kh.find('id="vq"'), _kh.find('id="vBun"'), _kh.find('id="vLvChips"'))
+if not (-1 < _iq < _ib < _ic):
+    bad.append('vBun が 検索の箱の すぐ下に ありません'
+               '（下に 落ちると 文を 貼った人に 見えません）')
+print('   ひろう・出す・呼び出し・置き場所 そろっている')
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)
