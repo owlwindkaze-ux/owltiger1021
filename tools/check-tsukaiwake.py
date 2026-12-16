@@ -44,6 +44,7 @@ for f in glob.glob(R + 'bunpo/grammar-*.json'):
         G[g['id']] = g
 
 seen = {}
+exs = {}
 n = 0
 for grp in d.get('groups', []):
     ttl = grp.get('title', '?')
@@ -58,7 +59,8 @@ for grp in d.get('groups', []):
             bad('%s（%s）が 2つの 組に あります：「%s」と「%s」'
                 % (i, G[i]['pattern'], seen[i], ttl))
         seen[i] = ttl
-        for k, nm in (('d', '日本語の説明'), ('d_id', '尼語の説明')):
+        for k, nm in (('d', '日本語の説明'), ('d_id', '尼語の説明'),
+                      ('ex', '日本語の例文'), ('ex_id', '尼語の例文')):
             s = str(it.get(k) or '').strip()
             if not s:
                 bad('%s（%s）に %s が ありません' % (i, G[i]['pattern'], nm)); continue
@@ -70,6 +72,23 @@ for grp in d.get('groups', []):
         # **説明の 文が 日本語**に なっていないかを 見る。
         if len(JA.findall(s)) > 8:
             bad('%s の 尼語の説明に 日本語が 多すぎます：%s' % (i, s[:40]))
+        # ⑧ 例文（2026-12-16・z110）。持ち主から「例文を 加えてほしい」。
+        #    **組の 中で 同じ 場面**に そろえてあるので、
+        #    同じ文を 使いまわしていないか、文の形か を 見る。
+        ex = str(it.get('ex') or '')
+        if ex and not ex.endswith('。'):
+            bad('%s の 例文が 句点で 終わっていません：%s' % (i, ex))
+        if ex and len(JA.findall(ex)) < 3:
+            bad('%s の 例文が 日本語に 見えません：%s' % (i, ex))
+        exi = str(it.get('ex_id') or '')
+        if len(JA.findall(exi.replace('※ Tidak ditulis di catatan.', ''))) > 0:
+            bad('%s の 尼語の例文に 日本語が まぎれています：%s' % (i, exi[:40]))
+        if ex:
+            exs.setdefault(ex, []).append(i)
+
+for s, who in exs.items():
+    if len(who) > 1:
+        bad('同じ 例文を %s で 使いまわしています：%s' % ('・'.join(who), s))
 
 if d.get('count') != n:
     bad('count が %s ですが、実際は %d項目です' % (d.get('count'), n))
@@ -77,7 +96,12 @@ if d.get('count') != n:
 bh = io.open(R + 'bunpo/index.html', encoding='utf-8').read()
 for need, what in (('function twOf', 'twOf()'), ('function twHTML', 'twHTML()'),
                    ('${twHTML(id)}', 'カードでの 呼び出し'),
-                   ('loadTsukaiwake', '読みこみ')):
+                   ('loadTsukaiwake', '読みこみ'),
+                   # 日本語と 尼語を **両方** 出す（z110）。
+                   # 片方だけに 戻すと、職員か 実習生の どちらかが 読めなくなる。
+                   ('class="di"', '尼語の説明の 行'),
+                   ('class="ex"', '例文の 行'),
+                   ('${md(x.d)}', '日本語の説明（言語で 切りかえない）')):
     if need not in bh:
         bad('bunpo/index.html に %s が ありません（使い分けが 出なくなります）' % what)
 

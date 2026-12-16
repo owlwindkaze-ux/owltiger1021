@@ -40,6 +40,32 @@ SPOTS = [
 
 bad = []
 print('■ version.json の 版：%s' % WANT)
+
+# ── 手で 書いた SPOTS だけでは 取りこぼす（2026-12-16・SPEC 2.6-z111）──
+# 版を 上げるとき、**いまの版で grep して 出た ファイルだけ**を 直していた。
+# すでに 古い版で 止まっている ファイルは grep に 出ないので、
+# 止まったまま さらに 置いていかれる。`tsukaiwake.json` が 2026-12-15c、
+# `kanji.json`・`vocab.json` が 2026-09-14b で 止まっていた。
+# **自分で 探す**ようにして、SPOTS に 足し忘れても 気づくようにする。
+_HAVE = {f for f, _ in SPOTS}
+_PAT = re.compile(r"(?:var PAGE_VER = '|const VERSION = '|\"app_version\": \")"
+                  r"(20\d\d-\d\d-\d\d[a-z]?)")
+for _root, _ds, _fs in os.walk(R):
+    _ds[:] = [d for d in _ds if d not in ('node_modules', '.git', '.github')]
+    for _f in sorted(_fs):
+        if not _f.endswith(('.html', '.json')):
+            continue
+        _p = os.path.join(_root, _f)
+        _rel = os.path.relpath(_p, R)
+        if _rel in _HAVE:
+            continue
+        _vs = set(_PAT.findall(io.open(_p, encoding='utf-8', errors='ignore').read()))
+        if _vs and _vs != {WANT}:
+            bad.append('%s：版が %s で 止まっています（version.json は %s）'
+                       % (_rel, '・'.join(sorted(_vs)), WANT))
+        elif _vs:
+            print('  %-24s %-14s OK（自分で 見つけた）' % (_rel, WANT))
+
 for f, pat in SPOTS:
     s = io.open(R + f, encoding='utf-8').read()
     m = re.search(pat, s)

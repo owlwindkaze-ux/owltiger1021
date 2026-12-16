@@ -217,6 +217,12 @@ footer a{color:var(--green)}
 .twtb tr:first-child td{border-top:0}
 .twtb td.p{white-space:nowrap;padding-right:.7rem;color:#0e7a52;font-weight:700}
 .twtb tr.me td{background:#f2fbf7}
+/* 日本語と 尼語を **両方** 出す（2026-12-16・SPEC 2.6-z110）。
+   職員は 日本語で 読み、実習生は 尼語で 読む。片方だけだと どちらかが 困る。 */
+.tw .twhi,.twtb td .di{font-size:.82rem;color:#7b8794;margin-top:.15rem}
+.twtb td .ex{margin-top:.3rem;padding-left:.55rem;border-left:3px solid #c8dbe8}
+.twtb td .ex b{font-weight:600}
+.twtb td .exi{font-size:.8rem;color:#7b8794}
 .twtb tr.me td.p{color:#0b5c3e}
 </style>
 </head>
@@ -425,7 +431,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-grammar-progress-v1', LANGKEY = 'jlpt-kanji-lang';
 /* 版（更新日）。grammar.json の "app_version" と必ず同じ値にすること。
    ずれていると、アプリが「古いHTMLを表示している」と判断して自動で読み込み直します。 */
-const VERSION = '2026-12-16a';
+const VERSION = '2026-12-16b';
 
 let DATA = [], BYID = {}, LEVELS = [], CATS = [];
 /* レベルごとの読み込み用。IDXFILES=目次、LOADED=読み込みずみのレベル、
@@ -816,15 +822,25 @@ function twHTML(id) {
     const p = BYID[x.id];
     if (!p) return '';
     const me = x.id === id;
+    /* **日本語と 尼語を 両方 出す**（z110）。持ち主から
+       「尼語で 説明を 書いてますが、日本語もほしい」。
+       職員は 日本語で 読み、実習生は 尼語で 読む。 */
     return `<tr${me ? ' class="me"' : ''}>` +
       `<td class="p">${me ? '<b>' + esc(p.pattern) + '</b>' : esc(p.pattern)}</td>` +
-      `<td>${md(LANG === 'id' && x.d_id ? x.d_id : x.d)}</td></tr>`;
+      `<td>${md(x.d)}` +
+      (x.d_id ? `<div class="di">${esc(x.d_id)}</div>` : '') +
+      /* 例文は **同じ 場面**で そろえてある。ならべると ちがいが 見える。 */
+      (x.ex ? `<div class="ex"><b>${esc(x.ex)}</b>` +
+              (x.ex_id ? `<div class="exi">${esc(x.ex_id)}</div>` : '') + '</div>' : '') +
+      `</td></tr>`;
   }).join('');
   if (!rows) return '';
-  const hint = LANG === 'id' && g.hint_id ? g.hint_id : g.hint;
   return `<div class="sec"><div class="lb">BEDANYA ／ 似た文型との ちがい</div>
-    <div class="box tw"><div class="twt">${esc(LANG === 'id' && g.title_id ? g.title_id : g.title)}</div>
-    ${hint ? `<div class="twh">${md(hint)}</div>` : ''}
+    <div class="box tw"><div class="twt">${esc(g.title)}` +
+    (g.title_id ? ` <span style="font-weight:400;color:#7b8794">／ ${esc(g.title_id)}</span>` : '') +
+    `</div>
+    ${g.hint ? `<div class="twh">${md(g.hint)}` +
+      (g.hint_id ? `<div class="twhi">${esc(g.hint_id)}</div>` : '') + '</div>' : ''}
     <table class="twtb">${rows}</table></div></div>`;
 }
 /** **太字だけ** 通す（esc したあとに 戻す）。説明に 印を 付けたいため。 */
