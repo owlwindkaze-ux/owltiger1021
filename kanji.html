@@ -273,7 +273,12 @@ footer a{color:var(--blue)}
   <!-- ===== Kosakata / 語彙 ===== -->
   <section class="panel" id="p-vocab">
     <div class="toolbar">
-      <input class="search" id="vq" placeholder="Cari kosakata / cara baca / arti … 言葉・読み・意味で検索">
+      <input class="search" id="vq" placeholder="Kata atau kalimat … 言葉・読み・意味／文を はると 難しい語が 出ます">
+      <!-- **文から 難しい言葉を ひろう**（2026-12-16・SPEC 2.6-z109）
+           検索の 箱の すぐ下に 置く。下の 絞りこみの 下だと、
+           文を 貼った 人が 長く 下まで 送らないと 見えない。 -->
+      <div id="vBun" style="display:none;flex:1 1 100%;background:var(--blue-l);
+        border-radius:12px;padding:.7rem .9rem"></div>
       <div class="chips" id="vLvChips">
         <button class="chip on" data-lv="all">Semua</button>
         <button class="chip" data-lv="N5">N5</button>
@@ -731,7 +736,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-15d';   // 更新日（版）
+const VERSION = '2026-12-16a';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1324,9 +1329,67 @@ function refreshSubOptions() {
     subs.map(x => `<option value="${x}">${x}（${counts[x]}）</option>`).join('');
   sel.value = subs.includes(cur) ? cur : 'all';
 }
+/* ── 文から 難しい言葉を ひろう（2026-12-16・SPEC 2.6-z109）──────
+   申し送りや 貼り紙の 文を そのまま 検索の箱に 入れると、
+   その中の 言葉を **難しい順**に 出す。やさしい語から 出しても 意味がない。
+   実習生が 知りたいのは **いちばん 難しい語**だからである。
+
+   **タブは 増やさない。**入口の まとまり10・ボタン25は 検査が 見張っており、
+   増やすと 総覧も 説明書も いっせいに ずれる（z86）。
+   検索の 箱に **文を 貼ったら 自動で 切りかわる**ようにした。 */
+const BUN_RANK = { '記録': 1, '介護': 2, '現場': 3, '追加': 3, 'N2': 4, 'N3': 5, 'N4': 6, 'N5': 7 };
+let BUNSORT = null, BUNSORT_N = -1;
+/** 文から 語を ひろう。かぶった ところは 長いほうを 取る。
+    VOCAB は あとから 増える（級ごとの 読み込み・職員の 追加）ので、
+    語数が 変わったら 並べ直す。 */
+function bunHiroi(s) {
+  if (!BUNSORT || BUNSORT_N !== VOCAB.length) {
+    BUNSORT = VOCAB.map(w => w.word).filter(w => w.length >= 2)
+      .sort((a, b) => b.length - a.length);
+    BUNSORT_N = VOCAB.length;
+  }
+  const used = new Array(s.length).fill(false), out = [];
+  for (const w of BUNSORT) {
+    let i = s.indexOf(w);
+    while (i >= 0) {
+      let free = true;
+      for (let k = i; k < i + w.length; k++) if (used[k]) { free = false; break; }
+      if (free) { for (let k = i; k < i + w.length; k++) used[k] = true; out.push(w); }
+      i = s.indexOf(w, i + 1);
+    }
+  }
+  return [...new Set(out)].map(w => VBYW[w]).filter(Boolean)
+    .sort((a, b) => (BUN_RANK[a.level] || 9) - (BUN_RANK[b.level] || 9) ||
+                    b.word.length - a.word.length || a.word.localeCompare(b.word, 'ja'));
+}
+/** 文が 入れられたか（長さと 文らしさで 見る） */
+function looksBun(s) {
+  return s.length >= 12 || /[。、．，\n]/.test(s);
+}
+function renderBun(s) {
+  const box = $('#vBun');
+  if (!looksBun(s)) { box.style.display = 'none'; return false; }
+  const hit = bunHiroi(s);
+  box.innerHTML = '<div style="font-size:.8rem;color:var(--muted);font-weight:700">' +
+    'KATA SULIT DALAM KALIMAT ／ この文の 中の 言葉</div>' +
+    (hit.length
+      ? '<div style="font-size:.84rem;color:var(--muted);margin:.15rem 0 .5rem">' +
+        hit.length + '語 見つかりました。<b>むずかしい順</b>です。おすと くわしく 出ます。</div>' +
+        '<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">' +
+        hit.map(vCardHTML).join('') + '</div>'
+      : '<div style="font-size:.9rem;margin-top:.3rem">この文の 中に、データに ある 言葉は ' +
+        'ありませんでした。<br><span style="color:var(--muted);font-size:.84rem">' +
+        'Tidak ada kata yang cocok. 職員に 聞いて ください。</span></div>');
+  box.style.display = 'block';
+  return true;
+}
+
 function renderVocab() {
   if (!VOCAB.length) { $('#vgrid').innerHTML = '<div class="loading">Memuat… 読み込み中…</div>'; return; }
   refreshSubOptions();
+  /* 文を 貼られたら、上に「この文の 中の 言葉」を 出す（z109）。
+     下の 一覧は そのまま 残す（ふつうの 検索の じゃまを しない）。 */
+  renderBun($('#vq').value.trim());
   const arr = filterVocab();
   $('#vCnt').textContent = `${arr.length} kosakata`;
   const show = arr.slice(0, vLimit);
