@@ -567,6 +567,118 @@ if not (-1 < _iq < _ib < _ic):
                '（下に 落ちると 文を 貼った人に 見えません）')
 print('   ひろう・出す・呼び出し・置き場所 そろっている')
 
+# ── 1日の 時間に 100日コースが 入っているか（2026-12-16・z112）────
+# 持ち主から「途中で100日コースになっている。N3を十分にフォローできてるか」。
+# 範囲は 100% 入っていた。足りて いなかったのは **時間の 書き方**。
+# 第17〜30週の「1日1時間46分」は 漢字・語彙・文型・読解・聴解だけの 数で、
+# **100日コースが 1分も 入っていなかった**。入っていない ものから 40分を
+# 抜いて 勉強会に あてていたので、100日コースの ぶんが 紙から 消えていた。
+# 持ち主の 判断は「**時間表記だけ直す**」。範囲は 削らない。
+print()
+print('■ 1日の 時間（100日コースを 入れて 数える）')
+_MIN = {'N5': (1.0, 1.5, 2.5), 'N4': (1.0, 1.5, 2.5)}      # 復習：語・字・文型
+_NEW = (2.5, 3.0, 5.0)                                      # 新規
+_C = json.load(io.open(R + 'kanji-weeks.json', encoding='utf-8'))['courses']['shinjin']
+# **`['weeks']` を 忘れると 文型が まるごと 0分に なる**（静かに ずれる）。
+# はじめ 忘れて いて、1日あたり 11分 少なく 数えていた。下の ① で 見張る。
+_BW = json.load(io.open(R + 'bunpo/weeks.json', encoding='utf-8'))['courses']['shinjin']['weeks']
+if not _BW:
+    bad.append('bunpo/weeks.json の 新人コースに 週が ありません')
+_KLV, _VLV = {}, {}
+for _k in json.load(io.open(R + 'kanji-data.json', encoding='utf-8'))['kanji']:
+    _KLV[_k['character']] = _k.get('jlpt') or _k.get('level')
+for _f in sorted(glob.glob(R + 'vocab-*.json')):
+    _d = json.load(io.open(_f, encoding='utf-8'))
+    if isinstance(_d.get('words'), list):
+        for _w in _d['words']:
+            _VLV.setdefault(_w['word'], _w.get('level'))
+_GLV = {}
+for _f in glob.glob(R + 'bunpo/grammar-*.json'):
+    for _g in (json.load(io.open(_f, encoding='utf-8')).get('grammar') or []):
+        _GLV[_g['id']] = _g.get('level')
+
+# 100日コースの 1日ぶん（tools/hyaku-min.js と 同じ ものさしで 数える）
+_n3 = io.open(R + 'n3.html', encoding='utf-8').read()
+_i = _n3.index('var WEEKS = ') + len('var WEEKS = ')
+_W100 = json.loads(_n3[_i:_n3.index('\n', _i)].strip().rstrip(';'))
+
+
+def _hyaku(w):
+    n = w - 16
+    if n < 1 or str(n) not in _W100:
+        return 0
+    if n >= 13:
+        return round(140 / 7)          # 模試は 140分を 週1回
+    _d = _W100[str(n)]['days']
+    _p = _v = _g = 0
+    for _dd in _d:
+        for _b in _dd['blocks']:
+            if _b.get('t') == 'passage': _p += 1
+            elif _b.get('t') == 'table':
+                _v += len(re.findall(r'<tr><td>\d+</td>', str(_b['v'])))
+            elif _b.get('t') == 'p' and re.search(r'<b>[①-⑩]', str(_b.get('v') or '')):
+                _g += 1
+    return round((_p * 8 + _v * 2.5 + _g * 5) / len(_d))
+
+
+# ① **どれか 一つが まるごと 0 なら、読み方を まちがえている。**
+#    静かに 0分に なって、時間が 少なく 出る（実際に やってしまった）。
+_CNT = {'漢字': sum(len(v) for v in _C['kanji'].values()),
+        '語彙': sum(len(v) for v in _C['vocab'].values()),
+        '文型': sum(len(v) for v in _BW.values()),
+        '読解': sum(len(v) for v in _C['dokkai'].values()),
+        '聴解': sum(len(v) for v in _C['choukai'].values())}
+for _nm, _v in _CNT.items():
+    if not _v:
+        bad.append('週べつの %s が 0件です（ファイルの 読み方を まちがえています）' % _nm)
+print('   週に 配った もの：' + '／'.join('%s%s' % (k, format(v, ',')) for k, v in _CNT.items()))
+
+
+def _permin(a, b):
+    m = 0.0
+    for w in range(a, b + 1):
+        for x in _C['kanji'].get(str(w), []):
+            m += _MIN.get(_KLV.get(x), _NEW)[1]
+        for x in _C['vocab'].get(str(w), []):
+            m += _MIN.get(_VLV.get(x), _NEW)[0]
+        for x in _BW.get(str(w), []):
+            m += _MIN.get(_GLV.get(x if isinstance(x, str) else x.get('id')), _NEW)[2]
+        for x in _C['dokkai'].get(str(w), []):
+            m += 5 if x.get('level') in ('N5', 'N4') else 8
+        m += len(_C['choukai'].get(str(w), [])) * 3
+    n = b - a + 1
+    return round(m / n / 5) + round(sum(_hyaku(w) for w in range(a, b + 1)) / n)
+
+
+def _hm(m):
+    return '%d時間%02d分' % (m // 60, m % 60) if m >= 60 else '%d分' % m
+
+
+_P1, _P2, _P3 = _permin(1, 6), _permin(7, 16), _permin(17, 28)
+print('   第1〜6週 1日%s ／ 第7〜16週 1日%s ／ 第17〜28週 1日%s'
+      % (_hm(_P1), _hm(_P2), _hm(_P3)))
+_sh = io.open(R + 'shinjin/index.html', encoding='utf-8').read()
+for _ph, _want in (('N5・N4の復習', _P1), ('N3へ切りかえる', _P2), ('100日コース', _P3)):
+    _m = re.search(r"name:'%s', min:'1日([^'（]+)" % re.escape(_ph), _sh)
+    if not _m:
+        bad.append('shinjin/index.html に「%s」の 1日の 時間が ありません' % _ph)
+    elif _m.group(1) != _hm(_want):
+        bad.append('shinjin/index.html の「%s」は 1日%s ですが、数えると %s です'
+                   % (_ph, _m.group(1), _hm(_want)))
+# 100日コースの ぶんを 足しているか（足さないと 第3期が 第2期より 軽く 見える）
+# **require の 行にも hyakuMin と 書いてある。**名前を 数えるだけだと、
+# 呼び出しを 消しても 鳴らない（check-kanren.py で 同じ しくじりを した・z108）。
+# **呼び出しの 回数**で 見る。
+for _f, _what in (('tools/hani/gen.js', '学習範囲表'),
+                  ('tools/howto/kensyu.js', '研修の手引き'),
+                  ('tools/howto/shinjin.js', '新人コースの使い方')):
+    _s = io.open(R + _f, encoding='utf-8').read()
+    if len(re.findall(r'hyakuMin\(\s*w\s*\)', _s)) < 1:
+        bad.append('%s（%s）が 100日コースの 分を 足していません' % (_f, _what))
+if _P3 <= _P2:
+    bad.append('第17〜28週（%s）が 第7〜16週（%s）より 重くありません。'
+               '100日コースの 分が 抜けていないか 見てください' % (_hm(_P3), _hm(_P2)))
+
 print('\n' + '=' * 62)
 print('合っていないところ:', len(bad))
 for b in bad: print('  -', b)

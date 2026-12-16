@@ -1,4 +1,5 @@
 const fs = require('fs');
+const { hyakuMin } = require('../hyaku-min.js');
 const P = JSON.parse(fs.readFileSync('/tmp/hani/plan.json','utf8'));
 const W1 = new Date(2026,11,7);
 const mon = w => new Date(W1.getTime() + (w-1)*7*86400000);
@@ -139,14 +140,33 @@ function minutesOf(w){
      聴解は 1問3分（聞く＋答え合わせ）。 */
   (P.dokkaiPlan[w]||[]).forEach(x => { m += isRev(x.level) ? MIN.dkRev : MIN.dkNew; });
   m += (P.chouPlan[w]||[]).length * MIN.ch;
-  return Math.round(m / 5);
+  /* **100日コースも 足す**（2026-12-16・z112）。
+     第17週からは 100日コースの 日課が 乗る。これまで 1分も 入れずに
+     「勉強会40分＝100日コース」と 書いて いたので、
+     **100日コースの ぶんが まるごと 消えて**いた。 */
+  return Math.round(m / 5) + hyakuMin(w);
 }
 
 /* 読解・聴解の 欄（2026-12-08・z102）。**無い週は 何も 出さない。** */
 function dcHtml(w){
   const d = P.dokkaiPlan[w] || [], c = P.chouPlan[w] || [];
-  if (!d.length && !c.length) return '';
+  /* 第17週からは **100日コースの 日課**も 毎日 ある（2026-12-16・z112）。
+     見出しの 時間（1日2時間台）には もう 入れてあるのに、紙の 中身は
+     漢字・語彙・文型しか 並んでいなかった。**何に 使う 時間か**を 書く。 */
+  const hy = hyakuMin(w);
   let s = '';
+  if (hy) {
+    const n = w - 16;
+    s += `<h3>${R('100日コース')}　<b>${R('第' + n + '週')}</b>　` +
+         `${R('1日 約' + hy + '分')}</h3>` +
+         '<div class="ws"><span class="w">' +
+         (n >= 13
+           ? '<b>' + R('N3模試（140分）') + '</b>　' + R('本番と同じ時間で 通して 解く')
+           : '<b>' + R('月〜日を 順番に') + '</b>　'
+             + R('上の 漢字・語彙・文型とは') + ' <b>' + R('別') + '</b>' + R('です')) +
+         '</span></div>';
+  }
+  if (!d.length && !c.length) return s;
   if (d.length) {
     const ag = d.some(x => x.again);
     s += `<h3>${R('読解')}　<b>${d.length}本</b>` +
