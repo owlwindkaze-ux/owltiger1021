@@ -20,7 +20,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = ['N5', 'N4', 'N3', 'N2', 'N1', '介護', '現場', '記録']
 SLUG = {'N5': 'n5', 'N4': 'n4', 'N3': 'n3', 'N2': 'n2', 'N1': 'n1',
         '介護': 'kaigo', '現場': 'genba', '記録': 'kiroku'}
-VER = '2026-09-14b'
+# **版を 直に 書いていた**（2026-12-16・SPEC 2.6-z113）。
+# この道具を 走らせるたび `kanji.json`・`vocab.json` が 2026-09-14b に
+# **書き戻されて**いた。z111 で 3か月 止まっていた 本当の 原因が これである
+# （手で 直しても、次に 語彙を いじった ときに また 戻る）。
+# **version.json から 読む。**
+with open(os.path.join(ROOT, 'version.json'), encoding='utf-8') as _vf:
+    VER = json.load(_vf)['version']
 
 
 def split(master, key, prefix, index_name):

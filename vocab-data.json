@@ -1,6 +1,6 @@
 {
  "name": "JLPT N5–N3 熟語＋現場用語",
- "count": 6667,
+ "count": 6625,
  "levels": [
   "N5",
   "N4",
@@ -45128,22 +45128,6 @@
    ]
   },
   {
-   "word": "タクロリムス軟膏",
-   "reading": "タクロリムスなんこう",
-   "meaning": "原文に記載された皮膚に使用する塗り薬",
-   "meaning_ja": "原文に記載された皮膚に使用する塗り薬",
-   "meaning_id": "salep tacrolimus",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
    "word": "微量",
    "reading": "びりょう",
    "meaning": "とても少ない量",
@@ -45213,19 +45197,6 @@
     "止",
     "血"
    ]
-  },
-  {
-   "word": "メサデルムローション",
-   "reading": "メサデルムローション",
-   "meaning": "原文に記載された液体タイプの皮膚用薬",
-   "meaning_ja": "原文に記載された液体タイプの皮膚用薬",
-   "meaning_id": "losion Mesaderm",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "ウォーマー",
@@ -46022,19 +45993,6 @@
    "study": "意味が分かる"
   },
   {
-   "word": "ピコスルファートナトリウム",
-   "reading": "ピコスルファートナトリウム",
-   "meaning": "排便を促す薬",
-   "meaning_ja": "排便を促す薬",
-   "meaning_id": "natrium pikosulfat",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
    "word": "エアーマット",
    "reading": "エアーマット",
    "meaning": "空気の力で体を支え、圧力を分散するマット",
@@ -46263,19 +46221,6 @@
     "良",
     "好"
    ]
-  },
-  {
-   "word": "エキザルベ",
-   "reading": "エキザルベ",
-   "meaning": "原文に記載された皮膚用の塗り薬",
-   "meaning_ja": "原文に記載された皮膚用の塗り薬",
-   "meaning_id": "salep Exalbe",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "点滴バッグ",
@@ -46642,21 +46587,6 @@
     "腹",
     "部"
    ]
-  },
-  {
-   "word": "リボトリール錠",
-   "reading": "リボトリールじょう",
-   "meaning": "原文に記載された、発作などに使用される薬",
-   "meaning_ja": "原文に記載された、発作などに使用される薬",
-   "meaning_id": "tablet Rivotril",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "錠"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "馬油クリーム",
@@ -47413,22 +47343,6 @@
    ]
   },
   {
-   "word": "ゲンタシン軟膏0.1％",
-   "reading": "ゲンタシンなんこうれいてんいちパーセント",
-   "meaning": "皮膚の傷などに、指示に従って使用する塗り薬",
-   "meaning_ja": "皮膚の傷などに、指示に従って使用する塗り薬",
-   "meaning_id": "salep Gentacin 0,1%",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
    "word": "床頭台",
    "reading": "しょうとうだい",
    "meaning": "ベッドの横などに置く、物を入れる台や棚",
@@ -48084,99 +47998,6 @@
    "category": "記録",
    "sub": "記録の言葉",
    "kanji": []
-  },
-  {
-   "word": "ヒルロイド軟膏",
-   "reading": "ヒルロイドなんこう",
-   "meaning": "原文の薬剤名。ヒルドイドの入力間違いの可能性がある",
-   "meaning_ja": "原文の薬剤名。ヒルドイドの入力間違いの可能性がある",
-   "meaning_id": "kemungkinan salep Hirudoid",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "プロペト",
-   "reading": "プロペト",
-   "meaning": "皮膚を守るために使う塗り薬",
-   "meaning_ja": "皮膚を守るために使う塗り薬",
-   "meaning_id": "salep pelindung kulit",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "アズノール軟膏",
-   "reading": "アズノールなんこう",
-   "meaning": "発赤やびらんなどに使う塗り薬",
-   "meaning_ja": "発赤やびらんなどに使う塗り薬",
-   "meaning_id": "salep Azunol",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "アンテベート軟膏",
-   "reading": "アンテベートなんこう",
-   "meaning": "皮膚の炎症などに使用する塗り薬",
-   "meaning_ja": "皮膚の炎症などに使用する塗り薬",
-   "meaning_id": "salep kortikosteroid Antebate",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "マイザー軟膏",
-   "reading": "マイザーなんこう",
-   "meaning": "皮膚の炎症や痒みに使う塗り薬",
-   "meaning_ja": "皮膚の炎症や痒みに使う塗り薬",
-   "meaning_id": "salep kortikosteroid Myser",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ロコイド軟膏",
-   "reading": "ロコイドなんこう",
-   "meaning": "皮膚の炎症などに使う塗り薬",
-   "meaning_ja": "皮膚の炎症などに使う塗り薬",
-   "meaning_id": "salep kortikosteroid Locoid",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "頭の薬",
@@ -49182,19 +49003,6 @@
    "study": "意味が分かる"
   },
   {
-   "word": "メサデルムクリーム",
-   "reading": "メサデルムクリーム",
-   "meaning": "メサデルムクリーム",
-   "meaning_ja": "メサデルムクリーム",
-   "meaning_id": "krim kortikosteroid Mesaderm (obat oles kulit)",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
    "word": "L字バー",
    "reading": "エルじバー",
    "meaning": "トイレなどで立つときにつかまるL字型の手すり",
@@ -49978,34 +49786,6 @@
    ]
   },
   {
-   "word": "ヒルドイド",
-   "reading": "ヒルドイド",
-   "meaning": "皮膚に塗る薬。乾燥や皮下出血などに使われることがある",
-   "meaning_ja": "皮膚に塗る薬。乾燥や皮下出血などに使われることがある",
-   "meaning_id": "obat oles untuk kulit",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "カロナール錠200",
-   "reading": "カロナールじょうにひゃく",
-   "meaning": "熱や痛みがあるときに使用する薬",
-   "meaning_ja": "熱や痛みがあるときに使用する薬",
-   "meaning_id": "obat penurun demam dan pereda nyeri",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "錠"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
    "word": "要求する",
    "reading": "ようきゅうする",
    "meaning": "相手に強く希望を伝える",
@@ -50294,23 +50074,6 @@
     "冷",
     "房"
    ]
-  },
-  {
-   "word": "レボフロキサシン点眼薬",
-   "reading": "レボフロキサシンてんがんやく",
-   "meaning": "目に入れて使う薬。医師や看護師の指示に従って使う",
-   "meaning_ja": "目に入れて使う薬。医師や看護師の指示に従って使う",
-   "meaning_id": "obat tetes mata levofloxacin",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "点",
-    "眼",
-    "薬"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "SpO₂",
@@ -50696,35 +50459,6 @@
    "category": "記録",
    "sub": "記録の言葉",
    "kanji": [],
-   "study": "参考"
-  },
-  {
-   "word": "ロコイド軟膏0.1％",
-   "reading": "ロコイドなんこうれいてんいちパーセント",
-   "meaning": "皮膚の炎症などに使用するステロイドの塗り薬",
-   "meaning_ja": "皮膚の炎症などに使用するステロイドの塗り薬",
-   "meaning_id": "salep kortikosteroid untuk peradangan kulit",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ピコ",
-   "reading": "ピコ",
-   "meaning": "滴数で使用する下剤の施設内略称と考えられる",
-   "meaning_ja": "滴数で使用する下剤の施設内略称と考えられる",
-   "meaning_id": "kemungkinan singkatan obat pencahar tetes",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
    "study": "参考"
   },
   {
@@ -51139,35 +50873,6 @@
     "満"
    ],
    "study": "意味が分かる"
-  },
-  {
-   "word": "マイザー軟膏0.05％",
-   "reading": "マイザーなんこう・れいてんれいごパーセント",
-   "meaning": "皮膚の炎症や痒みなどに使う塗り薬",
-   "meaning_ja": "皮膚の炎症や痒みなどに使う塗り薬",
-   "meaning_id": "salep kortikosteroid untuk kulit",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ガスモチン",
-   "reading": "ガスモチン",
-   "meaning": "胃や腸の動きをよくするために使う薬",
-   "meaning_ja": "胃や腸の動きをよくするために使う薬",
-   "meaning_id": "obat untuk membantu gerakan saluran pencernaan",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "減量",
@@ -52583,23 +52288,6 @@
     "布"
    ],
    "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。"
-  },
-  {
-   "word": "ソフラチュール貼付剤",
-   "reading": "ソフラチュールちょうふざい",
-   "meaning": "抗菌薬を含み、傷に当てて使うガーゼ状の薬",
-   "meaning_ja": "抗菌薬を含み、傷に当てて使うガーゼ状の薬",
-   "meaning_id": "kasa obat yang mengandung antibiotik",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "貼",
-    "付",
-    "剤"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
   },
   {
    "word": "アームレスト",
@@ -54551,157 +54239,6 @@
    "study": "意味が分かる"
   },
   {
-   "word": "ゲンタシン軟膏",
-   "reading": "げんたしんなんこう",
-   "meaning": "細菌による皮膚感染に使う抗菌薬の軟膏",
-   "meaning_ja": "細菌による皮膚感染に使う抗菌薬の軟膏",
-   "meaning_id": "salep gentamisin",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "フシジンレオ軟膏",
-   "reading": "ふしじんれおなんこう",
-   "meaning": "細菌による皮膚感染に使う抗菌薬の軟膏",
-   "meaning_ja": "細菌による皮膚感染に使う抗菌薬の軟膏",
-   "meaning_id": "salep asam fusidat Fucidin Leo",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ヒルドイド軟膏",
-   "reading": "ひるどいどなんこう",
-   "meaning": "乾燥や血行不良などに使う保湿外用薬",
-   "meaning_ja": "乾燥や血行不良などに使う保湿外用薬",
-   "meaning_id": "salep Hirudoid",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ボルタレンゲル",
-   "reading": "ぼるたれんげる",
-   "meaning": "痛みや炎症に塗る消炎鎮痛薬",
-   "meaning_ja": "痛みや炎症に塗る消炎鎮痛薬",
-   "meaning_id": "gel Voltaren",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "リンデロンVG軟膏",
-   "reading": "りんでろんぶいじーなんこう",
-   "meaning": "炎症を抑える薬と抗菌薬を含む軟膏",
-   "meaning_ja": "炎症を抑える薬と抗菌薬を含む軟膏",
-   "meaning_id": "salep Rinderon-VG",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "リンデロンVGローション",
-   "reading": "りんでろんぶいじーろーしょん",
-   "meaning": "皮膚の炎症に使う液状の外用薬",
-   "meaning_ja": "皮膚の炎症に使う液状の外用薬",
-   "meaning_id": "losion Rinderon-VG",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "マイコスポール軟膏",
-   "reading": "まいこすぽーるなんこう",
-   "meaning": "真菌による皮膚病に使う抗真菌薬",
-   "meaning_ja": "真菌による皮膚病に使う抗真菌薬",
-   "meaning_id": "salep Mycospor",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "エキザルベ軟膏",
-   "reading": "えきざるべなんこう",
-   "meaning": "皮膚の炎症やびらんなどに使う外用薬",
-   "meaning_ja": "皮膚の炎症やびらんなどに使う外用薬",
-   "meaning_id": "salep Exalbe",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "プロスタンディン軟膏",
-   "reading": "ぷろすたんでぃんなんこう",
-   "meaning": "傷の治りを助けるために使う軟膏",
-   "meaning_ja": "傷の治りを助けるために使う軟膏",
-   "meaning_id": "salep Prostandin",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "イソジンシュガー",
-   "reading": "いそじんしゅがー",
-   "meaning": "傷の消毒と治癒を助けるために使う外用薬",
-   "meaning_ja": "傷の消毒と治癒を助けるために使う外用薬",
-   "meaning_id": "salep gula povidone-iodine",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
    "word": "ユーパスタ",
    "reading": "ゆーぱすた",
    "meaning": "傷や褥瘡に使うポビドンヨード・シュガー製剤",
@@ -54711,152 +54248,6 @@
    "category": "医療",
    "sub": "症状・所見",
    "kanji": [],
-   "study": "参考"
-  },
-  {
-   "word": "オイラックス",
-   "reading": "おいらっくす",
-   "meaning": "かゆみを抑える外用薬",
-   "meaning_ja": "かゆみを抑える外用薬",
-   "meaning_id": "krim anti-gatal Eurax",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ラミシール軟膏",
-   "reading": "らみしーるなんこう",
-   "meaning": "水虫など真菌感染に使う外用薬",
-   "meaning_ja": "水虫など真菌感染に使う外用薬",
-   "meaning_id": "salep Lamisil",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "デルモベート軟膏",
-   "reading": "でるもべーとなんこう",
-   "meaning": "強い皮膚炎に使うステロイド外用薬",
-   "meaning_ja": "強い皮膚炎に使うステロイド外用薬",
-   "meaning_id": "salep Dermovate",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "軟",
-    "膏"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ゲーベンクリーム",
-   "reading": "げーべんくりーむ",
-   "meaning": "やけどや傷の感染予防に使う外用薬",
-   "meaning_ja": "やけどや傷の感染予防に使う外用薬",
-   "meaning_id": "krim silver sulfadiazine",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "カロナール錠",
-   "reading": "かろなーるじょう",
-   "meaning": "熱や痛みを下げるアセトアミノフェンの薬",
-   "meaning_ja": "熱や痛みを下げるアセトアミノフェンの薬",
-   "meaning_id": "tablet Calonal/acetaminophen",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "錠"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "アンヒバ坐薬",
-   "reading": "あんひばざやく",
-   "meaning": "発熱や痛みに使うアセトアミノフェンの坐薬",
-   "meaning_ja": "発熱や痛みに使うアセトアミノフェンの坐薬",
-   "meaning_id": "supositoria Anhiba/acetaminophen",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "坐",
-    "薬"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "マグミット",
-   "reading": "まぐみっと",
-   "meaning": "便を柔らかくする酸化マグネシウムの薬",
-   "meaning_ja": "便を柔らかくする酸化マグネシウムの薬",
-   "meaning_id": "Magmitt, magnesium oxide",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "大建中湯",
-   "reading": "だいけんちゅうとう",
-   "meaning": "お腹の冷えや腸の動きを整える漢方薬",
-   "meaning_ja": "お腹の冷えや腸の動きを整える漢方薬",
-   "meaning_id": "obat kampo Daikenchuto",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [
-    "大",
-    "建",
-    "中",
-    "湯"
-   ],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "タリージェ",
-   "reading": "たりーじぇ",
-   "meaning": "神経の痛みに使う薬",
-   "meaning_ja": "神経の痛みに使う薬",
-   "meaning_id": "Tarlige, obat nyeri saraf",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "セフトリアキソン",
-   "reading": "せふとりあきそん",
-   "meaning": "細菌感染に使う注射用抗菌薬",
-   "meaning_ja": "細菌感染に使う注射用抗菌薬",
-   "meaning_id": "ceftriaxone",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
    "study": "参考"
   },
   {
@@ -54983,19 +54374,6 @@
    "meaning": "傷に付きにくい吸収性のあるガーゼ",
    "meaning_ja": "傷に付きにくい吸収性のあるガーゼ",
    "meaning_id": "kasa Melolin",
-   "level": "記録",
-   "category": "医療",
-   "sub": "薬・衛生材料",
-   "kanji": [],
-   "caution": "職員が自分で判断して薬を使うことはできません。必ず看護師に確認します。",
-   "study": "参考"
-  },
-  {
-   "word": "ソフラチュール",
-   "reading": "そふらちゅーる",
-   "meaning": "傷に当てる抗菌薬を含むガーゼ製剤",
-   "meaning_ja": "傷に当てる抗菌薬を含むガーゼ製剤",
-   "meaning_id": "kasa Sofratulle",
    "level": "記録",
    "category": "医療",
    "sub": "薬・衛生材料",
