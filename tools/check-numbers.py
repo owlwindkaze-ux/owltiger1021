@@ -398,6 +398,18 @@ for m in re.finditer(r'<span>[^<]*?(1日\s*\d+\s*(?:時間|分))[^<]*?</span>', 
 if 'function minutesOf' not in gen:
     bad.append('tools/hani/gen.js に minutesOf() が ありません（時間を 数える所）')
 print('   %s' % ('minutesOf() で 数えている' if 'function minutesOf' in gen else '**手書き**'))
+# 説明の 文の 中の「合計○語」も 数えさせる（2026-12-16・z113）。
+# 表の 合計は 数えていたのに、**説明の 文だけ `cm(4932)` と 手書き**で、
+# 薬の名前を 42語 省いたら 紙に 4,932語 が 1か所 残った。
+# **過去の 記録の 数は 別**。「12月8日の時点では 3,484語のうち 2,069語しか
+# 入っていなかった」は いま 数え直しては いけない（数え直すと 歴史が 変わる）。
+# z111・z113 で 2度 やってしまった しくじり。ここに 書いて 残す。
+REKISHI = {'3484', '2069'}      # 2026-12-08 の 記録（z99）
+for _m in re.finditer(r'cm\((\d{3,})\)', gen):
+    if _m.group(1) in REKISHI:
+        continue
+    bad.append('tools/hani/gen.js：数が 直に 書いてあります「cm(%s)」'
+               '── 割り当てから 数えてください' % _m.group(1))
 
 # ── 読解・聴解が 週に 割り当ててあるか（2026-12-08・SPEC 2.6-z102）──
 # 持ち主から「読解と聴解もですね、N3になったら、週に割り当ててやりましょう」。

@@ -46,6 +46,13 @@ const sum_ = (box, a, b) => { let n=0; for (let w=a; w<=b; w++) n += (box[w]||[]
 const N3K = sum_(P.kanjiPlan,13,28), N3V = sum_(P.vocabPlan,13,28), N3G = sum_(P.gramPlan,13,28);
 const N3TAKE = L_N3.tot;
 const cm = n => n.toLocaleString('en-US');
+/* 配った語の 数は **数える**（2026-12-16・z113）。
+   「合計4,932語」と 直に 書いてあり、薬の名前を 42語 省いたら 紙だけ 残った。
+   表の 合計は 数えていたのに、説明の 文だけ 手書きだった。 */
+const VALL = Object.values(P.vocabPlan).flat();
+const V_N3MADE = VALL.filter(w => ['N5', 'N4', 'N3'].includes(w.level)).length;
+const V_GENBA = VALL.filter(w => ['介護', '記録', '現場'].includes(w.level)).length;
+const V_TOTAL = VALL.length;
 
 const css = `
 body{margin:0;font-family:"IPAPGothic","IPAGothic","WenQuanYi Zen Hei",sans-serif;color:#1b2733;font-size:9.5pt;line-height:1.6}
@@ -224,8 +231,8 @@ N4語彙662語のうち、<b>その週の漢字と結びつけられたのは147
 （N4・N3は全部配っていたのに、N5は706語中200語）。
 ②<b>「習う${LEARNED.size}字で読めない語は入れない」</b>という決まりが、
 お風呂・階段・お弁当のような必須語まで落としていました。かなで覚えればよい語です。<br>
-いまは<b>N3までの${cm(3484)}語と、介護・記録・現場の${cm(1448)}語が全部</b>入っています
-（合計${cm(4932)}語）。<b>N5を第1〜6週に広げました</b> ──
+いまは<b>N3までの${cm(V_N3MADE)}語と、介護・記録・現場の${cm(V_GENBA)}語が全部</b>入っています
+（合計${cm(V_TOTAL)}語）。<b>N5を第1〜6週に広げました</b> ──
 そのままだと第1〜4週が1日46語になるためです。漢字の週は動かしていません。</div>
 
 <div class="tip"><b>N5・N4は「復習」として第1〜6週にまとめました（2026年12月8日）</b><br>
