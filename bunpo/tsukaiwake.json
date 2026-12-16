@@ -1,7 +1,7 @@
 {
  "name": "文型の 使い分け",
  "note": "似ていて まぎれる 文型を 組に して、**ちがいを 一行で** 出す。持ち主から「解り難い語彙や熟語、文型を詳しく説明してくれるメニュー」（SPEC 2.6-z107）。もとの grammar-*.json は さわらない。id は そちらの id と 同じ。",
- "app_version": "2026-12-15c",
+ "app_version": "2026-12-16b",
  "count": 32,
  "groups": [
   {
@@ -13,22 +13,30 @@
     {
      "id": "n4-kamoshiremasen",
      "d": "50%くらい。そうかも しれないし、ちがうかも しれない。",
-     "d_id": "Sekitar 50%. Bisa ya, bisa tidak."
+     "d_id": "Sekitar 50%. Bisa ya, bisa tidak.",
+     "ex": "午後から 熱が 上がるかもしれません。",
+     "ex_id": "Mungkin demamnya naik mulai siang."
     },
     {
      "id": "n4-deshou",
      "d": "70%くらい。たぶん そうだと 思う。",
-     "d_id": "Sekitar 70%. Mungkin begitu."
+     "d_id": "Sekitar 70%. Mungkin begitu.",
+     "ex": "午後から 熱が 上がるでしょう。",
+     "ex_id": "Kemungkinan besar demamnya naik mulai siang."
     },
     {
      "id": "n3-049",
      "d": "90%くらい。**そうなる はずだ**と、りくつから 考える。",
-     "d_id": "Sekitar 90%. Seharusnya begitu, berdasarkan logika."
+     "d_id": "Sekitar 90%. Seharusnya begitu, berdasarkan logika.",
+     "ex": "お薬を 飲まれたので、熱は 下がるはずです。",
+     "ex_id": "Karena sudah minum obat, demamnya seharusnya turun."
     },
     {
      "id": "n3-ni-chigainai",
      "d": "95%くらい。**見た ことから**、きっと そうだと 思う。",
-     "d_id": "Sekitar 95%. Hampir pasti, berdasarkan bukti yang dilihat."
+     "d_id": "Sekitar 95%. Hampir pasti, berdasarkan bukti yang dilihat.",
+     "ex": "顔が 赤いので、熱が あるに違いありません。",
+     "ex_id": "Wajahnya merah, pasti demam."
     }
    ]
   },
@@ -41,17 +49,23 @@
     {
      "id": "n3-hazu-ga-nai",
      "d": "ふつうの 言い方。りくつから 考えて ありえない。",
-     "d_id": "Cara biasa. Tidak mungkin secara logika."
+     "d_id": "Cara biasa. Tidak mungkin secara logika.",
+     "ex": "足を 痛めて おられるので、ひとりで 歩けるはずが ありません。",
+     "ex_id": "Kakinya cedera, jadi tidak mungkin bisa jalan sendiri."
     },
     {
      "id": "n3-wake-ga-nai",
      "d": "「はずがない」より **強い**。理由が はっきり ある。",
-     "d_id": "Lebih kuat daripada はずがない. Alasannya jelas."
+     "d_id": "Lebih kuat daripada はずがない. Alasannya jelas.",
+     "ex": "きのう 手術を されたのです。歩けるわけが ありません。",
+     "ex_id": "Kemarin baru dioperasi. Mustahil bisa jalan."
     },
     {
      "id": "n3-kkonai",
      "d": "**くだけた 言い方**。仕事の 記録には 書きません。",
-     "d_id": "Bahasa santai. Jangan dipakai dalam catatan kerja."
+     "d_id": "Bahasa santai. Jangan dipakai dalam catatan kerja.",
+     "ex": "そんなの、ひとりで できっこないよ。",
+     "ex_id": "Itu sih mustahil dilakukan sendiri. ※ Tidak ditulis di catatan."
     }
    ]
   },
@@ -64,22 +78,30 @@
     {
      "id": "n3-045",
      "d": "**人から 聞いた**こと。そのまま つたえる。",
-     "d_id": "Yang didengar dari orang lain. Disampaikan apa adanya."
+     "d_id": "Yang didengar dari orang lain. Disampaikan apa adanya.",
+     "ex": "夜勤の 人の 話では、田中様は よく 眠れなかったそうです。",
+     "ex_id": "Menurut staf shift malam, Tanaka-sama tidak bisa tidur nyenyak."
     },
     {
      "id": "n3-046",
      "d": "**聞いた話から**、そうらしいと 思う。少し はなれた 言い方。",
-     "d_id": "Dari yang didengar, sepertinya begitu. Agak menjaga jarak."
+     "d_id": "Dari yang didengar, sepertinya begitu. Agak menjaga jarak.",
+     "ex": "田中様は 昨夜 よく 眠れなかったらしいです。",
+     "ex_id": "Sepertinya Tanaka-sama tadi malam tidak bisa tidur nyenyak."
     },
     {
      "id": "n3-047",
      "d": "**自分が 見て**、そう 思う。かたい 言い方。",
-     "d_id": "Dari apa yang dilihat sendiri. Bahasa formal."
+     "d_id": "Dari apa yang dilihat sendiri. Bahasa formal.",
+     "ex": "目が 赤いので、よく 眠れなかったようです。",
+     "ex_id": "Matanya merah, tampaknya tidak bisa tidur nyenyak."
     },
     {
      "id": "n3-048",
      "d": "「ようだ」と 同じ 意味。**話し言葉**。",
-     "d_id": "Sama dengan ようだ, tetapi bahasa lisan."
+     "d_id": "Sama dengan ようだ, tetapi bahasa lisan.",
+     "ex": "田中様、よく 眠れなかったみたいですね。",
+     "ex_id": "Tanaka-sama kelihatannya kurang tidur, ya."
     }
    ]
   },
@@ -92,12 +114,16 @@
     {
      "id": "n3-osore-ga-aru",
      "d": "**これから 起こるかも しれない**心配。記録・申し送りで よく 使います。",
-     "d_id": "Kekhawatiran akan terjadi. Sering dipakai dalam catatan."
+     "d_id": "Kekhawatiran akan terjadi. Sering dipakai dalam catatan.",
+     "ex": "このままでは 褥瘡が できる恐れが あります。",
+     "ex_id": "Kalau dibiarkan, ada risiko timbul luka baring."
     },
     {
      "id": "n3-kanenai",
      "d": "**そのままだと そうなって しまう**という 心配。より 強い。",
-     "d_id": "Kalau dibiarkan bisa jadi begitu. Lebih kuat."
+     "d_id": "Kalau dibiarkan bisa jadi begitu. Lebih kuat.",
+     "ex": "体位変換を しないと、褥瘡に なりかねません。",
+     "ex_id": "Kalau tidak diubah posisinya, bisa sampai jadi luka baring."
     }
    ]
   },
@@ -110,12 +136,16 @@
     {
      "id": "n3-062",
      "d": "**自分が する**ことに。辞書形＋ために。「歩くために 練習する」",
-     "d_id": "Untuk hal yang kita lakukan sendiri. Bentuk kamus + ために."
+     "d_id": "Untuk hal yang kita lakukan sendiri. Bentuk kamus + ために.",
+     "ex": "ひとりで 歩くために、毎日 練習されています。",
+     "ex_id": "Beliau berlatih tiap hari untuk berjalan sendiri."
     },
     {
      "id": "n3-061",
      "d": "**自分では できない**ことに。可能形・ない形＋ように。「歩けるように 練習する」",
-     "d_id": "Untuk hal di luar kendali kita. Bentuk potensial/negatif + ように."
+     "d_id": "Untuk hal di luar kendali kita. Bentuk potensial/negatif + ように.",
+     "ex": "ひとりで 歩けるように、毎日 練習されています。",
+     "ex_id": "Beliau berlatih tiap hari agar bisa berjalan sendiri."
     }
    ]
   },
@@ -128,12 +158,16 @@
     {
      "id": "n4-noni",
      "d": "**不まんや ざんねん**な 気持ちが 入ります。",
-     "d_id": "Mengandung rasa kecewa atau tidak puas."
+     "d_id": "Mengandung rasa kecewa atau tidak puas.",
+     "ex": "何度も 声を かけたのに、返事が ありませんでした。",
+     "ex_id": "Padahal sudah dipanggil berkali-kali, tidak ada jawaban."
     },
     {
      "id": "n3-067",
      "d": "気持ちは 入りません。「もし そうでも」と 言うだけ。",
-     "d_id": "Tanpa emosi. Hanya menyatakan \"meskipun begitu\"."
+     "d_id": "Tanpa emosi. Hanya menyatakan \"meskipun begitu\".",
+     "ex": "何度 声を かけても、返事が ありませんでした。",
+     "ex_id": "Berapa kali pun dipanggil, tidak ada jawaban."
     }
    ]
   },
@@ -146,12 +180,16 @@
     {
      "id": "n5-nagara",
      "d": "**二つを 同時に する**。「話しながら 歩く」",
-     "d_id": "Melakukan dua hal bersamaan."
+     "d_id": "Melakukan dua hal bersamaan.",
+     "ex": "お話を しながら、ゆっくり 歩かれました。",
+     "ex_id": "Beliau berjalan pelan sambil mengobrol."
     },
     {
      "id": "n4-mama",
      "d": "**その ようすの まま 変わらない**。「すわったまま」",
-     "d_id": "Keadaan dibiarkan tidak berubah."
+     "d_id": "Keadaan dibiarkan tidak berubah.",
+     "ex": "いすに すわったまま、足の 運動を されました。",
+     "ex_id": "Beliau melatih kaki dalam keadaan tetap duduk di kursi."
     }
    ]
   },
@@ -164,22 +202,30 @@
     {
      "id": "n4-ta-hou-ga-ii",
      "d": "**すすめる**だけ。しなくても よい。",
-     "d_id": "Hanya saran. Boleh tidak dilakukan."
+     "d_id": "Hanya saran. Boleh tidak dilakukan.",
+     "ex": "気づいたことは、早めに 報告したほうが いいです。",
+     "ex_id": "Sebaiknya segera melaporkan apa yang Anda sadari."
     },
     {
      "id": "n5-nakereba-narimasen",
      "d": "**きまりだから しなければ ならない**。",
-     "d_id": "Harus, karena aturan."
+     "d_id": "Harus, karena aturan.",
+     "ex": "けがを 見つけたら、すぐに 報告しなければ なりません。",
+     "ex_id": "Kalau menemukan luka, harus segera dilaporkan."
     },
     {
      "id": "n3-beki-da",
      "d": "**そうするのが 正しい**という 考え。人に 言うと きつく 聞こえます。",
-     "d_id": "Secara moral seharusnya begitu. Terdengar keras bila ditujukan ke orang."
+     "d_id": "Secara moral seharusnya begitu. Terdengar keras bila ditujukan ke orang.",
+     "ex": "事故は かならず 報告すべきです。",
+     "ex_id": "Kecelakaan semestinya selalu dilaporkan."
     },
     {
      "id": "n3-zaru-wo-enai",
      "d": "**したくないが、ほかに 方法が ない**。",
-     "d_id": "Tidak mau, tetapi tidak ada pilihan lain."
+     "d_id": "Tidak mau, tetapi tidak ada pilihan lain.",
+     "ex": "ご家族に お知らせせざるを 得ません。",
+     "ex_id": "Mau tidak mau harus memberitahu keluarga."
     }
    ]
   },
@@ -192,12 +238,16 @@
     {
      "id": "n4-aida",
      "d": "その あいだ **ずっと** つづく。「ねている あいだ 見守る」",
-     "d_id": "Berlangsung terus selama itu."
+     "d_id": "Berlangsung terus selama itu.",
+     "ex": "ご家族が 来られている あいだ、そばで 見守ります。",
+     "ex_id": "Selama keluarga berkunjung, kami mendampingi di dekatnya."
     },
     {
      "id": "n4-aida-ni",
      "d": "その あいだの **ある 一点**で する。「ねている あいだに 片づける」",
-     "d_id": "Dilakukan pada satu titik dalam rentang itu."
+     "d_id": "Dilakukan pada satu titik dalam rentang itu.",
+     "ex": "ご家族が 来られている あいだに、シーツを 取りかえます。",
+     "ex_id": "Selagi keluarga berkunjung, kami mengganti seprainya."
     }
    ]
   },
@@ -210,17 +260,23 @@
     {
      "id": "n3-095",
      "d": "**これから**、先に やっておく。「お湯を わかしておく」",
-     "d_id": "Melakukan lebih dulu untuk persiapan."
+     "d_id": "Melakukan lebih dulu untuk persiapan.",
+     "ex": "食事の 前に、お茶を 用意しておきます。",
+     "ex_id": "Sebelum makan, teh disiapkan lebih dulu."
     },
     {
      "id": "n3-094",
      "d": "**もう して ある**状態。だれかが した あと。「書いてある」",
-     "d_id": "Sudah dalam keadaan dilakukan oleh seseorang."
+     "d_id": "Sudah dalam keadaan dilakukan oleh seseorang.",
+     "ex": "お茶は もう 用意してあります。",
+     "ex_id": "Teh sudah disiapkan."
     },
     {
      "id": "n3-096",
      "d": "**おわってしまった**こと。ざんねんな 気持ちが 入ることが 多い。",
-     "d_id": "Sudah terlanjur selesai. Sering mengandung rasa menyesal."
+     "d_id": "Sudah terlanjur selesai. Sering mengandung rasa menyesal.",
+     "ex": "お茶を こぼしてしまいました。",
+     "ex_id": "Tehnya tumpah (sayang sekali)."
     }
    ]
   },
@@ -233,22 +289,30 @@
     {
      "id": "n4-node",
      "d": "**やわらかい**理由。だれに 言っても 失礼に なりません。記録には これを 使います。",
-     "d_id": "Alasan yang halus. Aman untuk siapa pun. Pakai ini dalam catatan."
+     "d_id": "Alasan yang halus. Aman untuk siapa pun. Pakai ini dalam catatan.",
+     "ex": "熱が あったので、入浴を 中止しました。",
+     "ex_id": "Karena demam, mandi dibatalkan."
     },
     {
      "id": "n3-040",
      "d": "**かたい**理由。書き言葉むき。「雨の ために 中止」",
-     "d_id": "Alasan formal. Cocok untuk bahasa tulis."
+     "d_id": "Alasan formal. Cocok untuk bahasa tulis.",
+     "ex": "大雨の ために、散歩を 中止しました。",
+     "ex_id": "Akibat hujan deras, jalan-jalan dibatalkan."
     },
     {
      "id": "n3-038",
      "d": "**よい けっか**の ときだけ。「お薬の おかげで 熱が 下がった」",
-     "d_id": "Hanya untuk hasil yang baik."
+     "d_id": "Hanya untuk hasil yang baik.",
+     "ex": "お薬の おかげで、熱が 下がりました。",
+     "ex_id": "Berkat obatnya, demamnya turun."
     },
     {
      "id": "n3-039",
      "d": "**わるい けっか**で、だれかの せいに する。**記録には 書きません。**",
-     "d_id": "Untuk hasil buruk, menyalahkan pihak lain. Jangan dipakai dalam catatan."
+     "d_id": "Untuk hasil buruk, menyalahkan pihak lain. Jangan dipakai dalam catatan.",
+     "ex": "気づくのが おそかったせいで、転んで しまわれました。",
+     "ex_id": "Gara-gara terlambat menyadari, beliau terjatuh. ※ Tidak ditulis di catatan."
     }
    ]
   }
