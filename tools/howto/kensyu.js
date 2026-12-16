@@ -1,4 +1,5 @@
 const fs = require('fs');
+const { hyakuMin } = require('../hyaku-min.js');
 const W1 = new Date(2026, 11, 7);
 const md = d => (d.getMonth()+1) + '/' + d.getDate();
 const mon = w => new Date(W1.getTime() + (w-1)*7*86400000);
@@ -45,9 +46,15 @@ function stat(a, b){
     D.forEach(x => { m += isRev(x.level) ? MIN.dkRev : MIN.dkNew; });
     m += C.length * MIN.ch;
   }
-  const n = b - a + 1, per = Math.round(m / n / 5);
+  const n = b - a + 1;
+  /* **100日コースも 足す**（2026-12-16・z112）。gen.js と 同じ。
+     hyaku は 100日コースだけの 1日の 分。勉強会の 中身は これである。 */
+  let hy = 0;
+  for (let w = a; w <= b; w++) hy += hyakuMin(w);
+  hy = Math.round(hy / n);
+  const per = Math.round(m / n / 5) + hy;
   return { n, kw:Math.round(k/n), vw:Math.round(v/n), gw:Math.round(g/n),
-           dw:(d/n), cw:(c/n), min:per,
+           dw:(d/n), cw:(c/n), min:per, hyaku:hy,
            hm: per >= 60 ? Math.floor(per/60)+'時間'+String(per%60).padStart(2,'0')+'分'
                          : per+'分' };
 }
@@ -181,8 +188,8 @@ ${phaseCards}
 <tr><td>第2期</td><td><b>${S2.hm}</b></td><td>40分</td><td>${Math.max(0,S2.min-40)}分（寝る前）</td>
 <td>漢字${Math.round(S2.kw/5)}字＋語彙${Math.round(S2.vw/5)}語＋文型${Math.round(S2.gw/5)}項目。
 読解1本は週1で勉強会に入れる</td></tr>
-<tr><td>第3期</td><td><b>${S3.hm}</b></td><td>40分</td><td>${Math.max(0,S3.min-40)}分（寝る前）</td>
-<td>勉強会＝100日コースの日課／家＝漢字${Math.round(S3.kw/5)}字＋語彙${Math.round(S3.vw/5)}語。
+<tr><td>第3期</td><td><b>${S3.hm}</b></td><td>${S3.hyaku}分</td><td>${Math.max(0,S3.min-S3.hyaku)}分（寝る前）</td>
+<td>勉強会＝100日コースの日課（<b>${S3.hyaku}分</b>）／家＝漢字${Math.round(S3.kw/5)}字＋語彙${Math.round(S3.vw/5)}語＋文型${Math.round(S3.gw/5)}項目。
 土曜だけ50分続けて取る</td></tr>
 <tr><td>休みの日</td><td>90分</td><td colspan="2">勉強会なし</td><td>読解45分＋文型・語彙30分＋聴解15分。本人ひとりで行う</td></tr>
 </tbody></table>

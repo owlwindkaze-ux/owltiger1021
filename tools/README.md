@@ -12,6 +12,7 @@
 | `hani/alloc.js` | 新人コースの週割りを計算する → `/tmp/hani/plan.json` |
 | `hani/gen.js` | 新人コースの `週ごとの学習範囲表` の HTML を作る |
 | `hani/test.js`・`hani/testpdf.js` | 月次確認テストを作る |
+| `hyaku-min.js` | **100日コースの 1日あたりの 分**を、100日コース自身（`n3.html` の `WEEKS`）から 数える。`hani/gen.js`・`howto/kensyu.js`・`howto/shinjin.js` の 3本が これを 足す。**前は 足していなかった**ので、第17〜30週の 紙が 1日1時間46分（実際は 2時間25分）に なっていた（2026-12-16・SPEC 2.6-z112） |
 | `n2plan/alloc.js` | N2コースの週割りを計算する → `/tmp/n2plan/plan.json` |
 | `n2plan/gen.js` | N2の `週ごとの学習範囲表` の HTML を作る |
 | `n2plan/howto.js` | `N2の勉強のしかた` の HTML を作る |

@@ -1,5 +1,6 @@
 /* 新人コースの使い方（実習生向け）。N4を超える漢字にはふりがな。 */
 const fs = require('fs');
+const { hyakuMin } = require('../hyaku-min.js');
 const { withRuby } = require(__dirname + '/ruby.js');
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 /* esc() が <b> まで文字に変えてしまい、紙に「<b>」がそのまま出ていた。
@@ -37,10 +38,23 @@ function mins(a, b){
     (_KW.dokkai[w]||[]).forEach(x => { m += _rev(x.level) ? _M.dkRev : _M.dkNew; });
     m += (_KW.choukai[w]||[]).length * _M.ch;
   }
-  return Math.round(m / (b - a + 1) / 5);
+  /* **100日コースも 足す**（2026-12-16・z112）。第17週からは 日課が 乗る。
+     これまで 入れずに「勉強会40分＝100日コース」と 書いて いたので、
+     100日コースの ぶんが 紙から 消えて いた。 */
+  let hy = 0;
+  for (let w = a; w <= b; w++) hy += hyakuMin(w);
+  const n = b - a + 1;
+  return Math.round(m / n / 5) + Math.round(hy / n);
 }
-const BENKYO = 40;                               /* 勉強会の 分 */
+/** 第a〜b週の 100日コースだけの 1日の 分（＝勉強会で する 分） */
+function hyMins(a, b){
+  let hy = 0;
+  for (let w = a; w <= b; w++) hy += hyakuMin(w);
+  return Math.round(hy / (b - a + 1));
+}
+const BENKYO = 40;                               /* 勉強会の 分（第1・2期） */
 const M1 = mins(1,6), M2 = mins(7,16), M3 = mins(17,28);
+const H3 = hyMins(17,28);                        /* 第3期の 勉強会＝100日コース */
 const ie = m => Math.max(0, m - BENKYO);         /* 家で する 分 */
 
 const css = `
@@ -143,8 +157,8 @@ ${ID('Belajar dipusatkan pada sesi belajar di tempat kerja. Shift siang: 08.45�
 <td>${R('<b>8時45分〜9時25分</b><br>（出勤の 前、40分）')}</td>
 <td>${R('寝る前に <b>' + ie(M2) + '分</b>。N3に 入るので ふえます。')}</td></tr>
 <tr><td>${R('3月〜7月')}</td><td>${R('日勤')}</td>
-<td>${R('<b>8時45分〜9時25分</b><br>（出勤の 前、40分）')}</td>
-<td>${R('寝る前に <b>' + ie(M3) + '分</b>。語彙の カードを 回します。')}</td></tr>
+<td>${R('<b>8時45分〜9時25分</b><br>（出勤の 前、40分）<br>100日コースの 日課（約' + H3 + '分）')}</td>
+<td>${R('寝る前に <b>' + Math.max(0, M3 - H3) + '分</b>。漢字と 語彙の カードを 回します。')}</td></tr>
 <tr><td>${R('3月〜7月')}</td><td>${R('早出（7時30分〜16時30分）')}</td>
 <td>${R('<b>16時45分〜17時30分</b><br>（仕事の あと、45分）')}</td>
 <td>${R('朝は <b>何も しなくて よいです</b>。夜は <b>15分</b>。ねむければ しなくても よいです。')}</td></tr>
