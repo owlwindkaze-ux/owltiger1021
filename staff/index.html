@@ -9,7 +9,7 @@
 <script>
 /* 版を合わせる。ちがっていたら1度だけ読み込み直す。 */
 (function () {
-  var PAGE_VER = '2026-12-19a';
+  var PAGE_VER = '2026-12-19b';
   try {
     if (sessionStorage.getItem('vchk-staff')) return;
     fetch('../version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -161,6 +161,61 @@ a{color:var(--blue)}
       <span class="n">仕様書</span>
       <span class="r">中の作り・データの数・直した記録</span></span><span class="ar">PDF →</span></a>
 
+  <!-- **どこからも ひらけない 紙が 11本 あった**（2026-12-19・SPEC 2.6-z115）。
+       持ち主から「紙ベースのものは、どこからみますか」。数えたら 紙は 20本で、
+       画面から ひらけるのは 9本だけ。総覧・概要も その外に あった
+       （作り直しても **だれも 画面からは 見られない** 状態だった）。
+       ここに まとめて、20本ぜんぶに 道を 付ける。 -->
+  <div class="grp">資料（PDF）── 全体を 知る</div>
+  <a class="item" href="../総覧.pdf">
+    <span class="no">📘</span><span class="tx">
+      <span class="n">総覧</span>
+      <span class="r">13ページ。<b>まず これ1本</b>。全体像・数・品質の確かめ方・これからの予定</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../このシステムは何か.pdf">
+    <span class="no">🔰</span><span class="tx">
+      <span class="n">このシステムは何か</span>
+      <span class="r">6ページ。初めて見る人へ。外の方に見せるときはこれ</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../概要.pdf">
+    <span class="no">🗂️</span><span class="tx">
+      <span class="n">概要（引き継ぎ用）</span>
+      <span class="r">3ページ。ファイル構成・手元での動かし方・データの足し方</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../指導方針まとめ.pdf">
+    <span class="no">🧭</span><span class="tx">
+      <span class="n">指導方針まとめ</span>
+      <span class="r">6ページ。ドライブ08の8本を1本にまとめた教え方の考え方</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../語彙の学習区分.pdf">
+    <span class="no">🏷️</span><span class="tx">
+      <span class="n">語彙の学習区分</span>
+      <span class="r">64ページ。現場の1,406語を「覚える／意味が分かる／参考」に分けた一覧</span></span><span class="ar">PDF →</span></a>
+
+  <div class="grp">資料（PDF）── 実習生に 配れるもの</div>
+  <a class="item" href="../はじめて使う人へ.pdf">
+    <span class="no">👋</span><span class="tx">
+      <span class="n">はじめて使う人へ</span>
+      <span class="r">4ページ。メニューに出ている順に、上から説明しています</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../使い方の案内.pdf">
+    <span class="no">📄</span><span class="tx">
+      <span class="n">使い方の案内</span>
+      <span class="r">1ページ。住所と合言葉、入っているものの数。<b>最初に渡す紙</b></span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../新人コースの使い方.pdf">
+    <span class="no">🌱</span><span class="tx">
+      <span class="n">新人コースの使い方</span>
+      <span class="r">6ページ。12月入職→7月のN3まで、毎日なにをするか（日尼）</span></span><span class="ar">PDF →</span></a>
+
+  <div class="grp">資料（PDF）── N2コース（N3合格者むけ）</div>
+  <a class="item" href="../N2コースの使い方.pdf">
+    <span class="no">🎯</span><span class="tx">
+      <span class="n">N2コースの使い方</span>
+      <span class="r">6ページ。2026年9月〜2027年12月の66週（日尼）</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../N2の勉強のしかた.pdf">
+    <span class="no">📝</span><span class="tx">
+      <span class="n">N2の勉強のしかた</span>
+      <span class="r">5ページ。66週を毎日どう進めるか</span></span><span class="ar">PDF →</span></a>
+  <a class="item" href="../N2 週ごとの学習範囲表.pdf">
+    <span class="no">📖</span><span class="tx">
+      <span class="n">N2 週ごとの学習範囲表</span>
+      <span class="r">92ページ。1ページ目が職員用、2ページ目からが本人の見るところ</span></span><span class="ar">PDF →</span></a>
+
   <div class="card" style="margin-top:1.4rem">
     <h2>⚠ これは「隠した」だけで、「守った」ではありません</h2>
     <p class="lead">
@@ -178,7 +233,7 @@ a{color:var(--blue)}
 
 </div>
 <footer>
-  職員用 ／ 版 <span id="ver">2026-12-19a</span>
+  職員用 ／ 版 <span id="ver">2026-12-19b</span>
 </footer>
 </div>
 
