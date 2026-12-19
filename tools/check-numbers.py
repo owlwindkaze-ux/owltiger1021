@@ -687,6 +687,20 @@ for _f, _what in (('tools/hani/gen.js', '学習範囲表'),
     _s = io.open(R + _f, encoding='utf-8').read()
     if len(re.findall(r'hyakuMin\(\s*w\s*\)', _s)) < 1:
         bad.append('%s（%s）が 100日コースの 分を 足していません' % (_f, _what))
+# **総覧（overview.py）も 同じ 数を 出すか**（2026-12-19・z114）。
+# ここと overview.py は **別々に 数えている**。わざと 二重に 持っており、
+# 食いちがったら どちらかが まちがっている。
+try:
+    sys.path.insert(0, R + 'tools')
+    import overview as _ov
+    _om = _ov.gather()['mins']
+    for _k, _v in (('1-6', _P1), ('7-16', _P2), ('17-28', _P3)):
+        if _om.get(_k) != _v:
+            bad.append('第%s週の 1日が overview.py では %s分、ここでは %d分です'
+                       % (_k, _om.get(_k), _v))
+except Exception as _e:                                  # noqa: BLE001
+    bad.append('overview.py の 1日の分が 読めません：%s' % _e)
+
 if _P3 <= _P2:
     bad.append('第17〜28週（%s）が 第7〜16週（%s）より 重くありません。'
                '100日コースの 分が 抜けていないか 見てください' % (_hm(_P3), _hm(_P2)))
