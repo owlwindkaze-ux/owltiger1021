@@ -952,9 +952,15 @@ https://claude.ai/artifact/S9B9PosZNUrQEsFHapGbXy
 `--html` の ページを 上書きして 第3版に した。
 `tools/README.md` に「紙と ページの 両方を 出す」と 書いた。
 
-なお **同じ名前の ページが もう1枚 ある**
-（`1SAX1UKFMgbsThVwr3u4R6`・2026-10-17）。こちらも 古い。
-消すか 残すかは 持ち主に 聞く。
+なお **同じ名前の ページが もう1枚 あった**（2026-10-17 の 写し。
+語彙6,659・文型467・検査10本・ボタン23個で、やはり 古かった）。
+まぎらわしいので **持ち主の 指示で 消した**。総覧の ページは
+
+```
+https://claude.ai/artifact/S9B9PosZNUrQEsFHapGbXy
+```
+
+**この1枚だけ**である。`souran.py --html` の 出しさきは ここに そろえる。
 
 #### ⑤ 紙の 作り方が `tools/README.md` と ちがっていた
 
