@@ -54,6 +54,89 @@ def gather():
     d['meanja'] = sum(1 for x in v if x.get('meaning_ja'))
     d['caution'] = sum(1 for x in v if x.get('caution'))
 
+    # 2026年12月に 足した 4つ（z106〜z109）。**どれも 総覧に 1行も 無かった。**
+    # 11月の やさしい日本語で 同じことを やったばかりなので、
+    # 「新しい欄を足したら、まずここに数える行を足す」を 今度こそ 守る。
+    #
+    # ① なりたち ── 熟語の 字の意味を つないで 見せる。データは 足していない。
+    #    漢字2字以上で、全部の字が 漢字データに ある語だけに 出る。
+    kch = {k['character'] for k in J('kanji-data.json')['kanji']}
+    d['nari'] = sum(1 for x in v
+                    if len([c for c in x['word'] if '\u4e00' <= c <= '\u9fff']) >= 2
+                    and all(c in kch for c in x['word']
+                            if '\u4e00' <= c <= '\u9fff'))
+    # ② 反対語と まぎれる言葉（vocab-kanren.json）
+    kr = J('vocab-kanren.json')
+    d['hantai'] = len(kr.get('hantai') or [])
+    d['magire'] = len(kr.get('magire') or [])
+    d['magire_abunai'] = sum(1 for x in (kr.get('magire') or []) if x.get('危'))
+    # ③ 文型の 使い分け（bunpo/tsukaiwake.json）
+    tw = J('bunpo/tsukaiwake.json')
+    d['tw_groups'] = len(tw.get('groups') or [])
+    d['tw_items'] = sum(len(x.get('items') or []) for x in (tw.get('groups') or []))
+    # ④ 文を はると 難しい語を ひろう ── 見出しが 2字以上の 語だけ 当たる
+    d['bun_hits'] = sum(1 for x in v if len(x['word']) >= 2)
+
+    # 新人コースの **1日あたりの 分**（2026-12-19・SPEC 2.6-z114）。
+    # z112 で 第17〜28週が 1時間46分 → 2時間24分に 変わったのに、
+    # 総覧の コース表には 時間が 1行も 無かった。引き継ぎの 紙なので 入れる。
+    # ものさしは 学習範囲表（tools/hani/gen.js の MIN）と 同じ。
+    _REV = ('N5', 'N4')
+    _KLV = {k['character']: (k.get('jlpt') or k.get('level'))
+            for k in J('kanji-data.json')['kanji']}
+    _VLV = {x['word']: x['level'] for x in v}
+    _GLV = {}
+    for _f in sorted(glob.glob(R + 'bunpo/grammar-*.json')):
+        for _g in (json.load(io.open(_f, encoding='utf-8')).get('grammar') or []):
+            _GLV[_g['id']] = _g.get('level')
+    _CW = J('kanji-weeks.json')['courses']['shinjin']
+    _BW = J('bunpo/weeks.json')['courses']['shinjin']['weeks']
+    if not _BW:
+        sys.exit('overview：bunpo/weeks.json の 新人コースの 週が 読めません')
+    # 100日コースの 1日ぶん（tools/hyaku-min.js と 同じ ものさし）
+    _n3 = io.open(R + 'n3.html', encoding='utf-8').read()
+    _i = _n3.index('var WEEKS = ') + len('var WEEKS = ')
+    _W100 = json.loads(_n3[_i:_n3.index('\n', _i)].strip().rstrip(';'))
+
+    def _hyaku_min(w):
+        k = w - 16
+        if k < 1 or str(k) not in _W100:
+            return 0
+        if k >= 13:
+            return round(140 / 7)        # 第13・14週は N3模試（140分）
+        days = _W100[str(k)]['days']
+        pas = voc = gra = 0
+        for dd in days:
+            for b in dd['blocks']:
+                if b.get('t') == 'passage':
+                    pas += 1
+                elif b.get('t') == 'table':
+                    voc += len(re.findall(r'<tr><td>\d+</td>', str(b['v'])))
+                elif b.get('t') == 'p' and re.search(
+                        r'<b>[\u2460-\u2469]', str(b.get('v') or '')):
+                    gra += 1
+        return round((pas * 8 + voc * 2.5 + gra * 5) / len(days))
+
+    def _permin(a, b):
+        m = 0.0
+        for w in range(a, b + 1):
+            for x in _CW['kanji'].get(str(w), []):
+                m += 1.5 if _KLV.get(x) in _REV else 3.0
+            for x in _CW['vocab'].get(str(w), []):
+                m += 1.0 if _VLV.get(x) in _REV else 2.5
+            for x in _BW.get(str(w), []):
+                m += 2.5 if _GLV.get(x if isinstance(x, str)
+                                     else x.get('id')) in _REV else 5.0
+            for x in _CW['dokkai'].get(str(w), []):
+                m += 5 if x.get('level') in _REV else 8
+            m += len(_CW['choukai'].get(str(w), [])) * 3
+        n_ = b - a + 1
+        return round(m / n_ / 5) + round(
+            sum(_hyaku_min(w) for w in range(a, b + 1)) / n_)
+
+    d['mins'] = {'1-6': _permin(1, 6), '7-16': _permin(7, 16),
+                 '17-28': _permin(17, 28)}
+
     # 学習区分（覚える／意味が分かる／参考）
     st = collections.Counter()
     for x in v:
