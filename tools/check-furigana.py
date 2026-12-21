@@ -30,10 +30,10 @@ HAVE = {x['character'] for x in
         json.load(io.open(R + 'kanji-data.json', encoding='utf-8'))['kanji']}
 
 # まだ 直していない所の 今の数。**減らすのはよい。増えたら 落ちる。**
-# 2026-12-21 に 漢字を 636字 足した（参考レベル・SPEC 2.6-z117）ので、
-# 裸の漢字は 大きく へった（例文 2,228→937／週テスト 3,507→359）。
+# 2026-12-21 に 漢字を 654字 足した（参考レベル・SPEC 2.6-z117・z118）ので、
+# 裸の漢字は 大きく へった（例文 1,566→23／週テスト 3,507→352）。
 # **へった分を そのまま 上限にして 締め直す。**
-NOKORI = {'sentences.json': 937, 'moshi/*.json': 359}
+NOKORI = {'sentences.json': 23, 'moshi/*.json': 352}
 
 bad = []
 
@@ -93,8 +93,14 @@ print('  おかしいもの %d件' % hen)
 # ---- まだ 直していない所 ----
 print('■ まだ 直していない所（増えたら 落ちる）')
 c = collections.Counter()
+# **例文には 2つの 形が ある**（2026-12-21に 自分で まちがえた）。
+#   "会う": ["あした駅で友だちに会います。", "会い", "あい"]   ← 活用する語（551語）
+#   "暑い": "きょうは暑いです。"                                ← ふつう（5,911語）
+# `for ch in t` と 書くと、配列のときは **1文ぜんたいが ch に 入る**。
+# 文字の 大小くらべは 文字列でも 通ってしまうので、**1文を 1字と 数えていた**。
 for w, t in json.load(io.open(R + 'sentences.json', encoding='utf-8'))['sentences'].items():
-    c.update(ch for ch in t if '\u4e00' <= ch <= '\u9fff' and ch not in HAVE)
+    txt = ''.join(t) if isinstance(t, list) else str(t)
+    c.update(ch for ch in txt if '\u4e00' <= ch <= '\u9fff' and ch not in HAVE)
 now = {'sentences.json': sum(c.values())}
 
 

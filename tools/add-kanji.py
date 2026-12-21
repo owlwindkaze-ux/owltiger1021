@@ -260,6 +260,9 @@ def main():
             LEVEL = a.split('=', 1)[1]
     # --probe は MEAN_ID を見ずに、元データと書き順が取れるかだけ を見る
     probe = '--probe' in sys.argv
+    # --vg：画数が KANJIDIC と 食いちがう字で、**KanjiVG の 書き順の数を 正とする**
+    vg = '--vg' in sys.argv
+    vgfix = []
     if not args:
         print(__doc__)
         return 1
@@ -290,10 +293,21 @@ def main():
         if not ds:
             bad.append((ch, '書き順が 取れない'))
             continue
-        if s.get('strokes') and len(ds) != s['strokes']:
-            bad.append((ch, '画数が 合わない（元 %s／書き順 %d）'
-                        % (s['strokes'], len(ds))))
-            continue
+        # **画数は 書き順の数と 必ず 一致させる。**1,144字すべてで そうなっており、
+        # `check-strokes.py` が 見ている。食いちがったら ふつうは 足さない。
+        n_vg = len(ds)
+        if s.get('strokes') and n_vg != s['strokes']:
+            if not vg:
+                bad.append((ch, '画数が 合わない（元 %s／書き順 %d）。'
+                                '--vg を 付けると 書き順の数を 正とする'
+                            % (s['strokes'], n_vg)))
+                continue
+            # --vg：**KanjiVG の 書き順の数を 正とする**（2026-12-21・SPEC 2.6-z118）。
+            # 食いちがうのは 表外字で、KanjiVG が **印刷標準字体**で 描くため
+            # （這・遜・遡は しんにょうが 2点、餅・餌・飴は 食へんが 8画）。
+            # 画面に 出るのは この 書き順なので、**見たとおりの 数**を 画数にする。
+            vgfix.append((ch, s['strokes'], n_vg))
+            s = dict(s, strokes=n_vg)
         # 部首は まず Kanji alive、無ければ KanjiVG から
         r = ka.get(ch)
         if ch in RAD_BY_CHAR:          # 目で決めたものが いちばん 強い
@@ -365,6 +379,11 @@ def main():
         print('\n  × 足せない:')
         for c, why in bad:
             print('    %s … %s' % (c, why))
+
+    if vgfix:
+        print('\n  ■ 画数を 書き順の数に 合わせた字（--vg）')
+        for c, a, b in vgfix:
+            print('    %s  KANJIDIC %d画 → 書き順 %d画' % (c, a, b))
 
     noex = [e['character'] for e, _ in add if not e['examples']]
     if noex:
