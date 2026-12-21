@@ -13,7 +13,7 @@
    ここが 長いあいだ 入っていなかった。入口メニューは いちばん よく開く画面なのに、
    古いまま 表示され続けていた（文言を直しても 変わらない、という形で出た）。 */
 (function () {
-  var PAGE_VER = '2026-12-21e';
+  var PAGE_VER = '2026-12-21f';
   try {
     if (sessionStorage.getItem('vchk-top')) return;
     fetch('version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -355,13 +355,17 @@ footer button{border:1.5px solid var(--line);background:#fff;border-radius:999px
           <div class="ttl">Menuju N2<small>N2コース（N3合格者の次のステップ）</small></div>
         </div>
       </div>
-      <div class="pg" id="pgI">2026年9月〜2027年12月・16か月ロードマップ</div>
+      <div class="pg" id="pgI">2027年12月の本試験にむけて・コースは2本</div>
       <p class="desc"><b>N3に合格した人</b>のための入り口です。
         勤務シフト（公休・早出・日勤・夜勤）に合わせた週間学習リズムと、
-        今の実力を確かめる診断テストがあります。</p>
+        今の実力を確かめる診断テストがあります。
+        <b>いつN3に受かったかで、入り口が2つに分かれます。</b>
+        どちらも本試験は2027年12月5日（日）です。</p>
       <div class="sub-menu">
         <a class="item" href="n2/index.html#road"><span class="em">🗺️</span>
-          <span class="tx"><span class="n">ロードマップ</span><span class="r">Roadmap ／ フェーズ・週間リズム・模試計画</span></span><span class="ar">→</span></a>
+          <span class="tx"><span class="n">ロードマップ（66週）</span><span class="r">2026年9月はじまり ／ N3に8月に合格した人</span></span><span class="ar">→</span></a>
+        <a class="item" href="n2/index.html?c=2027#road"><span class="em">🗺️</span>
+          <span class="tx"><span class="n">ロードマップ（48週）</span><span class="r">2027年1月はじまり ／ N3に12月に合格した人</span></span><span class="ar">→</span></a>
         <a class="item" href="n2/index.html#shindan"><span class="em">📝</span>
           <span class="tx"><span class="n">診断テスト</span><span class="r">Tes diagnostik ／ 文字語彙文法・読解・聴解</span></span><span class="ar">→</span></a>
       </div>

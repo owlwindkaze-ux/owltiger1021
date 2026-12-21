@@ -174,7 +174,11 @@ for course, key, name in CO:
     # **開かないところ**へ つながっていた（2026-11-03）。画面の WTMAX と
     # 実際のファイルの 最後の週が ずれたら 同じことが また起きる。
     co = io.open(R + '%s/index.html' % course, encoding='utf-8').read()
-    m2 = re.search(r'\bWTMAX\s*=\s*(\d+)', co)
+    # **N2の画面は コースが 2本に なった**（2026-12-21・SPEC 2.6-z120）ので、
+    # WTMAX は 直に 書かず COURSES の 表から 取る。48週コースには
+    # まだ 週テストが 無いので wtmax:0（入口を 出さない）。
+    m2 = (re.search(r"'%s':\s*\{[^}]*?wtmax:\s*(\d+)" % course, co)
+          or re.search(r'\bWTMAX\s*=\s*(\d+)', co))
     if not m2:
         bad('%s/index.html に WTMAX がありません（テストの無い週にも入口が出ます）' % course)
     elif have and int(m2.group(1)) != max(have):

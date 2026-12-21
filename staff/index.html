@@ -9,7 +9,7 @@
 <script>
 /* 版を合わせる。ちがっていたら1度だけ読み込み直す。 */
 (function () {
-  var PAGE_VER = '2026-12-21e';
+  var PAGE_VER = '2026-12-21f';
   try {
     if (sessionStorage.getItem('vchk-staff')) return;
     fetch('../version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -213,8 +213,13 @@ a{color:var(--blue)}
       <span class="r">5ページ。66週を毎日どう進めるか</span></span><span class="ar">PDF →</span></a>
   <a class="item" href="../N2 週ごとの学習範囲表.pdf">
     <span class="no">📖</span><span class="tx">
-      <span class="n">N2 週ごとの学習範囲表</span>
-      <span class="r">92ページ。1ページ目が職員用、2ページ目からが本人の見るところ</span></span><span class="ar">PDF →</span></a>
+      <span class="n">N2 週ごとの学習範囲表（66週）</span>
+      <span class="r">92ページ。2026年9月はじまり・N3に8月に合格した人。1ページ目が職員用</span></span><span class="ar">PDF →</span></a>
+
+  <a class="item" href="../N2 週ごとの学習範囲表（48週）.pdf">
+    <span class="no">📖</span><span class="tx">
+      <span class="n">N2 週ごとの学習範囲表（48週）</span>
+      <span class="r">68ページ。2027年1月はじまり・N3に12月に合格した人。1ページ目が職員用</span></span><span class="ar">PDF →</span></a>
 
   <div class="card" style="margin-top:1.4rem">
     <h2>⚠ これは「隠した」だけで、「守った」ではありません</h2>
@@ -233,7 +238,7 @@ a{color:var(--blue)}
 
 </div>
 <footer>
-  職員用 ／ 版 <span id="ver">2026-12-21e</span>
+  職員用 ／ 版 <span id="ver">2026-12-21f</span>
 </footer>
 </div>
 

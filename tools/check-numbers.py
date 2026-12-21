@@ -321,7 +321,13 @@ man = io.open(R + 'MANUAL.md', encoding='utf-8').read()
 tot = {'漢字': sum(len(v) for v in kw['kanji'].values()),
        '語彙': sum(len(v) for v in kw['vocab'].values()),
        '文型': sum(len(v) for v in gw['weeks'].values())}
-m = re.search(r'漢字([\d,]+)字・語彙([\d,]+)語・文型([\d,]+)項目', man)
+# **行を しぼってから 探す。**この形の 文は 説明書に いくつも ある。
+# 2026-12-21 に N2コースの 説明を 足したら、そちらが 先に 当たって
+# 「説明書 320 ／ データ 620」と 鳴った（SPEC 2.6-z120）。
+# 見たいのは **新人コースの 範囲表（週ごとの学習範囲表.pdf）の 行**だけ。
+_line = next((ln for ln in man.split('\n')
+              if '週ごとの学習範囲表.pdf' in ln and '合計は' in ln), '')
+m = re.search(r'漢字([\d,]+)字・語彙([\d,]+)語・文型([\d,]+)項目', _line)
 if not m:
     bad.append('使用説明書：範囲表の合計が 見つからない（書き方が変わった？）')
     print('  見つからない')

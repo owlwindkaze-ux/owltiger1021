@@ -1,7 +1,26 @@
+/* N2コースの「週ごとの学習範囲表」を作る。**コースは 2本 ある**
+   （2026-12-21・SPEC 2.6-z120）。どちらを作るかは 引数で 決める。
+
+     node tools/n2plan/gen.js            → 66週（2026-08-31はじまり）
+     node tools/n2plan/gen.js 2027       → 48週（2027-01-04はじまり）
+
+   数も 日付も 週数も **plan.json と weeks.json から 取る**。
+   ここに 書くと、コースを 足したときに 片方だけ 古くなる。 */
 const fs = require('fs');
-const D = JSON.parse(fs.readFileSync('/tmp/n2plan/plan.json','utf8'));
+const IS27 = process.argv.includes('2027');
+const CF = IS27
+  ? {plan:'/tmp/n2plan2027/plan.json', weeks:'n2/weeks-2027.json',
+     out:'/tmp/n2plan2027/n2hani.html', title:'N2 週ごとの学習範囲表（48週）',
+     lead:'N2合格コース（2027年1月〜12月・全48週）の付表。'}
+  : {plan:'/tmp/n2plan/plan.json',     weeks:'n2/weeks.json',
+     out:'/tmp/n2plan/n2hani.html',    title:'N2 週ごとの学習範囲表',
+     lead:'${CF.lead}'};
+const D = JSON.parse(fs.readFileSync(CF.plan,'utf8'));
 const P = D.plan, PH = D.PH;
-const W1 = new Date(2026,7,31);            /* 第1週の月曜 = 2026-08-31 */
+const WK = JSON.parse(fs.readFileSync('/home/user/owltiger1021/'+CF.weeks,'utf8'));
+const TOTAL = WK.total;
+const _s = String(WK.start).split('-').map(Number);
+const W1 = new Date(_s[0], _s[1]-1, _s[2]);   /* 第1週の月曜（weeks.json から） */
 const mon = w => new Date(W1.getTime() + (w-1)*7*86400000);
 const sun = w => new Date(mon(w).getTime() + 6*86400000);
 const md = d => (d.getMonth()+1)+'/'+d.getDate();
@@ -9,7 +28,7 @@ const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
 const { withRuby, withRubyKakko } = require(__dirname + '/../hani/ruby.js');
 /* 紙の月別パックの割り当て（n2/weeks.json の paper・もとは paper.py）。
    この表に載せないと、紙とシステムがまた別々の予定になる。 */
-const PAPER = JSON.parse(fs.readFileSync('/home/user/owltiger1021/n2/weeks.json','utf8')).paper;
+const PAPER = WK.paper;
 const R = s => withRuby(esc(s));
 const phaseOf = w => PH.find(p => w >= p.from && w <= p.to);
 const phName = w => { const p = phaseOf(w); return '第'+p.no+'期　'+p.name; };
@@ -68,7 +87,7 @@ let pages = [];
 /* ---- 1ページ目：職員用の全体表 ---- */
 let ov = '<table><thead><tr><th>週</th><th>日にち</th><th>期</th><th>漢字</th><th>語彙</th><th>文型</th><th>そのほか</th></tr></thead><tbody>';
 let tk=0,tv=0,tg=0;
-for (let w=1; w<=66; w++){
+for (let w=1; w<=TOTAL; w++){
   const p = P[w];
   tk+=p.kanji.length; tv+=p.vocab.length; tg+=p.gram.length;
   ov += `<tr><td>${w}</td><td>${md(mon(w))}〜${md(sun(w))}</td><td>${esc(phName(w))}</td>`
@@ -79,7 +98,7 @@ ov += `<tr><th>合計</th><th></th><th></th><th>${tk}字</th><th>${tv}語</th><t
 pages.push(`<div class="pg">
 <h1>N2 週ごとの学習範囲表</h1>
 <p class="lead"><b>この1ページ目は職員用です。</b>2ページ目からが本人の見るところで、N4を超える漢字にはふりがなを付けてあります。<br>
-N2合格ロードマップ（2026年9月〜2027年12月・全66週）の付表。<b>この表が「今週どこまでやるか」の決まりです。</b></p>
+${CF.lead}<b>この表が「今週どこまでやるか」の決まりです。</b></p>
 <div class="box"><b>期の区切り</b><br>
 ${PH.map(p => `第${p.no}期　${p.name}（第${p.from}〜${p.to}週）　… ${p.aim}`).join('<br>')}</div>
 <div class="tip"><b>順番の決め方</b><br>
@@ -95,7 +114,7 @@ ${ov}
 </div>`);
 
 /* ---- 週ごと ---- */
-for (let w=1; w<=66; w++){
+for (let w=1; w<=TOTAL; w++){
   const p = P[w];
   const ph = phaseOf(w);
   let h = `<div class="pg"><h2>${R('第'+w+'週　'+phName(w))}<span>${md(mon(w))}（月）〜${md(sun(w))}（日）</span></h2>`;
@@ -121,6 +140,7 @@ for (let w=1; w<=66; w++){
     + `${R('冊子の名前（9月後半・10月…）は やる順番では ありません。この表が 出した単元だけを やります。')}</div>`;
   pages.push(h + '</div>');
 }
-fs.writeFileSync('/tmp/n2plan/n2hani.html',
-  `<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>N2 週ごとの学習範囲表</title><style>${css}</style></head><body>${pages.join('')}</body></html>`);
+fs.mkdirSync(require('path').dirname(CF.out), {recursive:true});
+fs.writeFileSync(CF.out,
+  `<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>${CF.title}</title><style>${css}</style></head><body>${pages.join('')}</body></html>`);
 console.log('HTML 出力　ページ数の目安', pages.length);
