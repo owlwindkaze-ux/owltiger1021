@@ -30,7 +30,10 @@ HAVE = {x['character'] for x in
         json.load(io.open(R + 'kanji-data.json', encoding='utf-8'))['kanji']}
 
 # まだ 直していない所の 今の数。**減らすのはよい。増えたら 落ちる。**
-NOKORI = {'sentences.json': 2228, 'moshi/*.json': 3507}
+# 2026-12-21 に 漢字を 636字 足した（参考レベル・SPEC 2.6-z117）ので、
+# 裸の漢字は 大きく へった（例文 2,228→937／週テスト 3,507→359）。
+# **へった分を そのまま 上限にして 締め直す。**
+NOKORI = {'sentences.json': 937, 'moshi/*.json': 359}
 
 bad = []
 
