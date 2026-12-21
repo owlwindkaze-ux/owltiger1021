@@ -156,9 +156,12 @@ RECORD = {
     'n3-week1': '100日コースの「やった」印',
     'shinjin-w': '新人コース30週の「やった」印',
     'n2-week-': 'N2コース66週の「やった」印',
+    'n2w27-': 'N2コース48週（2027年1月はじまり）の「やった」印',
 }
 SETTING = ('vchk-', 'reloaded-for', 'bunpo-reloaded-for', 'jlpt-kanji-lang',
            'jlpt-kanji-gate-v1', 'jlpt-course', 'jlpt-decks',
+           # どちらの N2コース（66週／48週）を 見ているか。記録では なく 設定。
+           'n2-course',
            'jlpt-week-open', 'jlpt-review-open', 'jlpt-dokkai-ruby',
            'jlpt-choukai-rate', 'jlpt-choukai-voice', 'jlpt-choukai-howto',
            'jlpt-shindan-voice')
@@ -183,6 +186,12 @@ def keys():
         # KEY／STORE といった名前に入れてから使うものも拾う
         # （n2-week- のように、あとで週番号をつなげる形があるため）
         for k in re.findall(r"""(?:[A-Z_]*KEY[A-Z_]*|STORE)\s*=\s*['"]([^'"]+)['"]""", t):
+            used.add(k)
+        # **表の中に 入れて 使うものも 拾う。**2026-12-21 に N2のコースを
+        # 2本に したとき、保存キーを COURSES の表に `key:'n2w27-'` と 書いたので、
+        # 上の2つの網から **すり抜けた**（SPEC 2.6-z120）。
+        # 末尾が「-」のもの（あとで 週番号を つなげる 形）だけを 見る。
+        for k in re.findall(r"""\bkey\s*:\s*['"]([^'"]+-)['"]""", t):
             used.add(k)
     unknown = sorted(k for k in used
                      if k not in pk and k not in RECORD
