@@ -438,13 +438,24 @@ def n(x):
 
 
 def lv(c, order):
+    """レベルごとの内訳。**並び順の表に 無いレベルが あったら 止まる。**
+
+    手で書いた表なので、レベルを 足したときに 書き足し忘れると、
+    **合計と 内訳が 食いちがったまま** 紙に 出る。2026-12-21 に 漢字へ
+    「参考」を 足したとき、合計は 1,780字に なったのに 内訳は 1,144字ぶん
+    しか 出なかった（SPEC 2.6-z117）。
+    """
+    nai = [k for k in c if c.get(k) and k not in order]
+    if nai:
+        sys.exit('総覧：内訳に 無いレベルが あります ── %s\n'
+                 '（tools/souran.py の kl／vl／gl に 足してください）' % '・'.join(nai))
     return '／'.join('%s %s' % (k, n(c[k])) for k in order if c.get(k))
 
 
 def html(d):
     o = []
     A = o.append
-    kl = ['N5', 'N4', 'N3', 'N2', '介護', '記録']
+    kl = ['N5', 'N4', 'N3', 'N2', '介護', '記録', '参考']
     vl = ['N5', 'N4', 'N3', 'N2', '介護', '記録', '現場']
     gl = ['N5', 'N4', 'N3', 'N2', '記録']
     kaigo = d['vocab_lv']['介護'] + d['vocab_lv']['記録'] + d['vocab_lv']['現場']

@@ -250,6 +250,10 @@ footer a{color:var(--blue)}
         <button class="chip" data-lv="N2">N2</button>
         <button class="chip" data-lv="介護">介護 / Kaigo</button>
         <button class="chip" data-lv="記録">記録 / Rekaman</button>
+        <!-- 「参考」＝ どのコースでも 教えない字。語彙に 出てくるのに 札が 無かった
+             636字（2026-12-21・SPEC 2.6-z117）。読む・引くための 字なので いちばん うしろ。
+             「覚えた率」の 分母には 入らない（kanji.json の total_learn）。 -->
+        <button class="chip" data-lv="参考">参考 / Rujukan</button>
       </div>
       <select class="sel" id="sort">
         <option value="level">Urut: level (mudah dulu) ／ レベル順</option>
@@ -514,6 +518,10 @@ footer a{color:var(--blue)}
         <button class="chip" data-lv="N2">N2</button>
         <button class="chip" data-lv="介護">介護 / Kaigo</button>
         <button class="chip" data-lv="記録">記録 / Rekaman</button>
+        <!-- 「参考」＝ どのコースでも 教えない字。語彙に 出てくるのに 札が 無かった
+             636字（2026-12-21・SPEC 2.6-z117）。読む・引くための 字なので いちばん うしろ。
+             「覚えた率」の 分母には 入らない（kanji.json の total_learn）。 -->
+        <button class="chip" data-lv="参考">参考 / Rujukan</button>
       </div>
       <select class="sel" id="sSort">
         <option value="level">Urut: level ／ レベル順</option>
@@ -580,7 +588,7 @@ footer a{color:var(--blue)}
     contoh kata・radikal：<a href="https://github.com/kanjialive/kanji-data-media" target="_blank" rel="noopener">Kanji alive</a>（University of Chicago, CC BY 4.0）／
     urutan coretan：<a href="http://kanjivg.tagaini.net" target="_blank" rel="noopener">KanjiVG</a>（Ulrich Apel, CC BY-SA 3.0）／
     level kosakata：<a href="https://github.com/jamsinclair/open-anki-jlpt-decks" target="_blank" rel="noopener">open-anki-jlpt-decks</a>（tanos.co.uk, CC BY 4.0）<br>
-    ※ JLPTは2010年以降、公式の漢字リストを公表していません。本ツールのレベル区分は上記データセットの分類（累計620字）に基づきます。ただし、体の部位や毎日使う基本の字23字（手・目・口・足・耳・飲・買・売・立・多・少・安・新・古・空・会・社・田・町・道・週・曜・早）は、はじめに学ぶほうがよいと判断し、本ツールでN5に移しています。現在の内訳は N5 102字・N4 144字・N3 374字・N2 367字・介護 138字・記録 66字 です（N2と介護で重なる47字は、どちらで絞っても出ます。字の実体は1,144字）。<b>「記録」は 申し送りと記録で出る字</b>で、JLPTには出ません。<br>
+    ※ JLPTは2010年以降、公式の漢字リストを公表していません。本ツールのレベル区分は上記データセットの分類（累計620字）に基づきます。ただし、体の部位や毎日使う基本の字23字（手・目・口・足・耳・飲・買・売・立・多・少・安・新・古・空・会・社・田・町・道・週・曜・早）は、はじめに学ぶほうがよいと判断し、本ツールでN5に移しています。現在の内訳は N5 102字・N4 144字・N3 374字・N2 367字・介護 138字・記録 66字 です（N2と介護で重なる47字は、どちらで絞っても出ます。字の実体は1,780字）。<b>「参考」636字は、どのコースでも教えない字</b>です ── 語彙には出てくるのに札が無かった字で、押せば読み・意味・なりたち・書き順が出ますが、<b>「覚えた」の分母には入りません</b>。<b>「記録」は 申し送りと記録で出る字</b>で、JLPTには出ません。<br>
     ※ Terjemahan Bahasa Indonesia dibuat dengan bantuan AI dari arti bahasa Inggris ／ インドネシア語訳は英語原文からAIで作成しています。<br>
     ※ Catatan belajar hanya tersimpan di perangkat Anda ／ 学習記録は端末内にのみ保存されます。<br>
     &copy; 2026 西風梟風 — Program aplikasi ini dan terjemahan Bahasa Indonesianya dibuat sendiri; dilarang menyalin tanpa izin.
@@ -736,7 +744,7 @@ document.getElementById('gatePw').addEventListener('keydown', e => { if (e.key =
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-kanji-progress-v1', LANGKEY = 'jlpt-kanji-lang';
-const VERSION = '2026-12-21a';   // 更新日（版）
+const VERSION = '2026-12-21b';   // 更新日（版）
 
 let DATA = [], BYCH = {}, STROKES = null, strokePromise = null;
 let VOCAB = [], VBYW = {}, WORDS_OF = {};        // 熟語データと、漢字→熟語の索引
@@ -1003,7 +1011,7 @@ function filterKanji(q, lv, mk) {
 function sortKanji(arr, mode, pinNum) {
   /* レベル順の並び。**N2 が抜けていて**、N2どうしの比較が NaN になっていた
      （並びが決まらない）。記録を足すときに気づいたので、全レベルを入れた。 */
-  const a = [...arr], o = { N5: 0, N4: 1, N3: 2, N2: 3, '介護': 4, '記録': 5 },
+  const a = [...arr], o = { N5: 0, N4: 1, N3: 2, N2: 3, '介護': 4, '記録': 5, '参考': 6 },
         ov = x => (o[x.level] === undefined ? 9 : o[x.level]), f = x => x.freq || 9999;
   if (mode === 'stroke-asc') a.sort((x, y) => x.strokes - y.strokes || f(x) - f(y));
   else if (mode === 'stroke-desc') a.sort((x, y) => y.strokes - x.strokes || f(x) - f(y));
@@ -1236,7 +1244,7 @@ const cardHTML = (k, want) => {
 
 /* ---------- 語彙タブ ---------- */
 let vLimit = 120, vLv = 'all';
-const LVORD = { N5: 0, N4: 1, N3: 2, N2: 3, '介護': 4, '記録': 5, '現場': 6, '施設': 7, '追加': 8 };
+const LVORD = { N5: 0, N4: 1, N3: 2, N2: 3, '介護': 4, '記録': 5, '現場': 6, '施設': 7, '参考': 9, '追加': 10 };
 /** 熟語の検索：ぴったり＞先頭一致＞途中に含む。意味（ローマ字）は語頭だけ見る */
 function scoreVocab(w, q) {
   const mi = normQ(w.meaning_id), me = normQ(w.meaning);
@@ -1971,7 +1979,7 @@ function showNari(w) {
 }
 
 /* ---------- 漢字1字の読み：熟語の中で出すための補助 ---------- */
-const LVRANK = { 'N5': 1, 'N4': 2, 'N3': 3, '介護': 4, '記録': 5, 'N2': 6 };
+const LVRANK = { 'N5': 1, 'N4': 2, 'N3': 3, '介護': 4, '記録': 5, 'N2': 6, '参考': 7 };
 const kRank = ch => LVRANK[(BYCH[ch] || {}).level] || 9;   // 未収録＝いちばん後ろ
 const rdList = k => [...new Set((k.on || []).concat(k.kun || [])
   .map(r => r.split('.')[0].replace(/-/g, '')).filter(Boolean))];

@@ -192,6 +192,21 @@ MEAN_ID = {
 }
 
 
+# ---- 外に出した表（2026-12-21・654字を足すとき・SPEC 2.6-z117）----
+# 654字ぶんを この中に 書くと 読めなくなるので、JSON に 出した。
+# **人が 読んで 確かめるのは こちらの ファイル。**
+_MI = R + 'tools/kanji-mean-id.json'
+if os.path.exists(_MI):
+    MEAN_ID.update(json.load(io.open(_MI, encoding='utf-8'))['mean_id'])
+RAD_ADD, RAD_BY_CHAR = {}, {}
+_RA = R + 'tools/kanji-radical-add.json'
+if os.path.exists(_RA):
+    _d = json.load(io.open(_RA, encoding='utf-8'))
+    RAD_ADD = {k: tuple(v) for k, v in _d['by_elem'].items()}
+    RAD_BY_CHAR = {k: tuple(v) for k, v in _d['by_char'].items()}
+    RAD.update(RAD_ADD)
+
+
 def get(url, name):
     os.makedirs(CACHE, exist_ok=True)
     p = os.path.join(CACHE, name)
@@ -203,6 +218,12 @@ def get(url, name):
 
 def radical_of(ch, svg):
     """KanjiVG の kvg:radical="general" から 部首の字を取り、いまの書き方に直す"""
+    # 字ごとに 目で 決めたものが あれば それが 先。
+    # KanjiVG の印は「月」としか 言わないので、にくづき（脇・膝）と
+    # つきへん（朦・朧）を 分けられない。金も かねへん と かね で 分かれる。
+    if ch in RAD_BY_CHAR:
+        c, n, mn = RAD_BY_CHAR[ch]
+        return {'character': c, 'name': n, 'meaning': mn}, None
     m = (re.search(r'<g[^>]*kvg:element="([^"]+)"[^>]*kvg:radical="general"', svg)
          or re.search(r'kvg:radical="general"[^>]*kvg:element="([^"]+)"', svg))
     el = m.group(1) if m else RAD_BY_EYE.get(ch)
@@ -275,7 +296,9 @@ def main():
             continue
         # 部首は まず Kanji alive、無ければ KanjiVG から
         r = ka.get(ch)
-        if r and r.get('rad_name_ja'):
+        if ch in RAD_BY_CHAR:          # 目で決めたものが いちばん 強い
+            radical, _ = radical_of(ch, svg)
+        elif r and r.get('rad_name_ja'):
             radical = {'character': r['radical'], 'name': r['rad_name_ja'],
                        'meaning': r['rad_meaning']}
         else:

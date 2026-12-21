@@ -17,9 +17,13 @@
 import json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ['N5', 'N4', 'N3', 'N2', 'N1', '介護', '現場', '記録']
+# 「参考」＝ どのコースでも 教えない字。語彙に 出てくるのに 札が 無かった636字を
+# ここに 入れた（2026-12-21・SPEC 2.6-z117）。押せば 札が 出て、なりたちも 書き順も
+# 出るが、**コースの 範囲には 入らない**（N5〜N3に 入れると 新人コースが
+# 620→1,025字に なり、30週の 計画が 壊れる）。いちばん 後ろに 置く。
+ORDER = ['N5', 'N4', 'N3', 'N2', 'N1', '介護', '現場', '記録', '参考']
 SLUG = {'N5': 'n5', 'N4': 'n4', 'N3': 'n3', 'N2': 'n2', 'N1': 'n1',
-        '介護': 'kaigo', '現場': 'genba', '記録': 'kiroku'}
+        '介護': 'kaigo', '現場': 'genba', '記録': 'kiroku', '参考': 'sanko'}
 # **版を 直に 書いていた**（2026-12-16・SPEC 2.6-z113）。
 # この道具を 走らせるたび `kanji.json`・`vocab.json` が 2026-09-14b に
 # **書き戻されて**いた。z111 で 3か月 止まっていた 本当の 原因が これである
@@ -57,6 +61,10 @@ def split(master, key, prefix, index_name):
     index = {k: v for k, v in src.items() if k != key}
     index['files'] = files
     index['total'] = len(items)
+    # **「覚えた率」の 分母は 教える分だけ**（2026-12-21・SPEC 2.6-z117）。
+    # 「参考」は どのコースでも 教えない字なので、ここに 入れると
+    # 実習生の 達成率が 勝手に 下がる（636字ぶん）。total とは 別に 持つ。
+    index['total_learn'] = sum(1 for x in items if x['level'] != '参考')
     # 札ごとの本当の数（よその札で入ってくる字も足したもの）
     totals = {}
     for lv in levels:
