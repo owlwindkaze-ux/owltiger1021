@@ -6,7 +6,7 @@ const mon = w => new Date(W1.getTime() + (w-1)*7*86400000);
 const sun = w => new Date(mon(w).getTime() + 6*86400000);
 const md = d => (d.getMonth()+1)+'/'+d.getDate();
 const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const { withRuby } = require(__dirname + '/../hani/ruby.js');
+const { withRuby, withRubyKakko } = require(__dirname + '/../hani/ruby.js');
 /* 紙の月別パックの割り当て（n2/weeks.json の paper・もとは paper.py）。
    この表に載せないと、紙とシステムがまた別々の予定になる。 */
 const PAPER = JSON.parse(fs.readFileSync('/home/user/owltiger1021/n2/weeks.json','utf8')).paper;
@@ -51,12 +51,18 @@ const vocabHtml = list => !list.length ? '' : '<div class="cols">' + list.map(v 
 const gramHtml = list => !list.length ? '' : '<div class="g">' + list.map(g =>
   `<div>${esc(g.pattern)}<span class="r" style="color:#6b7784">　${R(g.category)}</span></div>`).join('') + '</div>';
 /* 読解の題には 漢字《かんじ》 の形のふりがなが入っていることがある。
-   そのまま出すと《》が見えてしまうので、先に ruby に変えておく。 */
-const kakko = s => String(s).replace(/([一-鿿]+)《(.+?)》/g, '<ruby>$1<rt>$2</rt></ruby>');
-/* 先に《》をルビに変え、そのあとで辞書のふりがなを当てる。
-   順番を逆にすると、先に囲みの中が書きかえられて《》が残ってしまう。 */
-const taskHtml = list => !list.length ? '' : '<ul class="task">' + list.map(t =>
-  `<li>${R(kakko(t))}</li>`).join('') + '</ul>';
+   そのまま出すと《》が見えてしまうので、ruby に変える。
+
+   **先に ruby へ変えてから R() に渡しては いけない。**
+   `R = s => withRuby(esc(s))` なので、作った `<ruby>` を esc が 文字に変えてしまい、
+   紙に `<ruby>研修<rt>けんしゅう</rt></ruby>の 申し込み` が そのまま 出る。
+   実際に `N2 週ごとの学習範囲表.pdf` に 5か所 出ていた（2026-12-21に発見・SPEC 2.6-z116）。
+   そこで **《》の所を いったん 預かって**、辞書のふりがなを 当ててから 戻す
+   （`ruby.js` の withRuby と 同じやり方）。預けている間は 文字の並びが 切れるので、
+   辞書が その語を 二重に ふりがな付けすることも ない。 */
+const RK = s => withRubyKakko(s, esc);
+const taskHtml = list => !list.length ? '' : '<ul class="task">' +
+  list.map(t => `<li>${RK(t)}</li>`).join('') + '</ul>';
 
 let pages = [];
 /* ---- 1ページ目：職員用の全体表 ---- */

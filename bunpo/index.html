@@ -431,7 +431,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 const STORE = 'jlpt-grammar-progress-v1', LANGKEY = 'jlpt-kanji-lang';
 /* 版（更新日）。grammar.json の "app_version" と必ず同じ値にすること。
    ずれていると、アプリが「古いHTMLを表示している」と判断して自動で読み込み直します。 */
-const VERSION = '2026-12-19b';
+const VERSION = '2026-12-21a';
 
 let DATA = [], BYID = {}, LEVELS = [], CATS = [];
 /* レベルごとの読み込み用。IDXFILES=目次、LOADED=読み込みずみのレベル、
@@ -1007,17 +1007,23 @@ function qi4(id) {
   return h % 4;
 }
 
+/* 本文の ふりがな。漢字データに無い字（先輩の「輩」など）に 読みを付ける。
+   読解の画面（dokkai/index.html）と 同じ書き方にしてある。
+   **esc より あとに 置きかえる**こと。先に ruby を 作ると esc が 壊す。 */
+const ruby = s => esc(s).replace(/([一-鿿々]+)《([^》]+)》/g,
+  (m, a, b) => `<ruby>${a}<rt>${b}</rt></ruby>`);
+
 function renderText(q) {
   const pg = q.pg, it = pg.items[q.idx];
   const order = shuffle(it.choices.map((c, i) => ({ c, i })));
   const correct = order.findIndex(o => o.i === it.answer);
   /* 本文の空欄に 番号を出す。いま答える空欄だけ 色をつける */
-  const body = esc(pg.text).replace(/（\s*([０-９]+)\s*）/g, (m, n) => {
+  const body = ruby(pg.text).replace(/（\s*([０-９]+)\s*）/g, (m, n) => {
     const on = it.q.indexOf(n) >= 0;
     return `<span class="hole${on ? ' now' : ''}">（　${n}　）</span>`;
   });
   $('#qCard').innerHTML = `<span class="qtype text">文章 ／ 文章の文法</span>
-    <div class="qtext" style="font-weight:800">${esc(pg.title)}</div>
+    <div class="qtext" style="font-weight:800">${ruby(pg.title)}</div>
     <div class="psg">${body}</div>
     <p class="hint">色のついた <b>${esc(it.q)}</b> に入るものを えらんでください。
       その文だけでなく、<b>前後の文</b>も読んでください。</p>
@@ -1030,7 +1036,7 @@ function renderText(q) {
     const rb = box.getBoundingClientRect(), rn = now.getBoundingClientRect();
     box.scrollTop += (rn.top - rb.top) - box.clientHeight / 2 + rn.height / 2;
   }
-  bindOpts(correct, `${esc(it.explain)}<span class="id">${esc(it.explain_id || '')}</span>`);
+  bindOpts(correct, `${ruby(it.explain)}<span class="id">${esc(it.explain_id || '')}</span>`);
 }
 
 function renderStar(q, g) {

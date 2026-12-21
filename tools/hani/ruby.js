@@ -197,4 +197,32 @@ function withRuby(text) {
   s = s.replace(new RegExp(MARK + '(\\d+)' + MARK, 'g'), (_, i) => box[+i]);
   return s;
 }
-module.exports = { withRuby, RUBY };
+/* 読解の題のように `漢字《よみ》` が 入っている文字列を ルビにする。
+
+   **`R(kakko(s))` の形で 書いては いけない。**gen.js の
+   `R = s => withRuby(esc(s))` は esc を 通すので、先に 作った `<ruby>` が
+   文字に 変わり、紙に `<ruby>研修<rt>けんしゅう</rt></ruby>の 申し込み` が
+   そのまま 出る。`N2 週ごとの学習範囲表.pdf` に 5か所 出ていた。
+   逆に `R(s)` だけだと 《》が そのまま 出る。
+   `週ごとの学習範囲表.pdf`（新人・実習生が 毎日 見る紙）に 41か所 出ていた。
+   どちらも 2026-12-21 に 見つけた（SPEC 2.6-z116）。
+
+   そこで **《》の所を いったん 印に 預けて** 辞書の ふりがなを 当て、
+   最後に 戻す（withRuby と 同じやり方）。預けている間は 文字の並びが 切れるので、
+   辞書が 同じ語に もう一度 ふりがなを 付けることも ない。
+
+     esc … gen.js 側の エスケープ関数を 渡す（二重に esc しないため）  */
+const KAKKO = '\uE001';
+function withRubyKakko(text, esc) {
+  const e = esc || (s => s);
+  const box = [];
+  const held = String(text == null ? '' : text)
+    .replace(/([一-鿿々]+)《(.+?)》/g, (m, a, b) => {
+      box.push('<ruby>' + e(a) + '<rt>' + e(b) + '</rt></ruby>');
+      return KAKKO + (box.length - 1) + KAKKO;
+    });
+  return withRuby(e(held))
+    .replace(new RegExp(KAKKO + '(\\d+)' + KAKKO, 'g'), (_, i) => box[+i]);
+}
+
+module.exports = { withRuby, withRubyKakko, RUBY };
