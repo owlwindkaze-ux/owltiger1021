@@ -6,9 +6,12 @@ const mon = w => new Date(W1.getTime() + (w-1)*7*86400000);
 const sun = w => new Date(mon(w).getTime() + 6*86400000);
 const md = d => (d.getMonth()+1)+'/'+d.getDate();
 const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const { withRuby } = require(__dirname + '/../hani/ruby.js');
+const { withRuby, withRubyKakko } = require(__dirname + '/../hani/ruby.js');
 /* 学習者が読むところは、N4を超える漢字にふりがなを付ける */
 const R = s => withRuby(esc(s));
+/* 読解の題のように `漢字《よみ》` が 入っているもの。**R() では だめ**
+   （《》が そのまま 紙に 出る。41か所 出ていた・SPEC 2.6-z116） */
+const RK = s => withRubyKakko(s, esc);
 /* **1日あたりの数は 手で 書かない。**ここは 手書きで、文型を 275→366項目に
    増やしたとき「1日2項目」のまま 古くなっていた（2026-12-06a・z92）。
    この道具の 冒頭に「手で書くと直し忘れて古くなる」と 自分で 書いてあるのに、
@@ -179,7 +182,7 @@ function dcHtml(w){
     s += `<h3>${R('読解')}　<b>${d.length}本</b>` +
          (ag ? R('　（二周目・時間を計る）') : '') + '</h3>' +
          '<div class="ws">' + d.map(x =>
-           `<span class="w"><b>${R(x.title)}</b>　${R('設問')}${x.q}${R('問')}` +
+           `<span class="w"><b>${RK(x.title)}</b>　${R('設問')}${x.q}${R('問')}` +
            (x.again ? R('（二周目）') : '') + '</span>').join('') + '</div>';
   }
   if (c.length) {
@@ -300,7 +303,7 @@ for (let w=5; w<=12; w++){
   <h2>${R('第'+w+'週　'+PHASE(w))}<span>${md(mon(w))}（月）〜${md(sun(w))}（日）　${hhmm(minutesOf(w))}</span></h2>
   <h3>漢字　<b>${(P.kanjiPlan[w]||[]).length}字</b>${per((P.kanjiPlan[w]||[]).length,'字')}</h3>
   ${kanjiHtml(P.kanjiPlan[w]||[])}
-  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,R('項目'))}</h3>
+  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,'項目')}</h3>
   ${gramHtml(P.gramPlan[w]||[])}
   <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
@@ -336,7 +339,7 @@ for (let w=13; w<=28; w++){
   ${kanjiHtml(P.kanjiPlan[w]||[])}
   <h3>${R('語彙')}　<b>${(P.vocabPlan[w]||[]).length}語</b>${per((P.vocabPlan[w]||[]).length,'語')}</h3>
   ${vocabHtml(P.vocabPlan[w]||[])}
-  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,R('項目'))}</h3>
+  <h3>${R('文型')}　<b>${(P.gramPlan[w]||[]).length}${R('項目')}</b>${per((P.gramPlan[w]||[]).length,'項目')}</h3>
   ${gramHtml(P.gramPlan[w]||[])}
   ${dcHtml(w)}
   </div>`);
