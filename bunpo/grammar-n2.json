@@ -1,6 +1,6 @@
 {
  "level": "N2",
- "count": 83,
+ "count": 87,
  "grammar": [
   {
    "id": "n2-sai-ni",
@@ -6258,6 +6258,310 @@
      "answer": "上記のとおり相違ないことを証明します。",
      "hint_id": "「〜に相違ない」を使い、内容が正しいことを述べる。",
      "hint_en": "Use 「〜に相違ない」 to state that the content is correct."
+    }
+   ]
+  },
+  {
+   "id": "n2-no-shukaku",
+   "pattern": "〜の（主格）",
+   "level": "N2",
+   "category": "動詞の形",
+   "form": "名詞＋の＋動詞（名詞を かざる 文の中）",
+   "meaning_id": "partikel「の」sebagai pengganti「が」di dalam anak kalimat",
+   "meaning_en": "「の」replacing「が」as the subject inside a noun-modifying clause",
+   "note_id": "Di dalam anak kalimat yang menerangkan kata benda,「が」boleh diganti「の」. Artinya sama, hanya terasa lebih ringkas. Tidak bisa dipakai di kalimat utama.",
+   "note_en": "Inside a clause that modifies a noun, 「が」can be replaced by 「の」. The meaning is the same; it just reads more smoothly. It cannot be used in a main clause.",
+   "note_ja": "名詞を かざる 文の中では、「が」を「の」に 言いかえられる。意味は 同じで、読みやすく なるだけ。文の 終わりの 主語には 使えない。",
+   "examples": [
+    {
+     "ja": "山田さんの作った記録は、とても読みやすい。",
+     "reading": "やまださんのつくったきろくは、とてもよみやすい。",
+     "id": "Catatan yang dibuat Pak Yamada sangat mudah dibaca.",
+     "en": "The record Mr. Yamada wrote is very easy to read.",
+     "scene": "記録"
+    },
+    {
+     "ja": "家族の持ってきたお菓子を、冷蔵庫に入れました。",
+     "reading": "かぞくのもってきたおかしを、れいぞうこにいれました。",
+     "id": "Saya memasukkan kue yang dibawa keluarga ke dalam kulkas.",
+     "en": "I put the sweets the family brought into the fridge.",
+     "scene": "申し送り"
+    },
+    {
+     "ja": "夜勤の人の書いたメモを読んでから、仕事を始めます。",
+     "reading": "やきんのひとのかいたメモをよんでから、しごとをはじめます。",
+     "id": "Saya mulai bekerja setelah membaca memo yang ditulis petugas sif malam.",
+     "en": "I start work after reading the memo the night shift wrote.",
+     "scene": "申し送り"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "choice",
+     "q": "山田さん＿＿＿作った記録は、とても読みやすい。",
+     "choices": [
+      "の",
+      "を",
+      "へ",
+      "と"
+     ],
+     "answer": 0,
+     "explain_id": "名詞を かざる 文の中なので、「が」の代わりに「の」が 使える。",
+     "explain_en": "Inside a noun-modifying clause, 「の」can replace 「が」."
+    },
+    {
+     "type": "choice",
+     "q": "この記録は 山田さん＿＿＿書きました。",
+     "choices": [
+      "の",
+      "が",
+      "を",
+      "で"
+     ],
+     "answer": 1,
+     "explain_id": "文の 終わりの 主語には「の」は 使えない。ここは「が」。",
+     "explain_en": "「の」cannot be used for the subject of a main clause; use 「が」."
+    },
+    {
+     "type": "order",
+     "segments": [
+      "家族の",
+      "持ってきた",
+      "お菓子を、",
+      "冷蔵庫に",
+      "入れました。"
+     ],
+     "answer": "家族の持ってきたお菓子を、冷蔵庫に入れました。",
+     "hint_ja": "「家族の＋持ってきた」で お菓子を かざる。",
+     "hint_id": "「家族の＋持ってきた」menerangkan「お菓子」."
+    }
+   ]
+  },
+  {
+   "id": "n2-okoshi-ni-naru",
+   "pattern": "お越しになる",
+   "level": "N2",
+   "category": "敬語・授受",
+   "form": "お越しになる（「来る」「行く」の 尊敬語）",
+   "meaning_id": "bentuk hormat (sonkeigo) dari「来る」dan「行く」",
+   "meaning_en": "honorific (sonkeigo) form of 「来る」 and 「行く」",
+   "note_id": "Dipakai untuk tamu, keluarga penghuni, atau atasan. Lebih halus daripada「いらっしゃる」dalam pemberitahuan tertulis. Jangan dipakai untuk diri sendiri.",
+   "note_en": "Used for guests, residents' families, or superiors. Slightly more formal than 「いらっしゃる」 in written notices. Never use it for yourself.",
+   "note_ja": "お客様・ご家族・上の人が 来るときに 使う 尊敬語。自分には 使わない（自分は「伺う」「参る」）。",
+   "examples": [
+    {
+     "ja": "ご家族が お越しになりました。",
+     "reading": "ごかぞくが おこしになりました。",
+     "id": "Keluarga penghuni sudah datang.",
+     "en": "The resident's family has arrived.",
+     "scene": "来客"
+    },
+    {
+     "ja": "先生は 二時ごろ お越しになる予定です。",
+     "reading": "せんせいは にじごろ おこしになるよていです。",
+     "id": "Dokter dijadwalkan datang sekitar pukul dua.",
+     "en": "The doctor is scheduled to come around two o'clock.",
+     "scene": "受診"
+    },
+    {
+     "ja": "またお越しになるときは、受付にお声がけください。",
+     "reading": "またおこしになるときは、うけつけにおこえがけください。",
+     "id": "Saat datang lagi, mohon beri tahu bagian resepsionis.",
+     "en": "When you come again, please let the reception know.",
+     "scene": "来客"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "choice",
+     "q": "（受付で）ご家族が ＿＿＿。",
+     "choices": [
+      "お越しになりました",
+      "伺いました",
+      "参りました",
+      "いただきました"
+     ],
+     "answer": 0,
+     "explain_id": "相手（ご家族）が 来たので 尊敬語。「伺う」「参る」は 自分に 使う。",
+     "explain_en": "The family is the one coming, so use the honorific. 「伺う」「参る」are humble."
+    },
+    {
+     "type": "choice",
+     "q": "私は 三時に そちらへ ＿＿＿。",
+     "choices": [
+      "お越しになります",
+      "伺います",
+      "お越しください",
+      "いらっしゃいます"
+     ],
+     "answer": 1,
+     "explain_id": "自分が 行くので 謙譲語「伺う」。「お越しになる」は 自分に 使わない。",
+     "explain_en": "You are the one going, so use the humble 「伺う」."
+    },
+    {
+     "type": "order",
+     "segments": [
+      "先生は",
+      "二時ごろ",
+      "お越しになる",
+      "予定",
+      "です。"
+     ],
+     "answer": "先生は二時ごろお越しになる予定です。",
+     "hint_ja": "「お越しになる＋予定です」で これからの ことを 言う。",
+     "hint_id": "「お越しになる＋予定です」menyatakan rencana."
+    }
+   ]
+  },
+  {
+   "id": "n2-dake-nara",
+   "pattern": "〜だけなら",
+   "level": "N2",
+   "category": "条件・仮定",
+   "form": "名詞・動詞辞書形＋だけなら",
+   "meaning_id": "kalau hanya ~ (saja), maka ...",
+   "meaning_en": "if it is only ~, then ...",
+   "note_id": "Menyatakan bahwa hal itu mudah atau mungkin asal dibatasi sampai situ saja. Biasanya diikuti kalimat yang mengatakan hal berikutnya lebih sulit.",
+   "note_en": "Says that something is easy or possible as long as it stops there. The following clause usually says the next step is harder.",
+   "note_ja": "そこまでなら できる、と かぎって 言う。あとに「その先は 大変だ」と 続くことが 多い。",
+   "examples": [
+    {
+     "ja": "見守るだけなら私にもできますが、移乗は二人で行います。",
+     "reading": "みまもるだけならわたしにもできますが、いじょうはふたりでおこないます。",
+     "id": "Kalau hanya mengawasi saya juga bisa, tetapi pemindahan dilakukan berdua.",
+     "en": "If it is only watching over, I can do it, but transfers are done by two people.",
+     "scene": "移乗"
+    },
+    {
+     "ja": "話を聞くだけなら今すぐできます。",
+     "reading": "はなしをきくだけならいますぐできます。",
+     "id": "Kalau hanya mendengarkan, saya bisa sekarang juga.",
+     "en": "If it is just listening, I can do it right now.",
+     "scene": "声かけ"
+    },
+    {
+     "ja": "名前を書くだけなら一分で終わります。",
+     "reading": "なまえをかくだけならいっぷんでおわります。",
+     "id": "Kalau hanya menulis nama, selesai dalam satu menit.",
+     "en": "If it is only writing your name, it takes a minute.",
+     "scene": "記録"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "choice",
+     "q": "見守る＿＿＿私にもできますが、移乗は二人で行います。",
+     "choices": [
+      "だけなら",
+      "だけでも",
+      "だけしか",
+      "だけまで"
+     ],
+     "answer": 0,
+     "explain_id": "「そこまでなら できる」と かぎる 言い方は「だけなら」。",
+     "explain_en": "「だけなら」 limits it to that much: 'if only that, then it is possible'."
+    },
+    {
+     "type": "choice",
+     "q": "話を聞く＿＿＿今すぐできます。",
+     "choices": [
+      "だけなら",
+      "だけには",
+      "だけとは",
+      "だけだと言う"
+     ],
+     "answer": 0,
+     "explain_id": "あとに「できる」が 来るので「だけなら」。",
+     "explain_en": "The following clause says it is possible, so 「だけなら」 fits."
+    },
+    {
+     "type": "order",
+     "segments": [
+      "名前を",
+      "書くだけなら",
+      "一分で",
+      "終わり",
+      "ます。"
+     ],
+     "answer": "名前を書くだけなら一分で終わります。",
+     "hint_ja": "「動詞辞書形＋だけなら」の 形。",
+     "hint_id": "Pola「kata kerja bentuk kamus＋だけなら」."
+    }
+   ]
+  },
+  {
+   "id": "n2-ndatte",
+   "pattern": "〜んだって",
+   "level": "N2",
+   "category": "伝聞・引用",
+   "form": "普通形＋んだって（話し言葉）",
+   "meaning_id": "katanya ~; dengar-dengar ~ (bahasa percakapan)",
+   "meaning_en": "I hear that ~; apparently ~ (casual speech)",
+   "note_id": "Bentuk percakapan dari「〜そうだです」. Dipakai antar teman atau rekan dekat. JANGAN dipakai saat serah terima tugas atau mencatat: di situ pakai「〜とのことです」.",
+   "note_en": "A casual equivalent of 「〜そうです」. Use it with friends or close colleagues. Do NOT use it in handovers or records; use 「〜とのことです」 there.",
+   "note_ja": "「〜そうです」の くだけた 言い方。友だちや 親しい 同僚に 使う。申し送りや 記録では 使わない（そこは「〜とのことです」）。",
+   "examples": [
+    {
+     "ja": "田中さん、今日は早く帰るんだって。",
+     "reading": "たなかさん、きょうははやくかえるんだって。",
+     "id": "Katanya Pak Tanaka pulang lebih awal hari ini.",
+     "en": "I hear Mr. Tanaka is going home early today.",
+     "scene": "職員どうし"
+    },
+    {
+     "ja": "あしたの勉強会、場所が変わるんだって。",
+     "reading": "あしたのべんきょうかい、ばしょがかわるんだって。",
+     "id": "Katanya tempat belajar besok berubah.",
+     "en": "I hear the venue for tomorrow's study session has changed.",
+     "scene": "職員どうし"
+    },
+    {
+     "ja": "この体操、ひざにいいんだって。",
+     "reading": "このたいそう、ひざにいいんだって。",
+     "id": "Katanya senam ini bagus untuk lutut.",
+     "en": "I hear this exercise is good for the knees.",
+     "scene": "レクリエーション"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "choice",
+     "q": "（同僚に）田中さん、今日は早く帰る＿＿＿。",
+     "choices": [
+      "んだって",
+      "とのことです",
+      "でございます",
+      "かもしれません"
+     ],
+     "answer": 0,
+     "explain_id": "親しい 同僚との 話し言葉なので「んだって」。",
+     "explain_en": "Casual speech with a close colleague, so 「んだって」."
+    },
+    {
+     "type": "choice",
+     "q": "（申し送りで）ご家族から連絡があった＿＿＿。",
+     "choices": [
+      "んだって",
+      "とのことです",
+      "んだってさ",
+      "みたいだって"
+     ],
+     "answer": 1,
+     "explain_id": "申し送りは かたい 場面。「とのことです」を 使う。",
+     "explain_en": "A handover is formal; use 「とのことです」."
+    },
+    {
+     "type": "order",
+     "segments": [
+      "あしたの",
+      "勉強会、",
+      "場所が",
+      "変わる",
+      "んだって。"
+     ],
+     "answer": "あしたの勉強会、場所が変わるんだって。",
+     "hint_ja": "「普通形＋んだって」で 聞いた ことを 伝える。",
+     "hint_id": "「bentuk biasa＋んだって」menyampaikan apa yang didengar."
     }
    ]
   }

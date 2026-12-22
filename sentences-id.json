@@ -1,7 +1,7 @@
 {
  "name": "例文のインドネシア語訳",
  "note": "sentences.json の 例文に 対する 訳。語を 鍵に する。もとの sentences.json は さわらない（読む所が 11か所 ある）。",
- "count": 6462,
+ "count": 6471,
  "sentences_id": {
   "足首": "Saya terjatuh dan melukai pergelangan kaki.",
   "意識障害": "Kalau ada gangguan kesadaran, segera panggil perawat.",
@@ -6464,6 +6464,15 @@
   "〜問": "Ujian kecilnya ada sepuluh soal.",
   "〜羽": "Dua ekor burung kecil datang ke halaman.",
   "存じている": "Nama Anda saya ketahui.",
-  "お目にかかる": "Saya berjumpa dengan keluarganya."
+  "お目にかかる": "Saya berjumpa dengan keluarganya.",
+  "敗れる": "Sudah bertanding dengan baik, tetapi kalah di final.",
+  "象徴": "Bunga ini adalah simbol kota ini.",
+  "登録": "Saya mendaftarkan nama penghuni ke dalam buku besar.",
+  "ぶらぶら": "Pada hari libur saya jalan-jalan santai di kota.",
+  "強み": "Kelebihan orang itu adalah bisa mendengarkan dengan baik.",
+  "ブーム": "Senam ini sedang tren sejak tahun lalu.",
+  "かなう": "Harapan yang lama akhirnya terwujud.",
+  "～界": "Beliau guru yang terkenal di kalangan kedokteran.",
+  "準～": "Kami meraih juara kedua di turnamen."
  }
 }
