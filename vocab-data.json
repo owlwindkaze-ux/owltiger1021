@@ -1,6 +1,6 @@
 {
  "name": "JLPT N5–N3 熟語＋現場用語",
- "count": 6625,
+ "count": 6634,
  "levels": [
   "N5",
   "N4",
@@ -80452,6 +80452,105 @@
    "meaning_id": "bertemu (bentuk merendah)",
    "category": "声かけ",
    "meaning_ja": "「会う」のへりくだった言い方。"
+  },
+  {
+   "word": "敗れる",
+   "reading": "やぶれる",
+   "meaning": "to be defeated, to lose",
+   "level": "N2",
+   "kanji": [
+    "敗"
+   ],
+   "meaning_id": "kalah (dalam pertandingan/perang)",
+   "meaning_ja": "試合や 戦いで 負けることです。"
+  },
+  {
+   "word": "象徴",
+   "reading": "しょうちょう",
+   "meaning": "symbol, emblem",
+   "level": "N2",
+   "kanji": [
+    "象",
+    "徴"
+   ],
+   "meaning_id": "simbol, lambang",
+   "meaning_ja": "ある考えを あらわす しるしです。"
+  },
+  {
+   "word": "登録",
+   "reading": "とうろく",
+   "meaning": "registration, to register",
+   "level": "N2",
+   "kanji": [
+    "登",
+    "録"
+   ],
+   "meaning_id": "pendaftaran, mendaftarkan",
+   "meaning_ja": "名前や 番号を 書いて 残すことです。"
+  },
+  {
+   "word": "ぶらぶら",
+   "reading": "ぶらぶら",
+   "meaning": "strolling, aimlessly",
+   "level": "N2",
+   "kanji": [],
+   "meaning_id": "jalan-jalan santai; menganggur",
+   "meaning_ja": "行く所を 決めないで 歩くことです。"
+  },
+  {
+   "word": "強み",
+   "reading": "つよみ",
+   "meaning": "strong point, advantage",
+   "level": "N2",
+   "kanji": [
+    "強"
+   ],
+   "meaning_id": "kelebihan, titik kuat",
+   "meaning_ja": "その人が ほかより よい ところです。"
+  },
+  {
+   "word": "ブーム",
+   "reading": "ブーム",
+   "meaning": "boom, fad",
+   "level": "N2",
+   "kanji": [],
+   "meaning_id": "tren, booming",
+   "meaning_ja": "急に みんなが するように なることです。"
+  },
+  {
+   "word": "かなう",
+   "reading": "かなう",
+   "meaning": "to come true, to be realized",
+   "level": "N2",
+   "kanji": [],
+   "meaning_id": "terwujud, tercapai (harapan)",
+   "meaning_ja": "ねがっていた ことが 本当に なることです。"
+  },
+  {
+   "word": "～界",
+   "reading": "～かい",
+   "meaning": "~ world, ~ circles, ~ field",
+   "level": "N2",
+   "kanji": [
+    "界"
+   ],
+   "meaning_id": "dunia ~, kalangan ~ (akhiran)",
+   "category": "語形成",
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "その 仕事や 学問の 世界という 意味です。"
+  },
+  {
+   "word": "準～",
+   "reading": "じゅん～",
+   "meaning": "semi-, quasi-, associate",
+   "level": "N2",
+   "kanji": [
+    "準"
+   ],
+   "meaning_id": "semi-, setingkat di bawah (awalan)",
+   "category": "語形成",
+   "sub": "接頭語・接尾語",
+   "meaning_ja": "いちばんの つぎ、という 意味です。"
   }
  ],
  "subcategories": [

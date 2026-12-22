@@ -1,7 +1,7 @@
 {
  "name": "JLPT N5–N2 文型データ（介護版）— 目次",
  "version": "2026-09-15c",
- "app_version": "2026-12-22b",
+ "app_version": "2026-12-22c",
  "languages": [
   "ja",
   "id",
@@ -40,7 +40,7 @@
   {
    "file": "grammar-n2.json",
    "level": "N2",
-   "count": 83
+   "count": 87
   },
   {
    "file": "grammar-kiroku.json",
@@ -78,8 +78,8 @@
   "N5": 76,
   "N4": 122,
   "N3": 244,
-  "N2": 172,
+  "N2": 176,
   "記録": 33
  },
- "total": 558
+ "total": 562
 }
