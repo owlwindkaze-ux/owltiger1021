@@ -13,7 +13,7 @@
    ここが 長いあいだ 入っていなかった。入口メニューは いちばん よく開く画面なのに、
    古いまま 表示され続けていた（文言を直しても 変わらない、という形で出た）。 */
 (function () {
-  var PAGE_VER = '2026-12-22d';
+  var PAGE_VER = '2026-12-22e';
   try {
     if (sessionStorage.getItem('vchk-top')) return;
     fetch('version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -260,9 +260,9 @@ footer button{border:1.5px solid var(--line);background:#fff;border-radius:999px
           <div class="ttl">Membaca<small>読解（文章を読む）</small></div>
         </div>
       </div>
-      <div class="pg" id="pgD">読んだ文章 0 / 80 本</div>
+      <div class="pg" id="pgD">読んだ文章 0 / 88 本</div>
       <div class="bar"><i id="barD" style="width:0"></i></div>
-      <p class="desc">お知らせ・シフト表・申し送りなどを読んで答える。80本・224問。</p>
+      <p class="desc">お知らせ・シフト表・申し送りなどを読んで答える。88本・253問。</p>
       <div class="sub-menu">
         <a class="item" href="dokkai/index.html#list"><span class="em">📄</span>
           <span class="tx"><span class="n">文章一覧</span><span class="r">Daftar teks ／ レベル・分野・設問で選ぶ</span></span><span class="ar">→</span></a>
@@ -428,7 +428,7 @@ let VERSION = '2026-09-18c';
    ここに書き込んでおくと古い数のままになってしまう。
    目次が読めなかったときのために、いまの数を控えにしておく。 */
 let KTOTAL = 1144, VTOTAL = 6634, KALL = 1798;
-const GTOTAL = 562, DTOTAL = 80, CTOTAL = 143;
+const GTOTAL = 562, DTOTAL = 88, CTOTAL = 143;
 Promise.all([
   fetch('kanji.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null),
   fetch('vocab.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null)
