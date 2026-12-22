@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2026-12-21f';
+  var PAGE_VER = '2026-12-22a';
   var KEY = 'reloaded-for-n2';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -257,6 +257,11 @@ button.act.ghost{background:#fff;color:var(--acc)}
   <!-- ========================= ロードマップ ========================= -->
   <section id="panel-road" class="panel">
 
+    <!-- **このページの 表と 日付は 66週コースのもの**。コースが 2本に なったので、
+         どちらを 見ているかを 必ず 出す（2026-12-22・SPEC 2.6-z121）。
+         48週のときは、そのコースの 期の区切りを ここに 出す。 -->
+    <div id="roadNote"></div>
+
     <h2 class="sec">1. 目的とゴール</h2>
     <ul class="bl">
       <li>最終目標：2027年12月 日本語能力試験 N2 合格（正式実施日は例年6月頃に公式発表。ここでは12月上旬の日曜日を想定）</li>
@@ -287,8 +292,8 @@ button.act.ghost{background:#fff;color:var(--acc)}
     <h2 class="sec">4. 全体フェーズ構成</h2>
     <div class="rec"><table>
       <tr><th>フェーズ</th><th>期間</th><th>目標・主な活動</th><th>マイルストーン</th></tr>
-      <tr><td>0：診断・移行期</td><td>2026年9月</td><td>N2診断テスト実施／N3総復習で土台点検</td><td>弱点マップ作成</td></tr>
-      <tr><td>1：基礎構築期</td><td>2026年10月〜2027年1月</td><td>N2文法200項目・語彙約2,000語を計画的に習得／読解ストラテジー拡張／1月に夜勤開始で週リズム切替</td><td>1月末：到達度確認テスト</td></tr>
+      <tr><td>0：診断・移行期</td><td>2026年9月</td><td>N2診断テスト実施／N3総復習で土台点検</td><td>診断結果（区分ごとの点と助言）を見る</td></tr>
+      <tr><td>1：基礎構築期</td><td>2026年10月〜2027年1月</td><td><span id="rdP1">N2文法・語彙</span>を計画的に習得／読解の解き方を広げる／1月に夜勤開始で週リズム切替</td><td>1月末：到達度確認テスト</td></tr>
       <tr><td>2：実戦力養成期</td><td>2027年2月〜5月</td><td>読解を主軸に演習量を最大化／聴解を本格演習化／敬語・待遇表現を重点補強</td><td>4月：読解・聴解を本番の速さで通す</td></tr>
       <tr><td>3：模試・仕上げ期①</td><td>2027年6月〜7月</td><td>155分の模試を3回。受ける→言語知識の直し→読解・聴解の直しを3週で1セット</td><td>5月末：模試①／6月：模試②／7月：模試③</td></tr>
       <tr><td>4：最終追い込み期</td><td>2027年8月〜11月</td><td>区分別の得点安定化（各19点以上を安全圏に）／時間配分の最適化</td><td>9・10・11月：模試④⑤⑥</td></tr>
@@ -320,7 +325,7 @@ button.act.ghost{background:#fff;color:var(--acc)}
     <h2 class="sec">6. 模試・受験スケジュール</h2>
     <div class="rec"><table>
       <tr><th>時期</th><th>内容</th><th>位置づけ</th></tr>
-      <tr><td>2026年9月</td><td>N2診断テスト（このページの「診断テスト」タブ）</td><td>現在地の把握・弱点マップ作成</td></tr>
+      <tr><td>2026年9月</td><td>N2診断テスト（このページの「診断テスト」タブ）</td><td>現在地の把握。結果は この端末にだけ 残るので 紙に控える</td></tr>
       <tr><td>2027年1月末</td><td>到達度確認テスト</td><td>基礎固めの進捗確認</td></tr>
       <tr><td>2027年5月31日の週</td><td>模試①（本番形式・155分フル）</td><td>第3期はじめ。区分ごとの点を出す</td></tr>
       <tr><td>2027年6月21日の週</td><td>模試②</td><td>弱点補強の効果確認</td></tr>
@@ -540,6 +545,7 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
          「区分ごとの点（…読解…）を記録する」は どこへも つながない。 */
       var kk = /^読解/.test(t) ? 'd' : /^聴解/.test(t) ? 'c'
              : /^語彙/.test(t) ? 'k' : /^文型/.test(t) ? 'g'
+             : /診断テスト/.test(t) ? 's'
              : /模試/.test(t) ? 'm' : /100日/.test(t) ? 'n' : '';
       /* 「1日60語」「1日10項目」のように 1日の数が書いてある行は、
          月〜金のマスにする。「1日15分」は時間なので ふつうの1回のチェック。 */
@@ -557,7 +563,11 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
     c:{em:'🎧', href:'../choukai/#part9',  n:'聴解',       r:'Menyimak',         lv:'N2', lvkey:'jlpt-choukai-lastlv'},
     n:{em:'📅', href:'../n3.html',         n:'100日コース', r:'Kursus 100 hari'},
     m:{em:'📝', href:'../moshi/',          n:'模試（155分）', r:'Simulasi ujian'},
-    w:{em:'📕', href:'../fukushu/',        n:'まちがえたところ', r:'Yang masih salah'}
+    w:{em:'📕', href:'../fukushu/',        n:'まちがえたところ', r:'Yang masih salah'},
+    /* **第1週の 主役の課題に 入口が 無かった**（2026-12-22・SPEC 2.6-z121）。
+       「N2診断テスト（29問）を受ける」が ただの 文字で、押せなかった。
+       同じページの タブなので、行き先は ハッシュだけでよい。 */
+    s:{em:'🧭', href:'#shindan',           n:'診断テスト', r:'Tes diagnostik'}
   };
 
   /* 紙のパックの箱。その週に単元があるときだけ出す。
@@ -596,8 +606,13 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
     var nav = document.getElementById('wkNav'), pre = document.getElementById('wkPre');
     if (nav){
       nav.innerHTML =
+        /* **cur は 0 のことが ある**＝まだ 始まっていないコース。
+           0 を 1 として 描くと「次の週 ▶」が 第2週へ 飛び、**第1週に
+           たどり着けない**（2026-12-22に 48週コースで 見つけた。
+           66週コースにも 同じ作りが あるが、もう 始まっているので
+           目に 見えていなかった・SPEC 2.6-z121）。 */
         '<button type="button" class="wbtn" id="wkPrev"'+(cur<=1?' disabled':'')+'>◀ 前の週</button>'
-      + '<span class="wnum">第'+cur+'週 ／ 全'+W.total+'週</span>'
+      + '<span class="wnum">'+(cur<1 ? '開始前' : '第'+cur+'週')+' ／ 全'+W.total+'週</span>'
       + '<button type="button" class="wbtn" id="wkNext"'+(cur>=W.total?' disabled':'')+'>次の週 ▶</button>';
       var go = function(n){ viewW = Math.min(W.total, Math.max(1, n)); render(); };
       var pv = document.getElementById('wkPrev'), nx = document.getElementById('wkNext');
@@ -625,7 +640,7 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
       var m1 = mondayOf(W.start, 1);
       document.getElementById('wkTtl').textContent = '（まだ始まっていません）';
       document.getElementById('wkSub').textContent = (m1.getMonth()+1)+'月'+m1.getDate()+'日（月）から始まります';
-      drawNav(1, realW);
+      drawNav(0, realW);          /* 0＝開始前。次の週 ▶ が 第1週へ 行く */
       return;
     }
     if (w === -1){
@@ -763,6 +778,39 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
     });
   }
 
+  /* ロードマップのタブの 帯。**このタブの 文と 日付は 66週コースのもの**なので、
+     48週を 見ている人には そう 断って、48週の 期の区切りを 出す。 */
+  function roadNote(){
+    var box = document.getElementById('roadNote');
+    if (!box || !W) return;
+    /* 第1期の 数も データから（直に 書いて「200項目・2,000語」のまま 古くなっていた） */
+    var p1 = document.getElementById('rdP1');
+    if (p1 && window.N2INFO) p1.textContent = 'N2文型' + N2INFO.gram.toLocaleString()
+      + '項目・語彙' + N2INFO.vocab.toLocaleString() + '語';
+    if (COURSE === 'n2') {
+      box.innerHTML = '<p class="body" style="background:#eef0ff;border-left:4px solid #4a46b8;'
+        + 'padding:.6rem .8rem;margin:0 0 1rem;font-size:13px">'
+        + 'このページは <b>66週コース（2026年9月はじまり）</b>の説明です。</p>';
+      return;
+    }
+    var rows = W.phases.map(function(p){
+      var a = mondayOf(W.start, p.from), b = mondayOf(W.start, p.to);
+      b = new Date(b.getTime() + 6*86400000);
+      return '<tr><td>' + p.no + '：' + esc(p.name) + '</td><td>'
+           + md(a) + '〜' + md(b) + '（第' + p.from + '〜' + p.to + '週）</td><td>'
+           + esc(p.aim) + '</td></tr>';
+    }).join('');
+    box.innerHTML = '<p class="body" style="background:#fff4e5;border-left:4px solid #b4690e;'
+      + 'padding:.6rem .8rem;margin:0 0 1rem;font-size:13px">'
+      + '<b>下の 1〜8 の説明と 日付は、66週コース（2026年9月はじまり）のものです。</b><br>'
+      + 'あなたの <b>48週コース（2027年1月はじまり）</b>の 期の区切りは この表です。'
+      + '考え方（シフト別の週リズム・模試の受け方・注意点）は どちらも 同じです。</p>'
+      + '<div class="rec"><table><tr><th>期</th><th>いつ</th><th>ねらい</th></tr>'
+      + rows + '</table></div>';
+  }
+  function esc(s){ return String(s==null?'':s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
   /* コースの 切りかえ札 */
   (function(){
     var box = document.getElementById('n2Course');
@@ -781,7 +829,29 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
   })();
 
   fetch(CF.file, {cache:'no-cache'}).then(function(r){ return r.json(); })
-    .then(function(j){ W = j; render(); })
+    .then(function(j){
+      W = j;
+      /* **診断テストの 助言が 使う数は ここから 取る。**直に 書いていたので
+         「文法200項目・語彙2,000語」のまま 古くなっていた（本当は 172項目・1,735語）。
+         しかも コースが 2本に なったので、延ばせる週数も ちがう
+         （2026-12-22・SPEC 2.6-z121）。週ごとの counts を 足して 出す。 */
+      /* **第1期（基礎構築期）の分だけ 数える。**コース全体で 足すと、
+         66週コースは 第0期の N3見直し（漢字374字・文型155項目）まで 入って
+         「第1期 文型327項目」と 出た（2026-12-22に 画面を 見て 気づいた）。 */
+      var p1 = (W.phases || []).filter(function(p){ return p.no === 1; })[0];
+      var s = {k:0, v:0, g:0}, all = {k:0, v:0, g:0};
+      Object.keys(W.counts || {}).forEach(function(x){
+        var c = W.counts[x] || {}, n = +x;
+        all.k += c.k||0; all.v += c.v||0; all.g += c.g||0;
+        if (p1 && n >= p1.from && n <= p1.to) { s.k += c.k||0; s.v += c.v||0; s.g += c.g||0; }
+      });
+      if (!p1) s = all;
+      window.N2INFO = {id:COURSE, total:W.total, kanji:s.k, vocab:s.v, gram:s.g,
+                       allKanji:all.k, allVocab:all.v, allGram:all.g,
+                       nobaseru: COURSE === 'n2'};
+      roadNote();
+      render();
+    })
     .catch(function(){
       var t = document.getElementById('wkTtl');
       if (t) t.textContent = '週の予定が 読めませんでした';
@@ -994,9 +1064,20 @@ function showSummary(){
   var readIds = readingParts.reduce(function(a,p){ return a.concat(p.qs.map(function(x){return x.id;})); }, []);
   var listIds = listeningItems.map(function(x){return x.id;});
   var lang = scoreOf(langIds), read = scoreOf(readIds), list = scoreOf(listIds);
-  var langBand = band(lang, 20, [[16,'基礎は良好。フェーズ1は復習中心にとどめ、早めに読解演習の比重を上げてよい'],[10,'標準的。ロードマップ通りフェーズ1（文法200項目・語彙2,000語）を実施'],[0,'基礎からやや丁寧に。フェーズ1の期間を1〜2週間延長し、N3文法の復習を挟むことを検討']]);
-  var readBand = band(read, 6, [[5,'順調。演習量を重視し、より長い文章・時間制限のある演習へ早めに移行'],[3,'標準。フェーズ1で読解ストラテジーを重点的に導入'],[0,'最優先課題。フェーズ1の学習時間配分で読解の比重を最も高くする']]);
-  var listBand = band(list, 3, [[3,'順調。自然な速度の教材に早めに移行'],[2,'標準。フェーズ1で聴解演習を通常通り実施'],[0,'最優先課題。聴解の学習時間を通常より増やし、耳慣らしを毎日の習慣に組み込む']]);
+  /* **数は 画面に 直に 書かない。**「文法200項目・語彙2,000語」のまま
+     古くなっていた（本当は 172項目・1,735語）。いま 選んでいるコースの
+     週ごとの counts を 足して 出す（2026-12-22・SPEC 2.6-z121）。 */
+  var I = window.N2INFO || null;
+  var p1 = I ? ('第1期（文型' + I.gram.toLocaleString() + '項目・語彙'
+                + I.vocab.toLocaleString() + '語）') : '第1期';
+  /* **48週コースは 週を 延ばせない**（66週から18週 削って 組んだため）。
+     「1〜2週間延長」と 言うと 計画が 壊れる。 */
+  var nobasu = (!I || I.nobaseru)
+    ? '第1期の期間を1〜2週間延長し、N3文法の復習を挟むことを検討'
+    : '週数は延ばせないので、第1期の中でN3の弱いところに時間を多めに配分';
+  var langBand = band(lang, 20, [[16,'基礎は良好。第1期は復習中心にとどめ、早めに読解演習の比重を上げてよい'],[10,'標準的。ロードマップ通り' + p1 + 'を実施'],[0,'基礎からやや丁寧に。' + nobasu]]);
+  var readBand = band(read, 6, [[5,'順調。演習量を重視し、より長い文章・時間制限のある演習へ早めに移行'],[3,'標準。第1期で読解の解き方を重点的に導入'],[0,'最優先課題。第1期の学習時間配分で読解の比重を最も高くする']]);
+  var listBand = band(list, 3, [[3,'順調。自然な速度の教材に早めに移行'],[2,'標準。第1期で聴解演習を通常通り実施'],[0,'最優先課題。聴解の学習時間を通常より増やし、耳慣らしを毎日の習慣に組み込む']]);
   document.getElementById('summaryBox').innerHTML =
     '<div class="summary"><h3>診断結果</h3>' +
     '<div class="srow"><span>言語知識（文字・語彙・文法）</span><b>' + lang + ' / 20</b></div>' +
