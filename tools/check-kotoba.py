@@ -181,6 +181,42 @@ if star:
     bad('画面にそのまま出る欄に ** が入っています（星印が出ます）：%s'
         % '・'.join('%s の %s' % x for x in star[:6]))
 
+# **コースの 週の予定も 見る**（2026-12-22・SPEC 2.6-z121）。
+# 3度目を やった ── 紙のパックの 注記
+# 「**その場は解説を読むだけでよい。**先に覚えようとしない」が
+# 66週コースの 画面に 星印の まま 出ていた（いつからか 分からない）。
+# 語彙だけ 見ていて、**コースの 画面に 出る文を 見ていなかった。**
+# `note` は 作る側の 覚え書きで 画面に 出ないので 見ない。
+COURSE_FILES = ['n2/weeks.json', 'n2/weeks-2027.json']
+cstar = []
+for cf in COURSE_FILES:
+    if not os.path.exists(R + cf):
+        continue
+    d = json.load(io.open(R + cf, encoding='utf-8'))
+    for w, ts in (d.get('task') or {}).items():
+        for x in ts:
+            if '**' in x:
+                cstar.append('%s 第%s週' % (cf, w))
+    for p in (d.get('phases') or []):
+        for k in ('name', 'aim'):
+            if '**' in str(p.get(k, '')):
+                cstar.append('%s 第%s期の%s' % (cf, p.get('no'), k))
+    pa = d.get('paper') or {}
+    for x in (pa.get('how') or []):
+        if '**' in x:
+            cstar.append('%s 紙のパックの how' % cf)
+    if '**' in str(pa.get('unitdays', '')):
+        cstar.append('%s 紙のパックの unitdays' % cf)
+    for wk, v in (pa.get('weeks') or {}).items():
+        for k in ('title', 'aim', 'pack', 'check'):
+            if '**' in str(v.get(k, '')):
+                cstar.append('%s 紙 第%s週の%s' % (cf, wk, k))
+print('■ コースの週の予定の ** ')
+print('   ** が入っている所 %d' % len(cstar))
+if cstar:
+    bad('コースの画面に出る文に ** が入っています（星印が出ます）：%s'
+        % '・'.join(sorted(set(cstar))[:6]))
+
 # ── ⚠️の注意に、インドネシア語が ついているか ───────────────────
 # `kanji.html` は `caution_id` が 無いとき **薬についての文を 既定で出す**。
 #   h(w.caution_id || 'Petugas tidak boleh memutuskan sendiri penggunaan obat...')

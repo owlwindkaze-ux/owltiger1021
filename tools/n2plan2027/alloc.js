@@ -8,8 +8,7 @@
    **第48週の 日曜が ちょうど 本試験の日**である。
 
    期の 分け方（66週の 割合を 46週に うつした）
-     第0期  1週    診断
-     第1期  17週   N2の 漢字・語彙・文型
+     第1期  18週   N2の 漢字・語彙・文型（第1週に 診断テスト）
      第2期   9週   読解を 主軸に
      第3期  7週    模試3回
      第4期  13週   新しい読解20本・聴解
@@ -41,8 +40,13 @@ const OUT = '/tmp/n2plan2027';
 
 /* ---- 期（フェーズ）。週番号で区切る ---- */
 const PH = [
- {no:0, name:'診断期',           from:1,  to:1,  aim:'診断テストで現在地を知り、どこに時間をかけるか決める'},
- {no:1, name:'基礎構築期',       from:2,  to:18, aim:'N2の漢字・語彙・文型をひととおり「覚えた」にする'},
+ /* **第0期（診断だけの週）は 置かない**（2026-12-22・持ち主の判断）。
+    診断テストは 30分ほどで 終わるので、1週を あてると すかすかに なる。
+    第1週から 教材を 配り、診断は その週の 課題の 1つに する。
+    基礎期が 17→18週に 広がり、1日が 72→69分に 下がる。
+    **第0期のまま 教材を 置いては いけない。**画面の tasksOf が
+    ph.no===0 を「N3の見直し」と みなすので、「漢字 N3」と 出てしまう。 */
+ {no:1, name:'基礎構築期',       from:1,  to:18, aim:'N2の漢字・語彙・文型をひととおり「覚えた」にする。第1週に診断テスト'},
  {no:2, name:'実戦力養成期',     from:19, to:27, aim:'読解を主軸に演習量を増やし、聴解を本格的に始める'},
  {no:3, name:'模試・仕上げ期',   from:28, to:34, aim:'模試で弱点を洗い出し、その場で補強する'},
  {no:4, name:'最終追い込み期',   from:35, to:47, aim:'区分別に基準点（各19点）を安全圏へ。時間配分を固める'},
@@ -52,24 +56,29 @@ const PH = [
 const plan = {};
 for (let w = 1; w <= TOTAL; w++) plan[w] = {kanji:[], vocab:[], gram:[], task:[]};
 
-/* ---- 第0期（1週）：診断だけ ---- */
+/* ---- 第1期（1〜18週・18週）：N2の漢字・語彙・文型 ----
+   **第1週は 診断テストも 同じ週に やる。**診断だけの 週を 置くと、
+   30分ほどで 終わって すかすかに なる（2026-12-22・持ち主の判断）。 */
 {
-  plan[1].task.push('N2診断テスト（29問）を受ける。結果を弱点マップに書く');
-  plan[1].task.push('弱点マップを見て、第1期でどこに時間をかけるか決める');
-  plan[1].task.push('N3の見直しはしない。12月に受かったばかりなので、'
-                  + 'まちがえたところに残っている分だけを回す');
-  plan[1].task.push('1日の使い方を決める（公休90分・日勤30〜40分・早出40分）');
-}
-
-/* ---- 第1期（2〜18週・17週）：N2の漢字・語彙・文型 ----
-   週数は 66週コースと 同じ17週。1日の 分も 同じ（平日72分）。 */
-{
-  const w = []; for (let x = 2; x <= 18; x++) w.push(x);
+  const w = []; for (let x = 1; x <= 18; x++) w.push(x);
   let i = 0;
   split(kN2.length, w.length).forEach((n,k) => { plan[w[k]].kanji = kN2.slice(i, i+n); i += n; });
   i = 0;
   split(gN2.length, w.length).forEach((n,k) => { plan[w[k]].gram = gN2.slice(i, i+n); i += n; });
   L.allocVocab(plan, w, vN2, kKaigoN2);
+  /* 第1週の 課題。漢字・語彙・文型の 行は counts から 画面が 作るので、
+     ここには そのほかだけ 書く。
+     **「弱点マップ」という道具は 無かった**（言葉だけが 課題の文と 表に あり、
+     書く所が どこにも 無い・SPEC 2.6-z121）。実体は 診断テストの 結果の画面。 */
+  plan[1].task.push('N2診断テスト（29問）を受ける。終わると 言語知識・読解・聴解の'
+                  + '3つの点と、区分ごとの助言が 画面に 出る');
+  plan[1].task.push('診断の結果を見て、どこに 時間を 多めに かけるか 決める');
+  /* ★ 画面に出る文に ** を 書かない（太字に ならず 星印が そのまま 出る・手順書7）。 */
+  plan[1].task.push('診断の結果は この端末にだけ 残る。機種を変えると 消えるので、'
+                  + '3つの点を 紙に 控えておく');
+  plan[1].task.push('N3の見直しはしない。12月に受かったばかりなので、'
+                  + 'まちがえたところに残っている分だけを回す');
+  plan[1].task.push('1日の使い方を決める（公休90分・日勤30〜40分・早出40分）');
   plan[18].task.push('到達度確認テスト。区分ごとに何点取れるか見る');
 }
 
@@ -164,7 +173,7 @@ console.log('N2コース（2027年1月→12月・48週）');
 L.verify(plan, TOTAL, '割り当て合計');
 console.log('第1期 N2：漢字'+kN2.length+'字・語彙'+vN2.length+'語・文型'+gN2.length+'項目');
 let hit=0, tot=0;
-for (let w=2; w<=18; w++){
+for (let w=1; w<=18; w++){
   const tw = new Set(plan[w].kanji.map(k=>k.character));
   plan[w].vocab.forEach(v => { tot++; if(charsOf(v).some(c=>tw.has(c))) hit++; });
 }
@@ -173,10 +182,10 @@ let ok=0, all=0;
 const learnedAll = new Set();
 kKaigoN2.forEach(k => learnedAll.add(k.character));
 kd.filter(k => ['N5','N4','N3'].includes(k.level)).forEach(k => learnedAll.add(k.character));
-for (let w=2; w<=18; w++){
+for (let w=1; w<=18; w++){
   plan[w].kanji.forEach(k => learnedAll.add(k.character));
   plan[w].vocab.forEach(v => { all++; const c = charsOf(v); if (!c.length || c.every(x => learnedAll.has(x))) ok++; });
 }
 console.log('第1期：その週までに習った漢字だけで読める語 '+ok+'/'+all+'語（'+Math.round(ok/all*100)+'%）');
 console.log('週ごとの数（第1期）：');
-[2,6,10,14,18].forEach(w => console.log('  第'+w+'週  漢字'+plan[w].kanji.length+'　語彙'+plan[w].vocab.length+'　文型'+plan[w].gram.length));
+[1,6,10,14,18].forEach(w => console.log('  第'+w+'週  漢字'+plan[w].kanji.length+'　語彙'+plan[w].vocab.length+'　文型'+plan[w].gram.length));
