@@ -13,7 +13,7 @@
    ここが 長いあいだ 入っていなかった。入口メニューは いちばん よく開く画面なのに、
    古いまま 表示され続けていた（文言を直しても 変わらない、という形で出た）。 */
 (function () {
-  var PAGE_VER = '2026-12-22e';
+  var PAGE_VER = '2026-12-22f';
   try {
     if (sessionStorage.getItem('vchk-top')) return;
     fetch('version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
@@ -280,9 +280,9 @@ footer button{border:1.5px solid var(--line);background:#fff;border-radius:999px
           <div class="ttl">Menyimak<small>聴解（聞いて答える）</small></div>
         </div>
       </div>
-      <div class="pg" id="pgC">答えた問題 0 / 143 問</div>
+      <div class="pg" id="pgC">答えた問題 0 / 158 問</div>
       <div class="bar"><i id="barC" style="width:0"></i></div>
-      <p class="desc">申し送り・声かけ・JLPT形式（課題理解・即時応答など）。143問。音声はこの端末が読み上げます。</p>
+      <p class="desc">申し送り・声かけ・JLPT形式（課題理解・即時応答など）。158問。音声はこの端末が読み上げます。</p>
       <div class="sub-menu">
         <a class="item" href="choukai/index.html#part1"><span class="em">📣</span>
           <span class="tx"><span class="n">申し送りを聞く</span><span class="r">Serah terima ／ 夜勤からの申し送り</span></span><span class="ar">→</span></a>
@@ -291,7 +291,7 @@ footer button{border:1.5px solid var(--line);background:#fff;border-radius:999px
         <a class="item" href="choukai/index.html#part3"><span class="em">👵</span>
           <span class="tx"><span class="n">利用者さんの言葉</span><span class="r">Kata penghuni ／ 訴えを聞いて対応を選ぶ</span></span><span class="ar">→</span></a>
         <a class="item" href="choukai/index.html#part4"><span class="em">📝</span>
-          <span class="tx"><span class="n">JLPT形式の練習</span><span class="r">Format JLPT ／ 課題理解・即時応答など5形式126問</span></span><span class="ar">→</span></a>
+          <span class="tx"><span class="n">JLPT形式の練習</span><span class="r">Format JLPT ／ 課題理解・即時応答など5形式141問</span></span><span class="ar">→</span></a>
       </div>
     </section>
 
@@ -428,7 +428,7 @@ let VERSION = '2026-09-18c';
    ここに書き込んでおくと古い数のままになってしまう。
    目次が読めなかったときのために、いまの数を控えにしておく。 */
 let KTOTAL = 1144, VTOTAL = 6634, KALL = 1798;
-const GTOTAL = 562, DTOTAL = 88, CTOTAL = 143;
+const GTOTAL = 562, DTOTAL = 88, CTOTAL = 158;
 Promise.all([
   fetch('kanji.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null),
   fetch('vocab.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null)
