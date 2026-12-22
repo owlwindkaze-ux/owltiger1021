@@ -25,13 +25,19 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 ng = []
 bad = ng.append
 
-CO = [('shinjin', 'sjw', '新人コース'), ('n2', 'n2w', 'N2コース')]
+# コースは 3本（2026-12-22・SPEC 2.6-z122）。
+#   (コースの札, 画面の lv, 名前, ファイル名の札, 画面のある所)
+# **ファイル名の札を 分けてある。**`w-n2-2027-…` に すると
+# `w-n2-*` の 探しかたに まざるため。48週は `w-n2b-…`。
+CO = [('shinjin', 'sjw', '新人コース', 'shinjin', 'shinjin'),
+      ('n2', 'n2w', 'N2コース', 'n2', 'n2'),
+      ('n2-2027', 'n2bw', 'N2コース（48週）', 'n2b', 'n2')]
 idx = io.open(R + 'moshi/index.html', encoding='utf-8').read()
 kwc = json.load(io.open(R + 'kanji-weeks.json', encoding='utf-8'))['courses']
 gwc = json.load(io.open(R + 'bunpo/weeks.json', encoding='utf-8'))['courses']
 
-for course, key, name in CO:
-    files = sorted(glob.glob(R + 'moshi/w-%s-*.json' % course),
+for course, key, name, fkey, scr in CO:
+    files = sorted(glob.glob(R + 'moshi/w-%s-*.json' % fkey),
                    key=lambda p: int(re.search(r'-(\d+)\.json$', p).group(1)))
     have = [int(re.search(r'-(\d+)\.json$', p).group(1)) for p in files]
     print('■ %s 週テスト %d本' % (name, len(files)))
@@ -173,17 +179,17 @@ for course, key, name in CO:
     # 教材が終わった週にも 入口を出していて、第26〜66週・第29〜30週が
     # **開かないところ**へ つながっていた（2026-11-03）。画面の WTMAX と
     # 実際のファイルの 最後の週が ずれたら 同じことが また起きる。
-    co = io.open(R + '%s/index.html' % course, encoding='utf-8').read()
+    co = io.open(R + '%s/index.html' % scr, encoding='utf-8').read()
     # **N2の画面は コースが 2本に なった**（2026-12-21・SPEC 2.6-z120）ので、
     # WTMAX は 直に 書かず COURSES の 表から 取る。48週コースには
     # まだ 週テストが 無いので wtmax:0（入口を 出さない）。
     m2 = (re.search(r"'%s':\s*\{[^}]*?wtmax:\s*(\d+)" % course, co)
           or re.search(r'\bWTMAX\s*=\s*(\d+)', co))
     if not m2:
-        bad('%s/index.html に WTMAX がありません（テストの無い週にも入口が出ます）' % course)
+        bad('%s/index.html に %s の WTMAX がありません（テストの無い週にも入口が出ます）' % (scr, course))
     elif have and int(m2.group(1)) != max(have):
         bad('%s/index.html の WTMAX %s と テストの最後の週 第%d週 が合いません'
-            % (course, m2.group(1), max(have)))
+            % (scr, m2.group(1), max(have)))
     print('   週: 第%d〜%d週／教材のある週 %d／テスト %d' %
           (min(have), max(have), len(want), len(have)) if have else '   （無し）')
 
@@ -204,8 +210,8 @@ for f in sorted(glob.glob(R + 'vocab-*.json')):
     for w in json.load(io.open(f, encoding='utf-8')).get('words', []):
         VB.setdefault(w['word'], w)
 SAME = 0
-for course, key, name in CO:
-    for f in sorted(glob.glob(R + 'moshi/w-%s-*.json' % course)):
+for course, key, name, fkey, scr in CO:
+    for f in sorted(glob.glob(R + 'moshi/w-%s-*.json' % fkey)):
         try:
             d = json.load(io.open(f, encoding='utf-8'))
         except Exception:

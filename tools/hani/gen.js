@@ -1,4 +1,20 @@
 const fs = require('fs');
+
+/* **出口で 止める。**テンプレートの 書き損じ（ふつうの引用符の中に
+   `${…}` と 書く）は、**紙を 刷るまで 分からない**。
+   2026-12-22、`gen.js` を 2コース対応に したとき lead の 中身が
+   `'${CF.lead}'` に なり、**紙の1ページ目に そのまま 刷られた**
+   （持ち主が 見つけた・SPEC 2.6-z122）。
+   道具の 書き方を 外から 見るのは むずかしい（文字列と テンプレートを
+   見分けられない）ので、**出したものを 見る**。 */
+function noTemplateLeak(html, where) {
+  const m = html.match(/\$\{[^}]{0,60}\}/);
+  if (m) {
+    console.error('!! ' + where + ' に ${…} が そのまま 残っています: ' + m[0]);
+    console.error('   ふつうの引用符の中に ${…} を 書いていないか 見てください。');
+    process.exit(1);
+  }
+}
 const { hyakuMin } = require('../hyaku-min.js');
 const P = JSON.parse(fs.readFileSync('/tmp/hani/plan.json','utf8'));
 const W1 = new Date(2026,11,7);
@@ -360,7 +376,8 @@ N3は合計90点以上でも、1区分でも19点未満だと不合格です。<
 一度やった分の見直しを選んでください。</b>半分覚えた語を増やすより、覚えた語を確実にするほうが点になります。</div>
 </div>`);
 
-fs.writeFileSync('/tmp/hani/hani.html',
-  `<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>週ごとの学習範囲表</title>
-  <style>${css}</style></head><body>${pages.join('')}</body></html>`);
+const OUT_HTML = `<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>週ごとの学習範囲表</title>
+  <style>${css}</style></head><body>${pages.join('')}</body></html>`;
+noTemplateLeak(OUT_HTML, '/tmp/hani/hani.html');
+fs.writeFileSync('/tmp/hani/hani.html', OUT_HTML);
 console.log('HTML 出力　ページ数の目安', pages.length);
