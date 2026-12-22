@@ -7,6 +7,22 @@
    数も 日付も 週数も **plan.json と weeks.json から 取る**。
    ここに 書くと、コースを 足したときに 片方だけ 古くなる。 */
 const fs = require('fs');
+
+/* **出口で 止める。**テンプレートの 書き損じ（ふつうの引用符の中に
+   `${…}` と 書く）は、**紙を 刷るまで 分からない**。
+   2026-12-22、`gen.js` を 2コース対応に したとき lead の 中身が
+   `'${CF.lead}'` に なり、**紙の1ページ目に そのまま 刷られた**
+   （持ち主が 見つけた・SPEC 2.6-z122）。
+   道具の 書き方を 外から 見るのは むずかしい（文字列と テンプレートを
+   見分けられない）ので、**出したものを 見る**。 */
+function noTemplateLeak(html, where) {
+  const m = html.match(/\$\{[^}]{0,60}\}/);
+  if (m) {
+    console.error('!! ' + where + ' に ${…} が そのまま 残っています: ' + m[0]);
+    console.error('   ふつうの引用符の中に ${…} を 書いていないか 見てください。');
+    process.exit(1);
+  }
+}
 const IS27 = process.argv.includes('2027');
 const CF = IS27
   ? {plan:'/tmp/n2plan2027/plan.json', weeks:'n2/weeks-2027.json',
@@ -14,7 +30,7 @@ const CF = IS27
      lead:'N2合格コース（2027年1月〜12月・全48週）の付表。'}
   : {plan:'/tmp/n2plan/plan.json',     weeks:'n2/weeks.json',
      out:'/tmp/n2plan/n2hani.html',    title:'N2 週ごとの学習範囲表',
-     lead:'${CF.lead}'};
+     lead:'N2合格ロードマップ（2026年9月〜2027年12月・全66週）の付表。'};
 const D = JSON.parse(fs.readFileSync(CF.plan,'utf8'));
 const P = D.plan, PH = D.PH;
 const WK = JSON.parse(fs.readFileSync('/home/user/owltiger1021/'+CF.weeks,'utf8'));
@@ -141,6 +157,7 @@ for (let w=1; w<=TOTAL; w++){
   pages.push(h + '</div>');
 }
 fs.mkdirSync(require('path').dirname(CF.out), {recursive:true});
-fs.writeFileSync(CF.out,
-  `<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>${CF.title}</title><style>${css}</style></head><body>${pages.join('')}</body></html>`);
+const OUT_HTML = `<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>${CF.title}</title><style>${css}</style></head><body>${pages.join('')}</body></html>`;
+noTemplateLeak(OUT_HTML, CF.out);
+fs.writeFileSync(CF.out, OUT_HTML);
 console.log('HTML 出力　ページ数の目安', pages.length);

@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2026-12-22a';
+  var PAGE_VER = '2026-12-22b';
   var KEY = 'reloaded-for-n2';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -433,8 +433,8 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
      **チェックの 保存キーは 分ける。**同じだと、片方で 付けた印が
      もう片方の 別の週に 出てしまう。 */
   var COURSES = {
-    'n2':      {file:'weeks.json',      key:'n2-week-',  wtmax:66, label:'66週（2026年9月はじまり）', sub:'2026年9月〜2027年12月（16か月間）'},
-    'n2-2027': {file:'weeks-2027.json', key:'n2w27-',    wtmax:0,  label:'48週（2027年1月はじまり）', sub:'2027年1月〜12月（12か月間）'}
+    'n2':      {file:'weeks.json',      key:'n2-week-',  wtmax:66, lv:'n2w',  label:'66週（2026年9月はじまり）', sub:'2026年9月〜2027年12月（16か月間）'},
+    'n2-2027': {file:'weeks-2027.json', key:'n2w27-',    wtmax:48, lv:'n2bw', label:'48週（2027年1月はじまり）', sub:'2027年1月〜12月（12か月間）'}
   };
   var COURSEKEY = 'jlpt-course';
   var CKEY = 'n2-course';                /* どちらのN2コースを見ているか */
@@ -506,7 +506,7 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
                         + '無いためです）。紙の冊子の ねらう文型が 先に 出ます。'
                       : 'その週に習った分だけから出ます。')
                   + '<b>点が残ります</b>。'
-                  + '<br>📱 <a href="../moshi/?lv=n2w&set='+w+'" data-course="n2">'
+                  + '<br>📱 <a href="../moshi/?lv='+CF.lv+'&set='+w+'" data-course="'+COURSE+'">'
                   + '<b>テストをひらく</b></a>'});
     }
     var pp = W.paper && W.paper.weeks[String(w)];

@@ -87,11 +87,26 @@ const N = { kv: 4, gram: 8, star: 2, read: 4, chou: 4 };
 const REVIEW = {
   shinjin: [],
   n2: Array.from({ length: 66 - 23 + 1 }, (_, i) => 23 + i),
+  /* 48週コースは 新しい教材が 第18週で 終わる（基礎期 1〜18週）。
+     第19週からは 積み上げからの 復習（2026-12-22・SPEC 2.6-z122）。 */
+  'n2-2027': Array.from({ length: 48 - 19 + 1 }, (_, i) => 19 + i),
 };
+
+/* **ファイル名の札。**コースの名前を そのまま 使うと
+   `w-n2-2027-5.json` が `w-n2-*` の 前方一致に 引っかかって、
+   66週コースの 一覧に まざる。だから 別の 短い札を 使う。
+     n2      → moshi/w-n2-<週>.json   （画面の lv は n2w）
+     n2-2027 → moshi/w-n2b-<週>.json  （画面の lv は n2bw）*/
+const FKEY = { shinjin: 'shinjin', n2: 'n2', 'n2-2027': 'n2b' };
+const fkey = c => FKEY[c] || c;
+const COURSES_OK = Object.keys(FKEY);
 
 /* そのコース・その週は どのレベルか（読解・聴解をえらぶのに使う） */
 function levelOf(course, w) {
   if (course === 'shinjin') return w <= 4 ? 'N5' : w <= 12 ? 'N4' : 'N3';
+  /* 48週コースは 基礎期が 第18週まで。読解・聴解は 第19週（実戦期）から N2。
+     それまでは N3で 速さの練習を する（66週コースの 第20週までと 同じ考え）。 */
+  if (course === 'n2-2027') return w <= 18 ? 'N3' : 'N2';
   return w <= 20 ? 'N3' : 'N2';          /* N2コースは前半でN3を仕上げる */
 }
 
@@ -102,9 +117,10 @@ const norm = s => String(s).replace(/[〜～\s]/g, '');
    「つつある、にわたって、わけではない」のように 読点で ならべてある。
    見出しの言葉（「根拠を本文から探す」など）は 文型表に 無いので 落ちる。 */
 function aimPatterns(course, w) {
-  if (course !== 'n2') return [];
+  if (course !== 'n2' && course !== 'n2-2027') return [];
+  const wf = course === 'n2-2027' ? 'n2/weeks-2027.json' : 'n2/weeks.json';
   let pw;
-  try { pw = J('n2/weeks.json').paper.weeks[String(w)]; } catch (e) { return []; }
+  try { pw = J(wf).paper.weeks[String(w)]; } catch (e) { return []; }
   if (!pw || !pw.aim) return [];
   return pw.aim.split(/[、。]/).map(x => x.trim()).filter(Boolean);
 }
@@ -231,6 +247,18 @@ function starQs(course, w, want) {
      はじめは 1枚1問までなら よいと して 入れたが、**検査が
      「問に日本語がありません」と 鳴った**（2026-10-25dで 足した検査）。
      これは 正しい。**何を 読むのかが 書いていない問**は 出せない。 */
+  /* **その週の文型だけでは ★が 2問 そろわないことが ある。**
+     48週コースの 第18週が そうで、★が 1問しか 取れず 21問に なった
+     （2026-12-22・SPEC 2.6-z122）。手で書いた★（60問）と
+     部品5つの 並べ替え（38問）に 当たる文型が、その週に 無かったため。
+     **足りない分は、それまでに 習った文型から 補う。**
+     すでに 習ったものなので「その週に習った分だけ」の約束は 破らない。
+     復習の週は もともと 積み上げから 取っているので ここは 通らない。 */
+  if (!REVIEW[course].includes(w)) {
+    const cum = [];
+    for (let i = 1; i < w; i++) for (const id of (wk[String(i)] || [])) cum.push(id);
+    ids = [...new Set([...ids, ...cum])];
+  }
   const raw = [];
   for (const pass of [1, 2]) {
     for (const id of ids) {
@@ -455,7 +483,8 @@ function build(course, w, lv, kv, gr, rd, ch, review, aimed, st) {
     { group: '聴解', items: [it] }));
   const total = kv.length + gr.length + st.length
               + rd.reduce((a, r) => a + r.qi.length, 0) + ch.length;
-  const NAME = course === 'shinjin' ? '新人コース' : 'N2コース';
+  const NAME = course === 'shinjin' ? '新人コース'
+             : course === 'n2-2027' ? 'N2コース（48週）' : 'N2コース';
   /* **復習の週は そう書く。**「その週に習った分だけ」と 書いてあるのに
      積み上げから 出ていたら、実習生は 見ていない語が 出たと 思う。 */
   /* **太字は `<b>` で 書く。**模試の画面は `lead` を そのまま HTMLとして 出すので、
@@ -498,7 +527,7 @@ function build(course, w, lv, kv, gr, rd, ch, review, aimed, st) {
  * 点の記録は 回ごと（`m1`…）で 大問番号では 引いていないので、ずれても こわれない。
  */
 function addStar(course, w, force) {
-  const f = 'moshi/w-' + course + '-' + w + '.json';
+  const f = 'moshi/w-' + fkey(course) + '-' + w + '.json';
   if (!fs.existsSync(R + f)) return { skip: 'ファイルがありません' };
   const d = JSON.parse(fs.readFileSync(R + f, 'utf8'));
   const has = d.order.some(k => (d.sections[k] || {}).name === '文の組み立て');
@@ -544,13 +573,13 @@ function addStar(course, w, force) {
 async function main() {
   const [course, arg] = process.argv.slice(2);
   if (!course || !arg) {
-    console.log('使い方: node tools/weektest.mjs <shinjin|n2> <週番号|all|star>');
+    console.log('使い方: node tools/weektest.mjs <' + COURSES_OK.join('|') + '> <週番号|all|star>');
     process.exit(1);
   }
   /* ★だけを 足して 終わる（画面は 開かない） */
   if (arg === 'star') {
     const files = fs.readdirSync(R + 'moshi')
-      .filter(x => x.startsWith('w-' + course + '-') && x.endsWith('.json'))
+      .filter(x => new RegExp('^w-' + fkey(course) + '-\\d+\\.json$').test(x))
       .map(x => Number(x.match(/-(\d+)\.json$/)[1])).sort((a, b) => a - b);
     let add = 0, skip = 0, none = 0;
     for (const w of files) {
@@ -603,7 +632,7 @@ async function main() {
       }
       wk = [...new Set(ak)]; wv = [...new Set(av)];
     }
-    const kv = await kvQs(page, wk, wv, wantKv, w * 7919 + (course === 'n2' ? 101 : 1));
+    const kv = await kvQs(page, wk, wv, wantKv, w * 7919 + (course === 'n2' ? 101 : course === 'n2-2027' ? 211 : 1));
     /* **語があるのに 問が 0なら、画面が こわれている。**
        サーバが 落ちていれば `page.goto` が 投げて 止まるが、
        **画面は 開くのに その中の JSが 死んでいる**ことが 実際にあった
@@ -620,7 +649,7 @@ async function main() {
     const paper = build(course, w, lv, kv, gr, rd, ch, review,
                         review && aimPatterns(course, w).length > 0, st);
     const n = paper.counts.合計;
-    const f = 'moshi/w-' + course + '-' + w + '.json';
+    const f = 'moshi/w-' + fkey(course) + '-' + w + '.json';
     /* **すでにある週は、黙って 書きかえない。**
        種は固定しているが、**もとの語彙・漢字のデータが 増えたり 直ったりすると
        選ばれる語が ずれる**。`all` を かけ直したら 第6〜21週の12本が
