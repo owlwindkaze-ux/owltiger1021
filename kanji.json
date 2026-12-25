@@ -9,7 +9,7 @@
   "記録",
   "参考"
  ],
- "count": 1798,
+ "count": 1835,
  "sources": [
   {
    "name": "KANJIDIC2 / kanji-data",
@@ -92,10 +92,10 @@
   {
    "file": "kanji-sanko.json",
    "level": "参考",
-   "count": 654
+   "count": 691
   }
  ],
- "total": 1798,
+ "total": 1835,
  "total_learn": 1144,
  "level_totals": {
   "N5": 102,
@@ -104,8 +104,8 @@
   "N2": 367,
   "介護": 138,
   "記録": 66,
-  "参考": 654
+  "参考": 691
  },
- "app_version": "2026-12-22f",
+ "app_version": "2026-12-25a",
  "note": "レベルごとのファイルに分けてあり、使うレベルから順に読み込みます。 中身を直すときは kanji-data.json を直して tools/split-data.py を走らせてください。"
 }
