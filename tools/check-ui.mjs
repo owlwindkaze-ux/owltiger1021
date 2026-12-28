@@ -364,6 +364,52 @@ for (const [url, name, nav, prev, now, link, total, time] of [
   await c.close();
 }
 
+/* ───────── 週の予定の 行の 名前が 入口に なっているか ─────────
+   行の 名前は **ただの字**で、絵文字だけ APPS から 借りていた。
+   「100日コース」と 書いてある ところを 押しても 何も 起きず、
+   持ち主が 見つけた（2026-12-28）。下の「今月使うもの」からは 行けるが、
+   その月に 使わない ものは たたまれて いるので 気づけない。
+   **直したあと、消えても 誰も 鳴らない**ので ここで 見張る。 */
+say('\n【新人コース：週の予定の 行から 開けるか】');
+{
+  const { c, p, errs } = await newPage(b, '/shinjin/index.html',
+    { wait: 3000, time: '2027-04-05T09:00:00+09:00' });   /* 100日コースの 時期 */
+  /* 行の 文字は `.t` の 1行目では 取れない。**日ごとの 行は 先頭が「0／7」**
+     （できた日数）なので、名前は そのあとに 来る（2026-12-28）。 */
+  const rows = await p.evaluate(() => [...document.querySelectorAll('#weekList li')]
+    .map(li => ({
+      t: li.innerText.replace(/^\s*\d+／\d+\s*/, '').split('\n')[0].trim().slice(0, 40),
+      href: li.querySelector('a.go')?.getAttribute('href') || '',
+    })));
+  say('   行 ' + rows.length + '／そのうち 入口 ' + rows.filter(r => r.href).length);
+  const hyaku = rows.find(r => /100日/.test(r.t));
+  if (!hyaku) bad('新人コース：この時期に 100日コースの 行が 無い');
+  else if (!/n3\.html/.test(hyaku.href))
+    bad('新人コース：「100日コース」の 行を 押しても 100日コースに 行かない（' +
+        (hyaku.href || 'リンクが 無い') + '）');
+  /* 行き先が 中身と 合っているか。テストの 話なのに 聴解へ 飛ぶ、などを 止める */
+  for (const r of rows) {
+    if (!r.href) continue;
+    if (/テスト|模試/.test(r.t) && /choukai|kanji\.html|bunpo/.test(r.href))
+      bad('新人コース：「' + r.t + '」は テストの話なのに ' + r.href + ' へ 行く');
+    if (/^(?!.*聴解).*$/.test(r.t) && /choukai/.test(r.href) && !/聴解/.test(r.t))
+      bad('新人コース：「' + r.t + '」が 聴解へ 行く');
+  }
+  /* 名前を 押しても チェックが 入らないこと（label の 中に 入れると 両方 動く） */
+  const before = await p.evaluate(() =>
+    document.querySelectorAll('#weekList input:checked').length);
+  const a = await p.$('#weekList a.go');
+  if (a) {
+    await p.evaluate(el => el.removeAttribute('href'), a);   /* 移動せずに 押す */
+    await a.click(); await p.waitForTimeout(300);
+    const after = await p.evaluate(() =>
+      document.querySelectorAll('#weekList input:checked').length);
+    if (after !== before) bad('新人コース：行の名前を 押すと チェックも 入ってしまう');
+  }
+  if (errs.length) bad('新人コース（週の予定の 入口）：JSのエラー ' + errs[0]);
+  await c.close();
+}
+
 await b.close();
 say('\n' + '='.repeat(60));
 say('おかしいところ ' + ng.length + '件');
