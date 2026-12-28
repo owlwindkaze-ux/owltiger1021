@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2026-12-28b';
+  var PAGE_VER = '2026-12-28c';
   var KEY = 'reloaded-for-n2';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -532,7 +532,7 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
                                  n:'<b>冊子の 第1単元から 順に やります。</b>'
                                    + '今週は <b>第'+pp.unit+'単元だけ</b>。'
                                    + '20問を ' + W.paper.unitdays
-                                   + '<br>📱 <a href="../moshi/?lv=n2u" data-course="n2">'
+                                   + '<br>📱 <a href="../moshi/?lv=n2u" data-course="'+COURSE+'">'
                                    + '<b>画面でも できます</b></a>'
                                    + '（紙と 同じ20問。画面なら <b>点が 残ります</b>）'
                                    + (pp.late ? '<br><b>まだ習っていない文型が 出ます。</b>'
@@ -732,7 +732,7 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
         else { wk = ' data-open="review"';
           note = '<span class="r" style="color:#4338ca;font-weight:700">「要復習」だけが 出ます</span>'; }
       }
-      return '<a href="'+A.href+'" data-course="n2"'+wk+(A.lvkey&&lv?' data-lvkey="'+A.lvkey+'" data-lv="'+lv+'"':'')+'>'
+      return '<a href="'+A.href+'" data-course="'+COURSE+'"'+wk+(A.lvkey&&lv?' data-lvkey="'+A.lvkey+'" data-lv="'+lv+'"':'')+'>'
            + '<span class="em">'+A.em+'</span><span><span class="n">'+A.n+(lv?'　<b style="color:#4338ca">'+lv+'</b>':'')+'</span>'
            + note + '</span><span class="ar">→</span></a>';
     }).join('');
@@ -740,7 +740,11 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
     [].forEach.call(document.querySelectorAll('#wkApps a'), function(a){
       a.addEventListener('click', function(){
         try {
-          localStorage.setItem(COURSEKEY, 'n2');
+          /* **'n2' の 決め打ちだった。**48週コース（n2-2027）を 見ていても
+             66週として 開くので、第14週なのに 漢字の画面は 第32週（66週の
+             今週）の 帯を 出していた（2026-12-28に 全画面を 見て 見つけた）。
+             pickCourse() が 選んだ コースを そのまま 渡す。 */
+          localStorage.setItem(COURSEKEY, COURSE);
           /* 漢字・語彙・文型は「今週の分だけ」を入れた状態で開く。
              **下見中は その週の番号を渡す。**渡さないと、第4週を下見して
              押しても 今週の分が出てしまう（2026-10-16）。 */
