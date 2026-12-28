@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2026-12-25a';
+  var PAGE_VER = '2026-12-28a';
   var KEY = 'reloaded-for-shinjin';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -89,6 +89,13 @@ ul.chk li.dly{background:#fff;border:1px solid #e8d3c2;border-radius:10px;paddin
 ul.chk li.dly .t{display:block}
 ul.chk li.dly.fin .t{text-decoration:line-through;opacity:.55}
 .dcnt{float:right;font-size:.75rem;font-weight:800;color:var(--ora-d);margin-left:.4rem}
+/* 週の予定の 行の 名前は 入口。**押せると 分かる 形にする**（2026-12-28）。
+   下線だけだと 取り消し線（やった印）と まぎれるので、矢印も 出す。 */
+ul.chk a.go{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--ora);
+  padding-bottom:1px}
+ul.chk a.go:hover{background:#fff3e6}
+
+ul.chk li.dly.fin a.go,ul.chk input:checked ~ .t a.go{border-bottom-color:transparent}
 .days{display:flex;gap:.28rem;margin-top:.5rem}
 .days label{flex:1;display:flex;flex-direction:column;align-items:center;gap:.12rem;
   border:1px solid #e8d3c2;border-radius:8px;padding:.32rem .1rem;background:#fff;
@@ -297,7 +304,7 @@ var PHASES = [
       {k:'k', lv:'N3', dw:5, t:'漢字 N3　平日 1日3〜4字（週17字）', n:'第28週で終わる'},
       {k:'k', lv:'N3', dw:5, t:'語彙 N3＋介護　平日 1日33語（週163語）', n:'第28週で終わる'},
       {k:'g', lv:'N3', dw:5, t:'文型 N3　平日 1日2〜3項目（週11〜12項目）', n:'第28週で終わる'},
-      {k:'c', t:'土曜の通しテストは 50分で解ききる', n:'本番と同じ時間'}
+      {k:'', t:'土曜の通しテストは 50分で解ききる', n:'本番と同じ時間（上の 週テストの ボタンから）'}
     ]}
 ];
 
@@ -336,7 +343,7 @@ var WEEK_TASK = {
      n:'19点に とどかなかった 区分だけ。新しい 教材は 開きません'},
     {k:'', dw:5, t:'模試で まちがえた 問題を もう一度 解く（1日20分）',
      n:'×を つけた ところだけ。全部 やり直す 時間は ありません'},
-    {k:'c', t:'土曜：よわい 区分を 本番の 時間で もう一度 通す',
+    {k:'', t:'土曜：よわい 区分を 本番の 時間で もう一度 通す',
      n:'その区分だけ。時間を 計ります'}
   ]},
   30:{ min:'1日30分（木曜まで）', sub:'直前の確認',
@@ -622,13 +629,29 @@ function renderWeek(today){
   document.getElementById('weekList').innerHTML = tasks.map(function (t, i) {
     var A = t.k ? APPS[t.k] : null;
     var lvtag = t.lv ? '<span class="lvtag">' + t.lv + '</span> ' : '';
-    var head = (A ? A.em + ' ' : '') + lvtag + t.t + '<span class="n">' + t.n + '</span>';
+    /* **名前そのものを 入口にする。**絵文字だけ 借りて 文字は ただの字だったので、
+       「100日コース」と 書いてある ところを 押しても 何も 起きなかった
+       （持ち主が 見つけた・2026-12-28）。下の「今月使うもの」からは 行けるが、
+       その月に 使わない ものは たたまれて いるので、気づけない。 */
+    var name = lvtag + t.t;
+    if (A) name = '<a class="go" href="' + A.href + '"' +
+      (t.lv && A.lvkey ? ' data-lvkey="' + A.lvkey + '" data-lv="' + t.lv + '"' : '') +
+      /* **矢印は 付けない。**行の 名前は 長いので、矢印は ほぼ 必ず
+         次の行に 落ちて、1文字だけの 行が できる（2026-12-28に 画面で 見た）。
+         下の オレンジの 線だけで 押せると 分かる。 */
+      '>' + name + '</a>';
+    var head = (A ? A.em + ' ' : '') + name + '<span class="n">' + t.n + '</span>';
     if (t.dw){
       var r = dayRow(t, i);
       return '<li class="dly' + (r.on === t.dw ? ' fin' : '') + '" data-i="' + i + '">' +
         '<span class="t"><span class="dcnt">' + r.on + '／' + t.dw + '</span>' + head + '</span>' +
         r.html + '</li>';
     }
+    /* チェックの行は <label> の中。**その中の リンクを 押すと チェックも 入る**ので、
+       リンクだけは label の 外に 出す。 */
+    if (A) return '<li' + (t.test ? ' class="tw"' : '') + '><label><input type="checkbox" data-i="' + i + '"' +
+      (done[i] ? ' checked' : '') + '><span class="t">' + (A.em + ' ') + '</span></label>' +
+      '<span class="t">' + name + '<span class="n">' + t.n + '</span></span></li>';
     return '<li' + (t.test ? ' class="tw"' : '') + '><label><input type="checkbox" data-i="' + i + '"' +
       (done[i] ? ' checked' : '') + '><span class="t">' + head + '</span></label></li>';
   }).join('');
@@ -644,6 +667,9 @@ function renderWeek(today){
       '今週できた分：' + got + '／' + all + '　（Minggu ini ' + got + '/' + all + '）';
   }
   progress();
+
+  /* 行の 名前の リンクにも、レベルと 週を 渡す したくを つける */
+  [].forEach.call(document.querySelectorAll('#weekList a.go'), bindGo);
 
   [].forEach.call(document.querySelectorAll('#weekList input'), function (c) {
     c.addEventListener('change', function () {
@@ -740,18 +766,23 @@ function init(){
   /* レベル指定つきのボタンは、押したときに開く側のレベルをそろえてから移る */
   /* 押したときに、開く側のレベルと「どのコースの週か」を書いてから移る。
      「今週の分だけ」は、この印を見て新人コースの週割りを使う。 */
-  [].forEach.call(document.querySelectorAll('#today a, #rest a'), function(a){
-    a.addEventListener('click', function(){
-      try {
-        localStorage.setItem('jlpt-course', 'shinjin');
-        /* 漢字・語彙・文型は「今週の分だけ」を入れた状態で開く。
-           **下見中は その週の番号を渡す。**渡さないと、第4週を下見して
-           押しても 今週（第5週）の分が出てしまう（2026-10-16）。 */
-        if (/kanji\.html|bunpo/.test(a.getAttribute('href')))
-          localStorage.setItem('jlpt-week-open', openWeekFlag());
-        if (a.dataset.lvkey) localStorage.setItem(a.dataset.lvkey, a.dataset.lv);
-      } catch(e) {}
-    });
+  [].forEach.call(document.querySelectorAll('#today a, #rest a'), bindGo);
+}
+
+/* 入口を 押したときの したく。**週の予定の 行の 名前**からも 使うので、
+   外に 出してある（2026-12-28）。renderWeek は 週を 変えるたびに
+   行を 作り直すので、作った そのときに ここを 呼ぶ。 */
+function bindGo(a){
+  a.addEventListener('click', function(){
+    try {
+      localStorage.setItem('jlpt-course', 'shinjin');
+      /* 漢字・語彙・文型は「今週の分だけ」を入れた状態で開く。
+         **下見中は その週の番号を渡す。**渡さないと、第4週を下見して
+         押しても 今週（第5週）の分が出てしまう（2026-10-16）。 */
+      if (/kanji\.html|bunpo/.test(a.getAttribute('href')))
+        localStorage.setItem('jlpt-week-open', openWeekFlag());
+      if (a.dataset.lvkey) localStorage.setItem(a.dataset.lvkey, a.dataset.lv);
+    } catch(e) {}
   });
 }
 
