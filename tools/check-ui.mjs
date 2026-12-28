@@ -395,6 +395,20 @@ say('\n【新人コース：週の予定の 行から 開けるか】');
     if (/^(?!.*聴解).*$/.test(r.t) && /choukai/.test(r.href) && !/聴解/.test(r.t))
       bad('新人コース：「' + r.t + '」が 聴解へ 行く');
   }
+  /* **100日コースは 第何週かまで 渡すか。**渡さないと いつも 第1週が 開いて、
+     自分で 週を 選び直す ことに なる（持ち主が 見つけた・2026-12-28）。
+     この日（2027-04-05）は 新人 第18週＝100日 第2週。 */
+  if (hyaku && hyaku.href) {
+    const nw = await p.evaluate(() =>
+      document.querySelector('#weekList a.go[href*="n3.html"]')?.dataset.n3week || '');
+    const sub = await p.evaluate(() =>
+      document.getElementById('weekSub')?.textContent || '');
+    const want = (/100日コース 第(\d+)週/.exec(sub) || [])[1];
+    say('   見出し 第' + (want || '?') + '週 ／ 渡す週 ' + (nw || '(渡していない)'));
+    if (!nw) bad('新人コース：100日コースの 行が 第何週かを 渡していない（いつも 第1週が 開く）');
+    else if (want && nw !== want)
+      bad('新人コース：見出しは 100日 第' + want + '週なのに、第' + nw + '週を 渡している');
+  }
   /* 名前を 押しても チェックが 入らないこと（label の 中に 入れると 両方 動く） */
   const before = await p.evaluate(() =>
     document.querySelectorAll('#weekList input:checked').length);

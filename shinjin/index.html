@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2026-12-28a';
+  var PAGE_VER = '2026-12-28b';
   var KEY = 'reloaded-for-shinjin';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -524,6 +524,15 @@ function openWeekFlag(){
   return (viewW !== null && viewW !== rw) ? ('w' + viewW) : '1';
 }
 
+/* いま 見ている 週が 100日コースの 第何週に あたるか。あたらない時期は 0。
+   **新人の 第17週＝100日の 第1週**（見出しに 出している 式と 同じ）。
+   100日コースは 全14週なので、第30週より先には 行かせない。 */
+function n3WeekNow(){
+  var w = (viewW !== null) ? viewW : (TODAY ? weekNo(TODAY) : 0);
+  if (!w || w < 17) return 0;
+  return Math.min(14, w - 16);
+}
+
 function renderWeek(today){
   var realW = weekNo(today);
   var w = viewW !== null ? viewW : realW;
@@ -633,9 +642,15 @@ function renderWeek(today){
        「100日コース」と 書いてある ところを 押しても 何も 起きなかった
        （持ち主が 見つけた・2026-12-28）。下の「今月使うもの」からは 行けるが、
        その月に 使わない ものは たたまれて いるので、気づけない。 */
+    /* **100日コースは 第何週かまで 渡す。**渡さないと いつも 第1週が 開き、
+       自分で 週を 選び直す ことに なる（持ち主が 見つけた・2026-12-28）。
+       新人の 第17週＝100日の 第1週。見出しに 出している 式と 同じ。
+       n3.html は `n3-lastweek` を 見て その週を 出す。 */
+    var n3w = (t.k === 'n') ? n3WeekNow() : 0;
     var name = lvtag + t.t;
     if (A) name = '<a class="go" href="' + A.href + '"' +
       (t.lv && A.lvkey ? ' data-lvkey="' + A.lvkey + '" data-lv="' + t.lv + '"' : '') +
+      (n3w ? ' data-n3week="' + n3w + '"' : '') +
       /* **矢印は 付けない。**行の 名前は 長いので、矢印は ほぼ 必ず
          次の行に 落ちて、1文字だけの 行が できる（2026-12-28に 画面で 見た）。
          下の オレンジの 線だけで 押せると 分かる。 */
@@ -731,8 +746,11 @@ function init(){
   function itemHtml(key, lv, big){
     var A = APPS[key]; if(!A) return '';
     var name = A.n + (lv ? '　<span class="lvtag">' + lv + '</span>' : '');
+    /* 100日コースは ここからも 第何週かを 渡す（2026-12-28） */
+    var n3w = (key === 'n') ? n3WeekNow() : 0;
     return '<a class="item ' + key + (big ? ' big' : '') + '" href="' + A.href + '"' +
-      (lv && A.lvkey ? ' data-lvkey="' + A.lvkey + '" data-lv="' + lv + '"' : '') + '>' +
+      (lv && A.lvkey ? ' data-lvkey="' + A.lvkey + '" data-lv="' + lv + '"' : '') +
+      (n3w ? ' data-n3week="' + n3w + '"' : '') + '>' +
       '<span class="em">' + A.em + '</span><span class="tx">' +
       '<span class="n">' + name + '</span><span class="r">' + A.r + '</span></span>' +
       '<span class="ar">→</span></a>';
@@ -782,6 +800,9 @@ function bindGo(a){
       if (/kanji\.html|bunpo/.test(a.getAttribute('href')))
         localStorage.setItem('jlpt-week-open', openWeekFlag());
       if (a.dataset.lvkey) localStorage.setItem(a.dataset.lvkey, a.dataset.lv);
+      /* 100日コースは 第何週かを 渡す（2026-12-28）。n3.html は
+         開くときに この印を 見る。下見中なら その週が 渡る。 */
+      if (a.dataset.n3week) localStorage.setItem('n3-lastweek', a.dataset.n3week);
     } catch(e) {}
   });
 }
