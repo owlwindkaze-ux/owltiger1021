@@ -424,6 +424,45 @@ say('\n【新人コース：週の予定の 行から 開けるか】');
   await c.close();
 }
 
+/* ───────── N2は2コース。押したとき 見ているコースが 渡るか ─────────
+   「今週ひらくもの」の処理が **'n2' の 決め打ち**だったので、48週コース
+   （n2-2027）を 見ていても 66週として 開いた。画面は 第14週なのに、
+   漢字の帯は 66週の 第32週を 出していた（2026-12-28に 全画面を 見て 見つけた）。
+   **どちらの コースでも 画面の 週と 帯の 週が 合うか**を 見る。 */
+for (const [url, name, course] of [
+  ['/n2/index.html', 'N2コース（66週）', 'n2'],
+  ['/n2/index.html?c=2027', 'N2コース（48週）', 'n2-2027'],
+]) {
+  say('\n【' + name + '：押したとき コースが 渡るか】');
+  const { c, p, errs } = await newPage(b, url,
+    { wait: 3000, time: '2027-04-05T09:00:00+09:00' });
+  const w = await p.evaluate(() => {
+    const m = /第(\d+)週/.exec(document.body.innerText); return m ? +m[1] : null;
+  });
+  const a = await p.$('#wkApps a[href*="kanji.html"]');
+  if (!a) { bad(name + '：漢字をひらく入口が 無い'); await c.close(); continue; }
+  const kind = await p.evaluate(e => e.dataset.open || '', a);
+  await a.click(); await p.waitForTimeout(400);
+  const got = await p.evaluate(() => localStorage.getItem('jlpt-course'));
+  say('   第' + w + '週 ／ 渡した印 ' + got + ' ／ 入口の種類 ' + (kind || '(なし)'));
+  if (got !== course)
+    bad(name + '：' + course + ' を 見ているのに 「' + got + '」で 開く');
+  /* 週を出す入口なら、開いた先の帯が 同じ週か */
+  if (kind === 'week') {
+    await p.waitForLoadState('load'); await p.waitForTimeout(3200);
+    const msg = await p.evaluate(() => {
+      const m = document.getElementById('wkMsg');
+      return m && !m.hidden ? m.innerText.replace(/\s+/g, ' ') : '';
+    });
+    const mw = (/第(\d+)週/.exec(msg) || [])[1];
+    say('   帯 ' + (msg.slice(0, 50) || '(無し)'));
+    if (!msg) bad(name + '：今週の分だけで 開いていない');
+    else if (+mw !== w) bad(name + '：画面は 第' + w + '週なのに 帯は 第' + mw + '週');
+  }
+  if (errs.length) bad(name + '（コースの受けわたし）：JSのエラー ' + errs[0]);
+  await c.close();
+}
+
 await b.close();
 say('\n' + '='.repeat(60));
 say('おかしいところ ' + ng.length + '件');
