@@ -137,16 +137,16 @@
    "inst_id": "Cara baca kata bergaris",
    "items": [
     {
-     "q": "＿持ち物＿ の読み方は？",
+     "q": "＿常識＿ の読み方は？",
      "choices": [
-      "もっちもの",
-      "もちもの",
-      "もちもうの",
-      "もうちもの"
+      "しょうしき",
+      "じょうしき",
+      "じょうじき",
+      "しょうじき"
      ],
      "answer": 1,
-     "explain": "持ち物（もちもの）",
-     "explain_id": "barang bawaan"
+     "explain": "常識（じょうしき）",
+     "explain_id": "akal sehat, pengetahuan umum"
     }
    ]
   },

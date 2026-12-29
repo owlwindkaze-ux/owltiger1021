@@ -279,16 +279,16 @@
    "inst_id": "Penulisan kanji yang benar",
    "items": [
     {
-     "q": "けんせつ ／　pembangunan, konstruksi",
+     "q": "いりょう ／　perawatan medis, pengobatan",
      "choices": [
-      "建証",
-      "見設",
-      "建課",
-      "建設"
+      "医寮",
+      "衣療",
+      "医療",
+      "医良"
      ],
-     "answer": 3,
-     "explain": "建設（けんせつ）",
-     "explain_id": "pembangunan, konstruksi"
+     "answer": 2,
+     "explain": "医療（いりょう）",
+     "explain_id": "perawatan medis, pengobatan"
     }
    ]
   },
