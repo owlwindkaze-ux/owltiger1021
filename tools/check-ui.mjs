@@ -463,6 +463,32 @@ for (const [url, name, course] of [
   await c.close();
 }
 
+/* ───────── 紙のパックが 終わったことを 言うか ─────────
+   冊子は 全14単元で、**66週は 第25週・48週は 第21週**で 終わる。
+   前の週まで 毎週 あった 紙の行が **黙って 消える**ので、
+   実習生が「出し忘れ」と 思う（持ち主が 気づいた・2027-01-02）。
+   終わった その週だけ 言い、つぎの週からは 出さない。 */
+for (const [url, name, last, start] of [
+  ['/n2/index.html', 'N2コース（66週）', 25, new Date('2026-08-31T09:00:00+09:00')],
+  ['/n2/index.html?c=2027', 'N2コース（48週）', 21, new Date('2027-01-04T09:00:00+09:00')],
+]) {
+  say('\n【' + name + '：紙の 終わりを 言うか】');
+  const at = w => new Date(start.getTime() + (w - 1) * 7 * 86400000).toISOString();
+  for (const [w, want] of [[last, 'あり'], [last + 1, '終わり'], [last + 2, 'なし']]) {
+    const { c, p, errs } = await newPage(b, url, { wait: 2800, time: at(w) });
+    const t = await p.evaluate(() => {
+      const i = document.body.innerText.indexOf('📄');
+      return i < 0 ? '' : document.body.innerText.slice(i, i + 80).replace(/\s+/g, ' ');
+    });
+    const got = !t ? 'なし' : /終わりました/.test(t) ? '終わり' : 'あり';
+    say('   第' + w + '週 … ' + got + (t ? '　' + t.slice(0, 40) : ''));
+    if (got !== want)
+      bad(name + '：第' + w + '週の 紙の行が「' + got + '」（「' + want + '」のはず）');
+    if (errs.length) bad(name + '（紙の終わり）：JSのエラー ' + errs[0]);
+    await c.close();
+  }
+}
+
 await b.close();
 say('\n' + '='.repeat(60));
 say('おかしいところ ' + ng.length + '件');
