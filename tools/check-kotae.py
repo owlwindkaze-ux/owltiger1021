@@ -58,6 +58,19 @@ def load_weeks():
         os.unlink(p)
 
 
+def keyOf(day_key, b):
+    """答えの 鍵。**画面（n3.html の keyOf）と 同じに する。**
+
+       日曜だけ 別の 付け方を していて（問1→L1・ドリルは r1）、
+       検査が それを 知らずに 'd問1' を さがして 空振りし、
+       **378問を 黙って 飛ばしていた**（2027-01-02）。
+    """
+    i = str(b['id'])
+    if day_key == '日曜':
+        return ('r' + i) if b.get('drill') else ('L' + i.replace('問', ''))
+    return ('d' + i) if b.get('drill') else i
+
+
 def main():
     W = load_weeks()
     if W is None:
@@ -70,9 +83,15 @@ def main():
             for i, b in enumerate(day.get('blocks') or []):
                 if b.get('t') != 'q':
                     continue
-                key = b['id'] if b['id'] in ans else 'd' + str(b['id'])
+                key = keyOf(day['key'], b)
                 v = ans.get(key)
                 if not (isinstance(v, list) and v and isinstance(v[0], int)):
+                    # **黙って 飛ばさない。**答えが 引けないのは
+                    # 答えが 無いか、鍵の 作り方が 画面と ちがうか の どちらか。
+                    # 前は ここで continue していたので、**日曜378問を
+                    # まるごと 見ていなかった**（2027-01-02に 見つけた）。
+                    bad('第%s週 %s %s：答えが 引けません（鍵 %s）'
+                        % (wk, day['key'], b['id'], key))
                     continue
                 n = len(b.get('opts') or [])
                 rows.append((int(wk), day['key'], i, v[0], n))
