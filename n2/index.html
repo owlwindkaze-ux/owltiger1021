@@ -11,7 +11,7 @@
 <script>
 /* 古いHTMLが端末に残っていても最新にそろえる（他ページと同じしくみ） */
 (function(){
-  var PAGE_VER = '2027-01-02a';
+  var PAGE_VER = '2027-01-02b';
   var KEY = 'reloaded-for-n2';
   try {
     fetch('../version.json', { cache:'no-store' }).then(function(r){ return r.json(); })
@@ -509,6 +509,13 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
                   + '<br>📱 <a href="../moshi/?lv='+CF.lv+'&set='+w+'" data-course="'+COURSE+'">'
                   + '<b>テストをひらく</b></a>'});
     }
+    /* 紙が 最後に ある週。**決め打ちに しない。**66週は 第25週、
+       48週は 第21週で、コースごとに ちがう（2027-01-02）。 */
+    function lastPaperWeek(){
+      var pw = (W.paper && W.paper.weeks) || {}, mx = 0;
+      for (var k in pw) if (+k > mx) mx = +k;
+      return mx;
+    }
     var pp = W.paper && W.paper.weeks[String(w)];
     /* **紙が無い週も 黙って消さない。**2週に1単元なので、無い週がある。
        出さないと「出し忘れ」か「もともと無い」かが 分からない（2026-10-18）。 */
@@ -523,6 +530,13 @@ document.querySelectorAll('#tabs .tab, nav.tabs button').forEach(function(btn){
          「ありません」が出続けるのは じゃまなだけ（2026-10-18）。 */
       if (nx) out.push({k:'', t:'📄 紙のパックは 今週 ありません',
                 n: 'つぎは <b>第'+nx.w+'週</b>の <b>第'+nx.u+'単元</b>「'+nx.t+'」です'});
+      /* **終わった その週だけは 言う。**前の週まで 毎週 あったものが
+         黙って 消えるので、「出し忘れ」と 思われる（持ち主が 気づいた・
+         2027-01-02）。つぎの週からは 出さない（上の 2026-10-18 のまま）。 */
+      else if (lastPaperWeek() === w - 1)
+        out.push({k:'', t:'📄 紙のパックは 先週（第'+(w-1)+'週）で 終わりました',
+                  n: '冊子は 全14単元です。ここからは <b>画面だけ</b>で 進めます。'
+                   + '冊子は 見直しに 使えるので、捨てないで ください'});
     }
     if (pp && pp.unit) out.push({k:'', t:'📄 紙のパック 第'+pp.unit+'単元「'+pp.title+'」（'+pp.pack+'の冊子）',
                                  /* unitdays に すでに「A〜Fの6学習日」が入っている。
